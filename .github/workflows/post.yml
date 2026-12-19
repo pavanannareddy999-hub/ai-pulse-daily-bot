@@ -2,7 +2,7 @@ name: AI news poster
 
 on:
   schedule:
-    - cron: "*/30 * * * *"   # checks every 30 min; bot.py decides if a post is due
+    - cron: "7,37 * * * *"   # checks every 30 min; bot.py decides if a post is due
   workflow_dispatch:
     inputs:
       mode:
