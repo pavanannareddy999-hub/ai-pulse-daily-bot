@@ -1,0 +1,58 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI Pulse Daily - verified AI news archive</title><meta name="description" content="Daily AI news, every post linked to its original source and fact-checked against it."><meta property="og:title" content="AI Pulse Daily - verified AI news archive"><meta property="og:description" content="Daily AI news, every post linked to its original source and fact-checked against it."><meta property="og:type" content="website"><link rel="alternate" type="application/rss+xml" title="AI Pulse Daily" href="feed.xml"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%237c5cff%27/%3E%3Ctext x=%2732%27 y=%2744%27 font-size=%2730%27 text-anchor=%27middle%27 fill=%27white%27 font-family=%27Arial%27 font-weight=%27700%27%3EAI%3C/text%3E%3C/svg%3E"><style>
+:root{--card:#121a2f;--line:#243050;--tx:#e8edf8;--mut:#9aa7c4;--lnk:#6ab3f3}
+*{box-sizing:border-box}
+body{margin:0;background:linear-gradient(#0a0e1c,#141f3d) fixed;color:var(--tx);
+font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--lnk);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:760px;margin:0 auto;padding:22px 16px 70px}
+h1{margin:6px 0 4px;font-size:30px}
+.tag{color:var(--mut);margin:0 0 14px}
+.btns a{display:inline-block;padding:8px 14px;border-radius:20px;background:#1d2a4a;margin:0 8px 8px 0;font-weight:600;font-size:14px;color:var(--tx)}
+.btns a.pri{background:#2a7be4;color:#fff}
+#q{width:100%;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:#0f1730;color:var(--tx);font-size:16px}
+.chips{margin:10px 0 18px;display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1px solid var(--line);background:transparent;color:var(--mut);border-radius:16px;padding:5px 12px;font-size:13px;cursor:pointer}
+.chip.on{background:#2a7be4;border-color:#2a7be4;color:#fff}
+.post{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--ac,#888);border-radius:14px;padding:14px 16px;margin:0 0 14px}
+.post .m{display:flex;gap:10px;align-items:center;flex-wrap:wrap;font-size:13px;color:var(--mut)}
+.pill{display:inline-block;padding:2px 10px;border-radius:12px;font-weight:700;font-size:12px;color:#0a0e1c;background:var(--ac,#888)}
+.post h2{font-size:19px;line-height:1.3;margin:8px 0 6px}
+.post p{margin:6px 0}.kd{color:#d4dcf0}.bdg{font-size:13px;color:var(--mut)}
+.corr{border-top:1px dashed var(--line);margin-top:8px;padding-top:6px;color:#ffd28a;font-size:14px}
+footer{margin-top:28px;color:var(--mut);font-size:14px}
+.empty{color:var(--mut);padding:20px 0}
+</style></head><body><div class="wrap"><header><h1>AI Pulse Daily</h1><p class="tag">Verified AI news. Every post links to its original source. 0 posts archived · updated 19 Dec 2026 00:33 UTC</p><div class="btns"><a href="feed.xml">RSS feed</a><a href="corrections.html">Corrections</a></div></header><input id="q" type="search" placeholder="Search all posts..." aria-label="Search posts"><div class="chips"><button class="chip" data-cat="Models">🧠 Models</button><button class="chip" data-cat="Research">🔬 Research</button><button class="chip" data-cat="Robotics">🦾 Robotics</button><button class="chip" data-cat="Tools">🛠 Tools</button><button class="chip" data-cat="Policy">⚖️ Policy</button><button class="chip" data-cat="Funding">💰 Funding</button><button class="chip" data-cat="Hardware">🔌 Hardware</button><button class="chip" data-cat="India">🇮🇳 India</button></div><div id="latest"><p class="empty">No posts yet. Check back soon.</p></div><div id="results" hidden></div><footer><p>Older posts: none yet</p><p>Posts are written by AI from the original article and checked against it before publishing. Company claims are attributed, not presented as proven. See the <a href="corrections.html">corrections log</a> (0).</p></footer><script>
+const COL={"Models": [124, 92, 255], "Research": [31, 182, 255], "Robotics": [255, 138, 61], "Tools": [46, 212, 122], "Policy": [255, 200, 61], "Funding": [242, 201, 76], "Hardware": [235, 87, 87], "India": [255, 153, 51], "Other": [136, 146, 176]}, EMO={"Models": "\ud83e\udde0", "Research": "\ud83d\udd2c", "Robotics": "\ud83e\uddbe", "Tools": "\ud83d\udee0", "Policy": "\u2696\ufe0f", "Funding": "\ud83d\udcb0", "Hardware": "\ud83d\udd0c", "India": "\ud83c\uddee\ud83c\uddf3", "Other": "\ud83d\udcf0"};
+const $=s=>document.querySelector(s);
+let all=null;
+async function data(){
+  if(!all){const r=await fetch('posts.json');all=(await r.json()).filter(p=>!p.removed).sort((a,b)=>b.ts-a.ts);}
+  return all;
+}
+function el(tag,cls,text){const e=document.createElement(tag);if(cls)e.className=cls;if(text!==undefined)e.textContent=text;return e;}
+function safe(u){return /^https?:\/\//.test(u)?u:'#';}
+function card(p){
+  const a=el('article','post');a.id=p.id;a.style.setProperty('--ac','rgb('+(COL[p.category]||[136,146,176]).join(',')+')');
+  const m=el('div','m');m.append(el('span','pill',(EMO[p.category]||'')+' '+p.category),el('span','',p.date+' '+p.time+' IST'));
+  a.append(m,el('h2','',p.headline),el('p','',p.summary));
+  if(p.key_detail)a.append(el('p','kd','\u{1F4CC} '+p.key_detail));
+  const s=el('p','');s.append('\u{1F517} ');const l=el('a','',p.source);l.href=safe(p.url);l.rel='noopener nofollow';s.append(l);
+  if(p.also){s.append(' \u00B7 also: ');const l2=el('a','',p.also.source);l2.href=safe(p.also.url);l2.rel='noopener nofollow';s.append(l2);}
+  a.append(s);if(p.badge)a.append(el('p','bdg',p.badge));
+  (p.corrections||[]).forEach(c=>a.append(el('p','corr','\u270F\uFE0F Correction ('+c.date+'): '+c.note)));
+  return a;
+}
+async function run(){
+  const q=$('#q').value.trim().toLowerCase(), on=document.querySelector('.chip.on'), cat=on?on.dataset.cat:'';
+  if(!q&&!cat){$('#latest').hidden=false;$('#results').hidden=true;return;}
+  const rows=(await data()).filter(p=>(!cat||p.category===cat)&&(!q||(p.headline+' '+p.summary+' '+(p.key_detail||'')+' '+p.source).toLowerCase().includes(q))).slice(0,100);
+  const box=$('#results');box.replaceChildren();
+  if(!rows.length)box.append(el('p','empty','No posts match.'));
+  rows.forEach(p=>box.append(card(p)));
+  $('#latest').hidden=true;box.hidden=false;
+}
+$('#q').addEventListener('input',run);
+document.querySelectorAll('.chip').forEach(c=>c.addEventListener('click',()=>{
+  const was=c.classList.contains('on');document.querySelectorAll('.chip').forEach(x=>x.classList.remove('on'));
+  if(!was)c.classList.add('on');run();}));
+</script></div></body></html>

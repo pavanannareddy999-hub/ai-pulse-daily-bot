@@ -1,0 +1,64 @@
+"""Static lists: categories, publisher allowlists, feeds, texts. Imported into bot.py."""
+import re
+
+CATEGORIES = {"Models": "🧠", "Research": "🔬", "Robotics": "🦾", "Tools": "🛠", "Policy": "⚖️",
+              "Funding": "💰", "Hardware": "🔌", "India": "🇮🇳", "Other": "📰"}
+CAT_COLORS = {"Models": (124, 92, 255), "Research": (31, 182, 255), "Robotics": (255, 138, 61),
+              "Tools": (46, 212, 122), "Policy": (255, 200, 61), "Funding": (242, 201, 76),
+              "Hardware": (235, 87, 87), "India": (255, 153, 51), "Other": (136, 146, 176)}
+
+HN_QUERIES = ["AI", "LLM", "OpenAI", "Gemini", "Claude", "Anthropic", "robot", "model"]
+
+# Only these publishers are ever used. PRIMARY = the company/lab itself. PRESS = reputable outlets.
+PRIMARY_DOMAINS = {"openai.com", "blog.google", "deepmind.google", "huggingface.co", "anthropic.com",
+                   "ai.meta.com", "microsoft.com", "nvidia.com", "aws.amazon.com", "mistral.ai",
+                   "cohere.com", "stability.ai"}
+PRESS_DOMAINS = {"techcrunch.com", "theverge.com", "technologyreview.com", "arstechnica.com",
+                 "wired.com", "venturebeat.com", "reuters.com", "nature.com", "science.org",
+                 "inc42.com", "economictimes.indiatimes.com", "livemint.com", "thehindu.com"}
+BREAKING_DOMAINS = {"openai.com", "blog.google", "deepmind.google", "anthropic.com", "ai.meta.com", "mistral.ai"}
+
+FEEDS = {
+    "OpenAI": "https://openai.com/news/rss.xml",
+    "Google AI": "https://blog.google/technology/ai/rss/",
+    "DeepMind": "https://deepmind.google/blog/rss.xml",
+    "Hugging Face": "https://huggingface.co/blog/feed.xml",
+    "Microsoft AI": "https://blogs.microsoft.com/ai/feed/",
+    "NVIDIA": "https://blogs.nvidia.com/feed/",
+    "AWS ML": "https://aws.amazon.com/blogs/machine-learning/feed/",
+    "TechCrunch": "https://techcrunch.com/category/artificial-intelligence/feed/",
+    "The Verge": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+    "MIT Technology Review": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+    "Ars Technica": "https://arstechnica.com/ai/feed/",
+    "Wired": "https://www.wired.com/feed/tag/ai/latest/rss",
+    "VentureBeat": "https://venturebeat.com/category/ai/feed/",
+    "Inc42": "https://inc42.com/feed/",
+    "Mint": "https://www.livemint.com/rss/technology",
+    "Economic Times": "https://economictimes.indiatimes.com/tech/rssfeeds/13357270.cms",
+    "The Hindu": "https://www.thehindu.com/sci-tech/technology/feeder/default.rss",
+}
+GENERAL_FEEDS = {"NVIDIA", "Inc42", "Mint", "Economic Times", "The Hindu"}   # not AI-only: keyword filter applies
+BREAKING_FEEDS = ["OpenAI", "Google AI", "DeepMind"]
+# Sites without an RSS feed: (listing page, link regex, base url). Best effort; the weekly report flags dead ones.
+PAGE_SOURCES = {
+    "Anthropic": ("https://www.anthropic.com/news", r'href="((?:https://www\.anthropic\.com)?/news/[a-z0-9][a-z0-9\-]+)"', "https://www.anthropic.com"),
+    "Meta AI": ("https://ai.meta.com/blog/", r'href="((?:https://ai\.meta\.com)?/blog/[a-z0-9][a-z0-9\-]+/?)"', "https://ai.meta.com"),
+    "Mistral": ("https://mistral.ai/news", r'href="((?:https://mistral\.ai)?/news/[a-z0-9][a-z0-9\-]+)"', "https://mistral.ai"),
+    "Cohere": ("https://cohere.com/blog", r'href="((?:https://cohere\.com)?/blog/[a-z0-9][a-z0-9\-]+)"', "https://cohere.com"),
+}
+BREAKING_PAGES = ["Anthropic", "Meta AI", "Mistral"]
+AI_WORDS = re.compile(r"\b(ai|a\.i\.|artificial intelligence|llm|llms|gpt|gemini|claude|openai|anthropic|deepmind|"
+                      r"machine learning|chatbot|generative|copilot|robot|robotics|neural|agentic|agents?)\b", re.I)
+STOPWORDS = set("the a an of to in on for and or with by at from is are new its it as this that how why what "
+                "ai says said will can into over after more about launches launch releases release announces "
+                "announced unveils introduces".split())
+
+DESCRIPTION = ("Daily AI news: 4-5 posts a day, each linked to its original source (AI labs and top tech press). "
+               "Auto-curated with AI and fact-checked against the article.")
+WELCOME = ("👋 <b>Welcome!</b>\n\n"
+           "🤖 4-5 AI posts every day (news, a research paper in plain words, a tool of the day), "
+           "a short recap around 10pm IST and a weekly roundup on Sundays.\n"
+           "🔗 Every post links to the original source: AI labs' own announcements and trusted publishers only.\n"
+           "✅ Posts are written by AI from the article itself and checked against it before publishing. "
+           "Company claims are attributed, not presented as proven.\n"
+           "🔕 Late-evening posts arrive silently.")

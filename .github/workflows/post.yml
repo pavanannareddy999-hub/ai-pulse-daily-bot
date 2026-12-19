@@ -1,0 +1,105 @@
+name: AI news poster
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"   # checks every 30 min; bot.py decides if a post is due
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "What to do"
+        type: choice
+        default: auto
+        options: [auto, force_post, force_paper, force_tool, digest_now, weekly_now, report_now,
+                  setup_channel, test_alert, retract, correction, rebuild_site]
+      target:
+        description: "retract/correction: source URL of the post, or 'last'"
+        type: string
+        default: "last"
+      note:
+        description: "correction: the note. retract: optional reason (shown on the public corrections page)"
+        type: string
+        default: ""
+      dry_run:
+        description: "Print instead of sending (preview; also writes card_preview.png)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ai-news-poster
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Run bot
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHANNEL: ${{ secrets.TELEGRAM_CHANNEL }}
+          TELEGRAM_CHANNEL_STAGING: ${{ secrets.TELEGRAM_CHANNEL_STAGING }}
+          ALERT_CHAT_ID: ${{ secrets.ALERT_CHAT_ID }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          POST_TARGET: ${{ vars.POST_TARGET || 'live' }}
+          CHANNEL_HANDLE: ${{ vars.CHANNEL_HANDLE }}
+          CONTACT_HANDLE: ${{ vars.CONTACT_HANDLE }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          GEMINI_FALLBACK_MODELS: ${{ vars.GEMINI_FALLBACK_MODELS }}
+          EXTRA_FEEDS: ${{ vars.EXTRA_FEEDS }}
+          CHANNEL_NAME: ${{ vars.CHANNEL_NAME }}
+          SITE_URL: ${{ vars.SITE_URL }}
+          MAX_PER_COMPANY: ${{ vars.MAX_PER_COMPANY }}
+          GITHUB_API_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          BUTTONDOWN_API_KEY: ${{ secrets.BUTTONDOWN_API_KEY }}
+          NEWSLETTER_AUTOSEND: ${{ vars.NEWSLETTER_AUTOSEND }}
+          WEBHOOK_URL: ${{ secrets.WEBHOOK_URL }}
+          MODE: ${{ inputs.mode || 'auto' }}
+          TARGET_POST: ${{ inputs.target }}
+          NOTE: ${{ inputs.note }}
+          DRY_RUN: ${{ inputs.dry_run && '1' || '0' }}
+        run: python bot.py
+
+      - name: Upload card preview (dry runs)
+        if: ${{ inputs.dry_run }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: card-preview
+          path: card_preview.png
+          if-no-files-found: ignore
+
+      - name: Save state
+        if: always()
+        run: |
+          if [[ -n "$(git status --porcelain)" ]]; then
+            git config user.name "ai-news-bot"
+            git config user.email "ai-news-bot@users.noreply.github.com"
+            git add state.json
+            if [ -d docs ]; then git add docs; fi
+            git commit -m "update state"
+            git pull --rebase -q || true
+            git push
+          fi
+
+      - name: Alert me if the run failed
+        if: failure()
+        env:
+          TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          CHAT: ${{ secrets.ALERT_CHAT_ID }}
+        run: |
+          if [ -n "$TOKEN" ] && [ -n "$CHAT" ]; then
+            curl -s "https://api.telegram.org/bot${TOKEN}/sendMessage" \
+              --data-urlencode "chat_id=${CHAT}" \
+              --data-urlencode "text=⚠️ AI news bot run failed: ${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}" > /dev/null
+          fi
