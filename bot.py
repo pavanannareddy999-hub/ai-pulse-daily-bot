@@ -32,8 +32,8 @@ TZ = ZoneInfo(os.getenv("BOT_TZ") or "Asia/Kolkata")
 STATE_FILE = Path(os.getenv("STATE_FILE") or "state.json")
 ASSETS = Path(__file__).resolve().parent / "assets"
 CHANNEL_NAME = os.getenv("CHANNEL_NAME") or "AI Pulse Daily"
-GEMINI_MODELS = [os.getenv("GEMINI_MODEL") or "gemini-2.5-flash"] + [
-    m.strip() for m in (os.getenv("GEMINI_FALLBACK_MODELS") or "gemini-2.5-flash-lite,gemini-flash-latest").split(",")
+GEMINI_MODELS = [os.getenv("GEMINI_MODEL") or "gemini-flash-latest"] + [
+    m.strip() for m in (os.getenv("GEMINI_FALLBACK_MODELS") or "gemini-flash-lite-latest,gemini-3.5-flash-lite").split(",")
     if m.strip()]
 UA = "Mozilla/5.0 (compatible; AIPulseBot/1.0)"
 FALLBACKS = 0                   # counts Gemini calls answered by a fallback model (for the weekly report)
@@ -449,13 +449,13 @@ def gemini_json(prompt: str, temperature: float = 0.2) -> dict:
     last = None
     for mi, model in enumerate(GEMINI_MODELS):
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
-        for attempt in range(2):
+        for attempt in range(4):
             try:
                 r = requests.post(url, json=body, timeout=90,
                                   headers={"x-goog-api-key": os.environ["GEMINI_API_KEY"]})
                 if r.status_code in (429, 500, 502, 503, 504):
                     last = f"{model}: HTTP {r.status_code} {r.text[:200]}"
-                    time.sleep(4 * (attempt + 1))
+                    time.sleep(5 * (attempt + 1))
                     continue
                 if r.status_code in (400, 404):          # unknown / retired model or bad request -> next model
                     last = f"{model}: HTTP {r.status_code} {r.text[:150]}"

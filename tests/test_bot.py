@@ -336,7 +336,7 @@ def test_gemini_model_fallback(monkeypatch):
         return R(404) if len(calls) == 1 else R(200, {"candidates": [{"content": {"parts": [{"text": '{"ok": 1}'}]}}]})
     monkeypatch.setattr(bot.requests, "post", post)
     assert bot.gemini_json("x") == {"ok": 1}
-    assert calls == ["gemini-2.5-flash", "gemini-2.5-flash-lite"]
+    assert calls == ["gemini-flash-latest", "gemini-flash-lite-latest"]
 
 
 def test_page_source_baseline_then_new_only(monkeypatch):
