@@ -1,1 +1,363 @@
-{"posted_urls": [], "posted_titles": [], "rejected": [], "days": {}, "page_cache": {}}
+{
+ "posted_urls": [
+  "https://openai.com/index/introducing-gpt-live-1-2"
+ ],
+ "posted_titles": [
+  [
+   "1.2",
+   "full-duplex",
+   "gpt",
+   "live",
+   "video"
+  ],
+  [
+   "full-duplex",
+   "gpt-live-1.2",
+   "openai",
+   "video"
+  ]
+ ],
+ "rejected": [],
+ "days": {
+  "2026-12-19": {
+   "done": [],
+   "missed": [],
+   "posts": [
+    {
+     "headline": "OpenAI introduces GPT-Live-1.2 with full-duplex video",
+     "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+     "source": "openai.com",
+     "category": "Models",
+     "kind": "news",
+     "message_id": 14,
+     "chat": "-1005882923415",
+     "company": "OpenAI"
+    }
+   ],
+   "digest": false,
+   "breaking": 0,
+   "stats": {
+    "tried": 1,
+    "no_cands": 0,
+    "fallback": 1,
+    "rejects": {}
+   }
+  }
+ },
+ "page_cache": {
+  "Anthropic": {
+   "https://www.anthropic.com/news/announcements": {
+    "title": "",
+    "date": "",
+    "first_seen": 0
+   },
+   "https://www.anthropic.com/news/risk-report-updates": {
+    "title": "",
+    "date": "",
+    "first_seen": 0
+   },
+   "https://www.anthropic.com/news/joint-statement-cryptography": {
+    "title": "",
+    "date": "",
+    "first_seen": 0
+   },
+   "https://www.anthropic.com/news/features": {
+    "title": "",
+    "date": "",
+    "first_seen": 0
+   },
+   "https://www.anthropic.com/news/expanding-safeguards-ai-research": {
+    "title": "",
+    "date": "",
+    "first_seen": 0
+   },
+   "https://www.anthropic.com/news/safeguards": {
+    "title": "",
+    "date": "",
+    "first_seen": 0
+   },
+   "https://www.anthropic.com/news/model-hardware-standard-arm": {
+    "title": "",
+    "date": "",
+    "first_seen": 0
+   },
+   "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia": {
+    "title": "",
+    "date": "",
+    "first_seen": 0
+   },
+   "https://www.anthropic.com/news/security": {
+    "title": "",
+    "date": "",
+    "first_seen": 0
+   },
+   "https://www.anthropic.com/news/policy-principles-embedded-evaluators": {
+    "title": "",
+    "date": "",
+    "first_seen": 0
+   },
+   "https://www.anthropic.com/news/policy": {
+    "title": "",
+    "date": "",
+    "first_seen": 0
+   },
+   "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography": {
+    "title": "",
+    "date": "",
+    "first_seen": 0
+   },
+   "https://www.anthropic.com/news/ipo-close": {
+    "title": "",
+    "date": "",
+    "first_seen": 0
+   },
+   "https://www.anthropic.com/news/anthropic-prices-initial-public-offering": {
+    "title": "",
+    "date": "",
+    "first_seen": 0
+   },
+   "https://www.anthropic.com/news/roadshow-launch": {
+    "title": "",
+    "date": "",
+    "first_seen": 0
+   },
+   "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions": {
+    "title": "",
+    "date": "",
+    "first_seen": 0
+   },
+   "https://www.anthropic.com/news/expanding-partnership-gsa": {
+    "title": "",
+    "date": "",
+    "first_seen": 0
+   },
+   "https://www.anthropic.com/news/partnerships": {
+    "title": "",
+    "date": "",
+    "first_seen": 0
+   },
+   "https://www.anthropic.com/news/s1-sec": {
+    "title": "",
+    "date": "",
+    "first_seen": 0
+   },
+   "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation": {
+    "title": "",
+    "date": "",
+    "first_seen": 0
+   },
+   "https://www.anthropic.com/news/product": {
+    "title": "",
+    "date": "",
+    "first_seen": 0
+   },
+   "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences": {
+    "title": "",
+    "date": "",
+    "first_seen": 0
+   },
+   "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust": {
+    "title": "",
+    "date": "",
+    "first_seen": 0
+   },
+   "https://www.anthropic.com/news/public-benefit-fund": {
+    "title": "",
+    "date": "",
+    "first_seen": 0
+   },
+   "https://www.anthropic.com/news/an-update-on-independent-evaluators": {
+    "title": "",
+    "date": "",
+    "first_seen": 0
+   }
+  },
+  "Meta AI": {
+   "https://ai.meta.com/blog/introducing-muse-spark-meta-model-api": {
+    "title": "",
+    "date": "",
+    "first_seen": 0
+   },
+   "https://ai.meta.com/blog/assistive-robotics-university-of-pittsburgh-sam-dino": {
+    "title": "",
+    "date": "",
+    "first_seen": 0
+   },
+   "https://ai.meta.com/blog/genesis-mission-lawrence-berkeley-national-laboratory-segment-anything-dino": {
+    "title": "",
+    "date": "",
+    "first_seen": 0
+   },
+   "https://ai.meta.com/blog/introducing-muse-image-muse-video-msl": {
+    "title": "",
+    "date": "",
+    "first_seen": 0
+   },
+   "https://ai.meta.com/blog/brain2qwerty-brain-ai-human-communication": {
+    "title": "",
+    "date": "",
+    "first_seen": 0
+   },
+   "https://ai.meta.com/blog/introducing-muse-spark-msl": {
+    "title": "",
+    "date": "",
+    "first_seen": 0
+   },
+   "https://ai.meta.com/blog/scaling-how-we-build-test-advanced-ai": {
+    "title": "",
+    "date": "",
+    "first_seen": 0
+   },
+   "https://ai.meta.com/blog/tribe-v2-brain-predictive-foundation-model": {
+    "title": "",
+    "date": "",
+    "first_seen": 0
+   },
+   "https://ai.meta.com/blog/world-resources-institute-dino-canopy-height-maps-v2": {
+    "title": "",
+    "date": "",
+    "first_seen": 0
+   },
+   "https://ai.meta.com/blog/alta-daily-fashion-app-segment-anything": {
+    "title": "",
+    "date": "",
+    "first_seen": 0
+   }
+  },
+  "Mistral": {
+   "https://mistral.ai/news/rss": {
+    "title": "",
+    "date": "",
+    "first_seen": 0
+   }
+  },
+  "Cohere": {
+   "https://cohere.com/blog/introducing-north-code": {
+    "title": "",
+    "date": "",
+    "first_seen": 0
+   },
+   "https://cohere.com/blog/cohere-expands-its-sovereign-ai-platform-with-aisle-and-cubic": {
+    "title": "",
+    "date": "",
+    "first_seen": 0
+   },
+   "https://cohere.com/blog/cohere-and-aisle-sign-letter-of-intent-to-advance-cyber-resilient-sovereign-ai": {
+    "title": "",
+    "date": "",
+    "first_seen": 0
+   },
+   "https://cohere.com/blog/the-future-of-work-debate-has-an-evidence-problem": {
+    "title": "",
+    "date": "",
+    "first_seen": 0
+   },
+   "https://cohere.com/blog/how-ai-amplifies-what-makes-us-unique": {
+    "title": "",
+    "date": "",
+    "first_seen": 0
+   },
+   "https://cohere.com/blog/video-interview-amd-cohere": {
+    "title": "",
+    "date": "",
+    "first_seen": 0
+   },
+   "https://cohere.com/blog/ai-workflow-exceptions": {
+    "title": "",
+    "date": "",
+    "first_seen": 0
+   },
+   "https://cohere.com/blog/parse-5-1": {
+    "title": "",
+    "date": "",
+    "first_seen": 0
+   },
+   "https://cohere.com/blog/transcribe-2": {
+    "title": "",
+    "date": "",
+    "first_seen": 0
+   },
+   "https://cohere.com/blog/video-intelligence-preview": {
+    "title": "",
+    "date": "",
+    "first_seen": 0
+   },
+   "https://cohere.com/blog/open-source-model-vault": {
+    "title": "",
+    "date": "",
+    "first_seen": 0
+   },
+   "https://cohere.com/blog/introducing-confidential-computing-on-cohere-model-vault": {
+    "title": "",
+    "date": "",
+    "first_seen": 0
+   },
+   "https://cohere.com/blog/rerank-5": {
+    "title": "",
+    "date": "",
+    "first_seen": 0
+   },
+   "https://cohere.com/blog/introducing-north-2": {
+    "title": "",
+    "date": "",
+    "first_seen": 0
+   },
+   "https://cohere.com/blog/embed-5": {
+    "title": "",
+    "date": "",
+    "first_seen": 0
+   },
+   "https://cohere.com/blog/compass-cloud-beta": {
+    "title": "",
+    "date": "",
+    "first_seen": 0
+   },
+   "https://cohere.com/blog/north-small-translate": {
+    "title": "",
+    "date": "",
+    "first_seen": 0
+   },
+   "https://cohere.com/blog/parse": {
+    "title": "",
+    "date": "",
+    "first_seen": 0
+   },
+   "https://cohere.com/blog/introducing-north-automations-ai-workflows": {
+    "title": "",
+    "date": "",
+    "first_seen": 0
+   },
+   "https://cohere.com/blog/transcribe-arabic": {
+    "title": "",
+    "date": "",
+    "first_seen": 0
+   },
+   "https://cohere.com/blog/north-mini-code": {
+    "title": "",
+    "date": "",
+    "first_seen": 0
+   },
+   "https://cohere.com/blog/command-a-plus": {
+    "title": "",
+    "date": "",
+    "first_seen": 0
+   },
+   "https://cohere.com/blog/transcribe": {
+    "title": "",
+    "date": "",
+    "first_seen": 0
+   },
+   "https://cohere.com/blog/enterprise-ai-maturity-model": {
+    "title": "",
+    "date": "",
+    "first_seen": 0
+   },
+   "https://cohere.com/blog/air-gapped-ai": {
+    "title": "",
+    "date": "",
+    "first_seen": 0
+   }
+  }
+ },
+ "last_post_ts": 1797665937.1239667
+}
