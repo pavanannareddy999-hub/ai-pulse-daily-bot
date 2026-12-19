@@ -1,6 +1,7 @@
 {
  "posted_urls": [
-  "https://openai.com/index/introducing-gpt-live-1-2"
+  "https://openai.com/index/introducing-gpt-live-1-2",
+  "https://openai.com/business/customer-stories/qodo"
  ],
  "posted_titles": [
   [
@@ -15,9 +16,31 @@
    "gpt-live-1.2",
    "openai",
    "video"
+  ],
+  [
+   "1.5x",
+   "code",
+   "fast",
+   "fewer",
+   "qodo",
+   "reviews",
+   "tokens"
+  ],
+  [
+   "code",
+   "faster",
+   "fewer",
+   "models",
+   "openai",
+   "qodo",
+   "reports",
+   "reviews",
+   "tokens"
   ]
  ],
- "rejected": [],
+ "rejected": [
+  "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock"
+ ],
  "days": {
   "2026-12-19": {
    "done": [],
@@ -32,15 +55,27 @@
      "message_id": 14,
      "chat": "-1005882923415",
      "company": "OpenAI"
+    },
+    {
+     "headline": "Qodo Reports Faster Code Reviews and Fewer Tokens with OpenAI Models",
+     "url": "https://openai.com/business/customer-stories/qodo",
+     "source": "OpenAI",
+     "category": "Tools",
+     "kind": "news",
+     "message_id": 18,
+     "chat": "-1005882923415",
+     "company": "OpenAI"
     }
    ],
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 1,
+    "tried": 3,
     "no_cands": 0,
-    "fallback": 1,
-    "rejects": {}
+    "fallback": 2,
+    "rejects": {
+     "name": 1
+    }
    }
   }
  },
@@ -359,5 +394,5 @@
    }
   }
  },
- "last_post_ts": 1797665937.1239667
+ "last_post_ts": 1797666683.7433128
 }
