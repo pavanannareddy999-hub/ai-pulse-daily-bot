@@ -804,7 +804,13 @@ def send_alert(text: str):
 def build_post(pick: dict, cand: dict, date: str, also, kind: str = "news", breaking: bool = False,
                badge: str = "") -> str:
     cat = "Research" if kind == "paper" else (pick.get("category") if pick.get("category") in CATEGORIES else "Other")
-    tags = " ".join("#" + re.sub(r"\W", "", t) for t in pick.get("hashtags", [])[:3] if re.sub(r"\W", "", t))
+    tag_list, seen = [], set()
+    for t in list(pick.get("hashtags", []))[:3] + ["AI"]:          # always end with #AI, never twice
+        t = re.sub(r"\W", "", str(t))
+        if t and t.lower() not in seen:
+            seen.add(t.lower())
+            tag_list.append("#" + t)
+    tags = " ".join(tag_list)
     head = f"{CATEGORIES[cat]} #{cat}"
     if breaking:
         head = "🚨 <b>BREAKING</b> · " + head
@@ -823,7 +829,7 @@ def build_post(pick: dict, cand: dict, date: str, also, kind: str = "news", brea
     if badge:
         parts.append(html.escape(badge))
     if tags:
-        parts += ["", tags + " #AI"]
+        parts += ["", tags]
     if os.getenv("CHANNEL_HANDLE"):
         parts += ["", f"📢 {html.escape(os.environ['CHANNEL_HANDLE'])}"]
     return "\n".join(parts)

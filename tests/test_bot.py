@@ -402,3 +402,11 @@ def test_gemini_429_error_keeps_response_body(monkeypatch):
     with pytest.raises(RuntimeError) as ei:
         bot.gemini_json("x")
     assert bot.diagnose(str(ei.value))[0] == "gemini_quota"
+
+
+def test_hashtags_are_not_duplicated():
+    p = dict(PICK, hashtags=["OpenAI", "ChatGPT", "AI"])
+    text = bot.build_post(p, cand(), "2026-12-19", None)
+    assert text.count("#AI") == 1 and "#OpenAI #ChatGPT #AI" in text
+    p2 = dict(PICK, hashtags=["Robots", "ai", "Robots"])
+    assert "#Robots #ai" in bot.build_post(p2, cand(), "2026-12-19", None)
