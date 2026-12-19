@@ -39,12 +39,18 @@
   ]
  ],
  "rejected": [
-  "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock"
+  "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock",
+  "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium",
+  "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+  "https://economictimes.indiatimes.com/tech/artificial-intelligence/south-korea-eyes-ai-exports-as-foreign-interest-grows-deputy-pm-says/articleshow/136846997.cms"
  ],
  "days": {
   "2026-12-19": {
    "done": [],
-   "missed": [],
+   "missed": [
+    0,
+    1
+   ],
    "posts": [
     {
      "headline": "OpenAI introduces GPT-Live-1.2 with full-duplex video",
@@ -70,11 +76,11 @@
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 3,
+    "tried": 6,
     "no_cands": 0,
     "fallback": 2,
     "rejects": {
-     "name": 1
+     "name": 4
     }
    }
   }
