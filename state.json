@@ -2,7 +2,8 @@
  "posted_urls": [
   "https://openai.com/index/introducing-gpt-live-1-2",
   "https://openai.com/business/customer-stories/qodo",
-  "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations"
+  "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations",
+  "https://github.com/lymvista/DeskDive"
  ],
  "posted_titles": [
   [
@@ -55,6 +56,11 @@
    "recommendations",
    "sagemaker",
    "targets"
+  ],
+  [
+   "deskdive",
+   "lymvista",
+   "tool"
   ]
  ],
  "rejected": [
@@ -66,7 +72,8 @@
  "days": {
   "2026-12-19": {
    "done": [
-    2
+    2,
+    3
    ],
    "missed": [
     0,
@@ -102,6 +109,16 @@
      "message_id": 8,
      "chat": "@aidrop_daily",
      "company": "Amazon"
+    },
+    {
+     "headline": "Tool: lymvista/DeskDive",
+     "url": "https://github.com/lymvista/DeskDive",
+     "source": "GitHub",
+     "category": "Tools",
+     "kind": "tool",
+     "message_id": 9,
+     "chat": "@aidrop_daily",
+     "company": null
     }
    ],
    "digest": false,
@@ -109,7 +126,7 @@
    "stats": {
     "tried": 7,
     "no_cands": 0,
-    "fallback": 3,
+    "fallback": 4,
     "rejects": {
      "name": 4
     }
@@ -431,5 +448,5 @@
    }
   }
  },
- "last_post_ts": 1797675225.1866539
+ "last_post_ts": 1797685418.6383588
 }

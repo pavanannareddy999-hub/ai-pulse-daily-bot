@@ -14,5 +14,21 @@
 "badge": "🏢 Company announcement · claims are the company's own",
 "also": null,
 "tg": "https://t.me/aidrop_daily/8"
+},
+{
+"id": "174d15656c",
+"ts": 1797685418,
+"date": "2026-12-19",
+"time": "18:33",
+"headline": "Tool: lymvista/DeskDive",
+"summary": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+"key_detail": "⭐ 3,750 stars · Rust · Apache-2.0 · created 15 Dec 2026",
+"category": "Tools",
+"kind": "tool",
+"source": "GitHub",
+"url": "https://github.com/lymvista/DeskDive",
+"badge": "🧰 Open-source project · stats from GitHub",
+"also": null,
+"tg": "https://t.me/aidrop_daily/9"
 }
 ]
