@@ -1,7 +1,8 @@
 {
  "posted_urls": [
   "https://openai.com/index/introducing-gpt-live-1-2",
-  "https://openai.com/business/customer-stories/qodo"
+  "https://openai.com/business/customer-stories/qodo",
+  "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations"
  ],
  "posted_titles": [
   [
@@ -36,6 +37,24 @@
    "reports",
    "reviews",
    "tokens"
+  ],
+  [
+   "amazon",
+   "inference",
+   "numeric",
+   "recommendations",
+   "sagemaker",
+   "set",
+   "targets"
+  ],
+  [
+   "adds",
+   "amazon",
+   "inference",
+   "numeric",
+   "recommendations",
+   "sagemaker",
+   "targets"
   ]
  ],
  "rejected": [
@@ -46,7 +65,9 @@
  ],
  "days": {
   "2026-12-19": {
-   "done": [],
+   "done": [
+    2
+   ],
    "missed": [
     0,
     1
@@ -71,14 +92,24 @@
      "message_id": 18,
      "chat": "-1005882923415",
      "company": "OpenAI"
+    },
+    {
+     "headline": "Amazon SageMaker AI Adds Numeric Targets for Inference Recommendations",
+     "url": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/",
+     "source": "AWS ML",
+     "category": "Tools",
+     "kind": "news",
+     "message_id": 8,
+     "chat": "@aidrop_daily",
+     "company": "Amazon"
     }
    ],
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 6,
+    "tried": 7,
     "no_cands": 0,
-    "fallback": 2,
+    "fallback": 3,
     "rejects": {
      "name": 4
     }
@@ -400,5 +431,5 @@
    }
   }
  },
- "last_post_ts": 1797666683.7433128
+ "last_post_ts": 1797675225.1866539
 }

@@ -1,1 +1,18 @@
-[]
+[
+{
+"id": "f297deb1ca",
+"ts": 1797675225,
+"date": "2026-12-19",
+"time": "15:43",
+"headline": "Amazon SageMaker AI Adds Numeric Targets for Inference Recommendations",
+"summary": "Amazon has announced numeric performance targets for SageMaker AI inference recommendations, allowing users to specify exact latency, throughput, or cost requirements instead of just an optimization direction. Configurations that meet the user-defined target are ranked by cost, while those that do not are marked NOT_MET. Amazon states that measurements with more than 1 percent failed requests are not counted as MET.",
+"key_detail": "Benchmarks run on real instances with no extra charge for numeric targets, and an example latency job ran for about 62 minutes on an ml.g7e.12xlarge instance at about $11.",
+"category": "Tools",
+"kind": "news",
+"source": "AWS ML",
+"url": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/",
+"badge": "🏢 Company announcement · claims are the company's own",
+"also": null,
+"tg": "https://t.me/aidrop_daily/8"
+}
+]
