@@ -65,5 +65,21 @@
 "badge": "📰 Single-outlet report",
 "also": null,
 "tg": "https://t.me/aidrop_daily/16"
+},
+{
+"id": "7450850894",
+"ts": 1797779335,
+"date": "2026-12-20",
+"time": "20:38",
+"headline": "AASIST4 speech deepfake detector studies foundation models and benchmarks",
+"summary": "The authors report that current speech deepfake detectors break down on audio from new generators, languages and channels. The paper proposes AASIST4, a speech deepfake detector that generalises.",
+"key_detail": "On the 15 test benchmarks, the authors report that AASIST4 reaches a pooled EER of 4.05%.",
+"category": "Research",
+"kind": "paper",
+"source": "arXiv",
+"url": "https://arxiv.org/abs/2612.23279",
+"badge": "📄 arXiv preprint · authors' own claims, peer review not confirmed",
+"also": null,
+"tg": "https://t.me/aidrop_daily/20"
 }
 ]
