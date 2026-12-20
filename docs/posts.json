@@ -49,5 +49,21 @@
 "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/openai-says-its-researchers-often-cant-tell-what-their-ai-tools-decided-even-on-key-choices/articleshow/136867779.cms"
 },
 "tg": "https://t.me/aidrop_daily/11"
+},
+{
+"id": "c42d354102",
+"ts": 1797768596,
+"date": "2026-12-20",
+"time": "17:39",
+"headline": "OpenAI Claims Solution to Birch and Swinnerton-Dyer Conjecture",
+"summary": "OpenAI scientist Dan Roberts claimed that the company found a solution to the Birch and Swinnerton-Dyer conjecture. According to the article, OpenAI's claimed solution has yet to be independently verified.",
+"key_detail": "The claimed solution includes a 900 page manuscript crediting an unnamed internal OpenAI model and computational proof written in the Lean programming language.",
+"category": "Research",
+"kind": "news",
+"source": "The Verge",
+"url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+"badge": "📰 Single-outlet report",
+"also": null,
+"tg": "https://t.me/aidrop_daily/16"
 }
 ]

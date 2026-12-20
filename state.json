@@ -5,7 +5,8 @@
   "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations",
   "https://github.com/lymvista/DeskDive",
   "https://www.thehindu.com/sci-tech/technology/openai-says-its-researchers-often-cant-tell-what-their-ai-tools-decided-even-on-key-choices/article71833971.ece",
-  "https://economictimes.indiatimes.com/tech/artificial-intelligence/openai-says-its-researchers-often-cant-tell-what-their-ai-tools-decided-even-on-key-choices/articleshow/136867779.cms"
+  "https://economictimes.indiatimes.com/tech/artificial-intelligence/openai-says-its-researchers-often-cant-tell-what-their-ai-tools-decided-even-on-key-choices/articleshow/136867779.cms",
+  "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
  ],
  "posted_titles": [
   [
@@ -96,6 +97,26 @@
    "tell",
    "their",
    "tools"
+  ],
+  [
+   "another",
+   "claims",
+   "have",
+   "mathematics",
+   "millennium",
+   "openai",
+   "prestigious",
+   "prize",
+   "problem",
+   "solved"
+  ],
+  [
+   "birch",
+   "claims",
+   "conjecture",
+   "openai",
+   "solution",
+   "swinnerton-dyer"
   ]
  ],
  "rejected": [
@@ -171,7 +192,8 @@
   },
   "2026-12-20": {
    "done": [
-    0
+    0,
+    2
    ],
    "missed": [
     1
@@ -186,12 +208,22 @@
      "message_id": 11,
      "chat": "@aidrop_daily",
      "company": "OpenAI"
+    },
+    {
+     "headline": "OpenAI Claims Solution to Birch and Swinnerton-Dyer Conjecture",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+     "source": "The Verge",
+     "category": "Research",
+     "kind": "news",
+     "message_id": 16,
+     "chat": "@aidrop_daily",
+     "company": "OpenAI"
     }
    ],
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 3,
+    "tried": 4,
     "no_cands": 4,
     "fallback": 4,
     "rejects": {
@@ -515,5 +547,5 @@
    }
   }
  },
- "last_post_ts": 1797741249.2331684
+ "last_post_ts": 1797768596.8177986
 }
