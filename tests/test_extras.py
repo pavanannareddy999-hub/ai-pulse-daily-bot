@@ -24,7 +24,8 @@ def test_number_of_the_day_posts_a_grounded_card(tgm, monkeypatch, state):
           {"index": 0, "number": "200,000", "label": "token context window"})
     assert extras.post_number(bot, st, ds, NOW, 18 * 60 + 40, False) == "done"
     cap = tgm.photos[-1]["caption"]
-    assert "Number of the day" in cap and "200,000" in cap and "Orion-1" in cap
+    assert "Number of the day" in cap and "200,000" in cap and "The story:" in cap
+    assert "Acme Labs launches Orion-1" in cap and "Acme Labs said Orion-1 has a 200,000 token" in cap
 
 
 def test_number_line_that_reads_cut_off_is_rejected(tgm, monkeypatch, state):

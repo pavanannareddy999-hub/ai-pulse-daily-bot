@@ -94,8 +94,9 @@ def post_number(b, state, ds, now, now_min, dry) -> str:
         b.log("  number of the day rejected by editor check:", number, label)
         return "skip"
     caption = "\n".join(["🔢 <b>Number of the day</b>", "", f"<b>{html.escape(number)}</b> · {html.escape(label)}", "",
-                         f'From: {html.escape(e["headline"])} · <a href="{html.escape(e["url"], quote=True)}">'
-                         f'{html.escape(e["source"])}</a>', "", "#AI #NumberOfTheDay"])
+                         f'The story: <b>{html.escape(e["headline"])}</b>', "", html.escape(e["summary"]), "",
+                         f'🔗 <a href="{html.escape(e["url"], quote=True)}">{html.escape(e["source"])}</a>', "",
+                         "#AI #NumberOfTheDay"])
     try:
         card = make_number_card(b, number, label, f'{e["source"]}  ·  {now.strftime("%d %b %Y")}')
     except Exception as ex:
