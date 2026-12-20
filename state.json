@@ -225,11 +225,14 @@
    "stats": {
     "tried": 4,
     "no_cands": 4,
-    "fallback": 4,
+    "fallback": 5,
     "rejects": {
      "name": 2
     }
-   }
+   },
+   "extras": [
+    "number"
+   ]
   }
  },
  "page_cache": {
