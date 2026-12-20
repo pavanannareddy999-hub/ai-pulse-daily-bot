@@ -2,10 +2,11 @@
 import re
 
 CATEGORIES = {"Models": "🧠", "Research": "🔬", "Robotics": "🦾", "Tools": "🛠", "Policy": "⚖️",
-              "Funding": "💰", "Hardware": "🔌", "India": "🇮🇳", "Other": "📰"}
+              "Funding": "💰", "Hardware": "🔌", "India": "🇮🇳", "Explainer": "📖", "Other": "📰"}
 CAT_COLORS = {"Models": (124, 92, 255), "Research": (31, 182, 255), "Robotics": (255, 138, 61),
               "Tools": (46, 212, 122), "Policy": (255, 200, 61), "Funding": (242, 201, 76),
-              "Hardware": (235, 87, 87), "India": (255, 153, 51), "Other": (136, 146, 176)}
+              "Hardware": (235, 87, 87), "India": (255, 153, 51), "Explainer": (236, 98, 170),
+              "Other": (136, 146, 176)}
 
 HN_QUERIES = ["AI", "LLM", "OpenAI", "Gemini", "Claude", "Anthropic", "robot", "model"]
 
@@ -52,12 +53,35 @@ STOPWORDS = set("the a an of to in on for and or with by at from is are new its 
                 "ai says said will can into over after more about launches launch releases release announces "
                 "announced unveils introduces".split())
 
-DESCRIPTION = ("Daily AI news: 4-5 posts a day, each linked to its original source (AI labs and top tech press). "
+DESCRIPTION = ("Daily AI news: 6-7 posts a day, each linked to its original source (AI labs and top tech press). "
                "Auto-curated with AI and fact-checked against the article.")
 WELCOME = ("👋 <b>Welcome!</b>\n\n"
-           "🤖 4-5 AI posts every day (news, a research paper in plain words, a tool of the day), "
+           "🤖 6-7 AI posts every day (news, a research paper in plain words, a tool of the day), "
            "a short recap around 10pm IST and a weekly roundup on Sundays.\n"
            "🔗 Every post links to the original source: AI labs' own announcements and trusted publishers only.\n"
            "✅ Posts are written by AI from the article itself and checked against it before publishing. "
            "Company claims are attributed, not presented as proven.\n"
            "🔕 Late-evening posts arrive silently.")
+
+
+# Weekly "AI term explainer": (display name, English Wikipedia article title). Text comes only from that article.
+TERMS = [("Large language model", "Large language model"), ("Transformer", "Transformer (deep learning architecture)"),
+         ("Retrieval-augmented generation", "Retrieval-augmented generation"),
+         ("Fine-tuning", "Fine-tuning (deep learning)"), ("RLHF", "Reinforcement learning from human feedback"),
+         ("Prompt engineering", "Prompt engineering"), ("AI hallucination", "Hallucination (artificial intelligence)"),
+         ("Diffusion model", "Diffusion model"), ("Neural network", "Neural network (machine learning)"),
+         ("Generative adversarial network", "Generative adversarial network"), ("Word embedding", "Word embedding"),
+         ("Overfitting", "Overfitting"), ("Gradient descent", "Gradient descent"),
+         ("Backpropagation", "Backpropagation"), ("Convolutional neural network", "Convolutional neural network"),
+         ("Attention mechanism", "Attention (machine learning)"), ("Knowledge distillation", "Knowledge distillation"),
+         ("Mixture of experts", "Mixture of experts"), ("Artificial general intelligence", "Artificial general intelligence"),
+         ("AI alignment", "AI alignment"), ("Computer vision", "Computer vision"),
+         ("Natural language processing", "Natural language processing"), ("Reinforcement learning", "Reinforcement learning"),
+         ("Supervised learning", "Supervised learning"), ("Unsupervised learning", "Unsupervised learning"),
+         ("Self-supervised learning", "Self-supervised learning"), ("Transfer learning", "Transfer learning"),
+         ("Federated learning", "Federated learning"), ("Neural scaling law", "Neural scaling law"),
+         ("Deepfake", "Deepfake"), ("Turing test", "Turing test"), ("Vector database", "Vector database"),
+         ("Synthetic data", "Synthetic data"), ("Intelligent agent", "Intelligent agent"),
+         ("Multimodal learning", "Multimodal learning"), ("Speech recognition", "Speech recognition"),
+         ("Machine translation", "Machine translation"), ("Recommender system", "Recommender system"),
+         ("Explainable AI", "Explainable artificial intelligence")]

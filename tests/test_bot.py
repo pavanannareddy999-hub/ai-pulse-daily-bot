@@ -13,10 +13,17 @@ def test_plan_is_deterministic_and_within_windows():
     for d in ["2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-27"]:
         plan = bot.plan_for(d)
         assert plan == bot.plan_for(d)
-        assert 4 <= len(plan) <= 5
+        assert 6 <= len(plan) <= 7
         mins = [m for m, _ in plan]
         assert mins == sorted(mins)
         assert all(any(w[0] * 60 + w[1] <= m <= w[2] * 60 + w[3] for w in bot.WINDOWS) for m in mins)
+
+
+def test_days_before_the_switch_keep_the_old_plan():
+    plan = bot.plan_for("2026-12-20")
+    assert 4 <= len(plan) <= 5
+    assert [k for _, k in plan].count("paper") == 1
+    assert [m for m, _ in plan] == [542, 720, 1036, 1218]       # unchanged from the plan the bot already ran
 
 
 def test_one_special_lane_per_day_never_first_slot():
@@ -25,7 +32,9 @@ def test_one_special_lane_per_day_never_first_slot():
         kinds = [k for _, k in bot.plan_for(day)]
         wd = datetime.strptime(day, "%Y-%m-%d").weekday()
         assert kinds[0] == "news"
-        assert kinds.count(expected[wd]) == 1 and len(set(kinds) - {"news"}) == 1
+        extra = {"term"} if wd in bot.TERM_WEEKDAYS else set()
+        assert kinds.count(expected[wd]) == 1 and set(kinds) - {"news"} == {expected[wd]} | extra
+        assert kinds.count("term") == len(extra)
 
 
 def test_quiet_hours():
@@ -111,6 +120,37 @@ def test_single_outlet_story_with_rumour_language_is_rejected(tgm, pipeline, sta
 def test_company_and_corroborated_sources_rank_before_single_outlet():
     cs = [dict(tier="press", solo=True), dict(tier="press"), dict(tier="primary")]
     assert [bot._source_rank(c) for c in cs] == [2, 1, 0]
+
+
+def test_weekly_term_explainer_posts_from_wikipedia_text(tgm, pipeline, state, monkeypatch):
+    st, ds = state
+    text = ARTICLE + " A large language model is a model trained on text. " * 3
+    monkeypatch.setattr(bot, "wiki_extract", lambda title: (text, "https://en.wikipedia.org/wiki/Large_language_model"))
+    pick = dict(PICK, headline="AI explained: Large language models",
+                summary="Acme Labs announced Orion-2, a language model with a 200,000 token context window.",
+                key_detail="The company said Orion-2 scored 81.5% on the MMLU benchmark in internal tests.")
+    monkeypatch.setattr(bot, "write_post", lambda c, a, k="news": dict(pick))
+    assert bot.run_slot("term", st, ds, False, False) is True
+    cap = tgm.photos[-1]["caption"]
+    assert "AI term explained" in cap and "#Explainer" in cap and "Read more" in cap
+    assert "summarised from the Wikipedia article" in cap
+    assert ds["posts"][-1]["kind"] == "term"
+
+
+def test_term_lane_skips_used_terms_and_missing_pages(tgm, pipeline, state, monkeypatch):
+    st, ds = state
+    st["posted_urls"].append("https://en.wikipedia.org/wiki/Large_language_model")
+    asked = []
+    monkeypatch.setattr(bot, "TERMS", [("LLM", "Large language model"), ("Gone", "Missing page"), ("Next", "Next one")])
+
+    def fake(title):
+        asked.append(title)
+        return ("", "") if title == "Missing page" else (ARTICLE, "https://en.wikipedia.org/wiki/" + title.replace(" ", "_"))
+    monkeypatch.setattr(bot, "wiki_extract", fake)
+    monkeypatch.setattr(bot, "post_one", lambda *a: False)
+    bot.post_term(st, ds, False, False)
+    assert asked == ["Large language model", "Missing page", "Next one"]
+    assert bot.norm_url("https://en.wikipedia.org/wiki/Next_one") in set(st["posted_urls"])
 
 
 # ---------- news pipeline ----------

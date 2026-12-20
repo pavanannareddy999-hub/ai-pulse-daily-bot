@@ -9,7 +9,7 @@ on:
         description: "What to do"
         type: choice
         default: auto
-        options: [auto, force_post, force_paper, force_tool, digest_now, weekly_now, report_now,
+        options: [auto, force_post, force_paper, force_tool, force_term, digest_now, weekly_now, report_now,
                   setup_channel, test_alert, retract, correction, rebuild_site]
       target:
         description: "retract/correction: source URL of the post, or 'last'"

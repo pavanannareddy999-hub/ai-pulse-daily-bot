@@ -2,7 +2,7 @@
 
 Public archive site + RSS, trust badges, share buttons, diversity guard, and an automated test suite are included (see sections below).
 
-4-5 posts a day at random times (IST): verified AI news, a "paper in plain words" and a "tool of the day", plus breaking news, a ~10pm recap and a Sunday weekly roundup with a poll. Gemini writes, GitHub Actions runs it.
+6-7 posts a day at random times (IST): verified AI news, a "paper in plain words" and a "tool of the day", plus breaking news, a ~10pm recap and a Sunday weekly roundup with a poll. Gemini writes, GitHub Actions runs it.
 
 ## How accuracy is enforced
 1. Allowlist only: AI labs' own sites (OpenAI, Google, DeepMind, Anthropic, Meta, Microsoft, NVIDIA, AWS, Hugging Face, Mistral, Cohere, Stability) and reputable press (TechCrunch, The Verge, MIT Tech Review, Ars Technica, Wired, VentureBeat, Reuters, Nature, Science, plus Inc42, Mint, Economic Times, The Hindu for India). Reddit/X/random sites are never a source. Hacker News is only a popularity signal and its links must be allowlisted.
@@ -16,7 +16,7 @@ Limit: this proves a post matches its source, not that the source is right - hen
 ## What it posts
 | Lane | When | Notes |
 |---|---|---|
-| News | 4-5 random times/day, 5 windows 07:30-21:30 | category tag, image card, source link in text + button, date, corroboration link |
+| News | 6-7 random times/day, 8 windows 07:30-21:30 | category tag, image card, source link in text + button, date, corroboration link |
 | Paper in plain words | Mon/Wed/Fri/Sun, replaces one news slot | from Hugging Face Daily Papers (arXiv fallback), written from the abstract, attributed to the authors |
 | Tool of the day | Tue/Thu/Sat, replaces one news slot | new GitHub AI repos, template post, "review before running" warning |
 | Breaking | within ~30 min, max 2/day, outside the schedule | major releases from OpenAI, Google, DeepMind, Anthropic, Meta, Mistral only; same verification |
@@ -104,3 +104,16 @@ Handled failures save state first, so nothing gets reposted. If the alert itself
 ## Source rule and photos
 - `TWO_SOURCE_RULE` (default `claims`): a press story with no second outlet is still posted if it passes every accuracy check and its article has no rumour language (reportedly, leaked, unconfirmed, sources say). It carries the "Single-outlet report" badge. Company announcements are tried first, then press stories confirmed by two outlets, then single-outlet ones. Set `all` to require a second outlet for every press story (safest, fewer posts).
 - Photos (`photos.py`, `PHOTOS=off` to disable): when an article names a physical product, device or robot, the bot searches Wikimedia Commons and replies to the post with up to 3 free-licensed photos (CC BY, CC BY-SA, CC0, public domain). A product name is used only if the article itself names it, logos, screenshots, portraits and similar files are skipped, and every photo is credited and labelled illustrative. It never copies images from news sites and never blocks a post if the search fails.
+
+## Weekly "AI term explained"
+Saturdays get one extra slot (`term`). The bot takes the next unused term from `TERMS` in `sources.py`, reads the introduction of its English Wikipedia article and writes a plain-words explainer from that text only. It passes the same quote, number and name checks and the Gemini fact-check as news, carries the "Explainer" badge and links to the Wikipedia article. Terms are never repeated; add more by editing `TERMS`. Test with the workflow mode `force_term`.
+
+## Extras that keep the channel busy (extras.py)
+All three use only posts the bot already published, and numbers and names are checked against that text.
+- **Number of the day** (daily, from 18:30): one figure from today's posts on a branded card. Skipped if fewer than 2 posts that day or no figure checks out.
+- **Friday quiz** (from 17:45): a one-question quiz poll built from one post of the last 7 days. The correct answer is set, the explanation shows after answering, and a reply names the source post. Options may only use names and numbers from that post, and a second Gemini pass must confirm the marked answer is the only correct one.
+- **Company spotlight** (Sunday, from 18:45): the company with the most stories this week (at least 2), as a list of the headlines and links already posted. No AI-written text.
+- **Cross-promotion**: the Sunday roundup ends with a line pointing to WarTech Daily. Change it with the variable `CROSSPROMO_LINE`, or set it to `off`.
+- **Term explainer** now runs on Wednesdays and Saturdays.
+- **Reactions**: turn them on in Telegram (channel > Manage > Reactions), no bot code needed.
+Each extra runs at most once a day, within 3 hours of its time, and never blocks the news schedule.

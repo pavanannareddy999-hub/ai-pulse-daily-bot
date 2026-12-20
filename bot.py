@@ -2,7 +2,7 @@
 """AI news -> Telegram channel bot (verified sources only).
 
 Runs every ~30 min on GitHub Actions. Lanes:
-  * news       - 4-5 random-time posts/day from allow-listed publishers, each verified against the article
+  * news       - 6-7 random-time posts/day from allow-listed publishers, each verified against the article
   * paper      - "Paper in plain words" (abstract-verified), Mon/Wed/Fri/Sun in place of one news slot
   * tool       - "Tool of the day" from GitHub facts only, Tue/Thu/Sat in place of one news slot
   * breaking   - major lab releases posted within ~30 min (max 2/day), outside the schedule
@@ -38,8 +38,9 @@ GEMINI_MODELS = [os.getenv("GEMINI_MODEL") or "gemini-flash-latest"] + [
 UA = "Mozilla/5.0 (compatible; AIPulseBot/1.0)"
 FALLBACKS = 0                   # counts Gemini calls answered by a fallback model (for the weekly report)
 
-# (start_hour, start_min, end_hour, end_min) local time; 4-5 of these 5 windows are used each day
-WINDOWS = [(7, 30, 9, 30), (10, 30, 12, 30), (14, 0, 16, 0), (17, 0, 19, 0), (19, 45, 21, 30)]
+# (start_hour, start_min, end_hour, end_min) local time; 6-7 of these 8 windows are used each day
+WINDOWS = [(7, 30, 9, 0), (9, 15, 10, 45), (11, 0, 12, 30), (12, 45, 14, 15), (14, 30, 16, 0), (16, 15, 17, 45),
+           (18, 0, 19, 30), (19, 45, 21, 30)]
 DIGEST_MIN = 22 * 60            # "Today in AI" recap due after 22:00
 WEEKLY_MIN = 20 * 60            # Sunday "Week in AI" + poll due after 20:00
 REPORT_MIN = 9 * 60             # Monday bot report (DM to you) due after 09:00
@@ -50,12 +51,17 @@ STALE_HOURS = 26                # alert you if nothing was posted for this long
 BREAKING_HOURS = 3              # a story counts as breaking if published within this many hours
 BREAKING_MAX_PER_DAY = 2
 KEEP_URLS, KEEP_TITLES = 800, 200
+WINDOWS_V1 = [(7, 30, 9, 30), (10, 30, 12, 30), (14, 0, 16, 0), (17, 0, 19, 0), (19, 45, 21, 30)]
+NEW_PLAN_FROM = "2026-12-21"        # first day on the 6-7 posts plan (earlier days keep the old plan)
+TERM_WEEKDAYS = {2, 5}            # Wednesday and Saturday also get an "AI term explained" slot
 PAPER_WEEKDAYS = {0, 2, 4, 6}   # Mon, Wed, Fri, Sun get a paper slot
 TOOL_WEEKDAYS = {1, 3, 5}       # Tue, Thu, Sat get a tool slot
 SITE_DIR = Path(os.getenv("SITE_DIR") or "docs")          # GitHub Pages folder (public archive site)
 MAX_PER_COMPANY = int(os.getenv("MAX_PER_COMPANY") or 3)  # diversity guard: scheduled posts per company per day
 # "claims" (default): a press story without a second outlet is allowed unless the article itself uses rumour /
 # unconfirmed language. "all": every press story needs a second outlet (safest, fewer posts).
+CROSSPROMO_LINE = os.getenv("CROSSPROMO_LINE") or ("🛡 Also from us: WarTech Daily, weapons and defence tech "
+                                                  "explained: https://t.me/wartechdaily")   # set to "off" to remove
 TWO_SOURCE_RULE = (os.getenv("TWO_SOURCE_RULE") or "claims").strip().lower()
 UNCONFIRMED = re.compile(r"\b(reportedly|rumou?rs?|rumou?red|allegedly|unconfirmed|leak(?:ed|s)?|speculat\w+|"
                          r"according to (?:people|sources)|sources (?:say|said|familiar)|people familiar|"
@@ -71,6 +77,7 @@ DOMAIN_COMPANY = {"openai.com": "OpenAI", "blog.google": "Google", "deepmind.goo
                   "anthropic.com": "Anthropic", "ai.meta.com": "Meta", "microsoft.com": "Microsoft",
                   "nvidia.com": "NVIDIA", "aws.amazon.com": "Amazon", "mistral.ai": "Mistral"}
 
+import extras  # noqa: E402
 import photos  # noqa: E402
 from sources import *  # noqa: E402,F401,F403  (static lists live in sources.py)
 
@@ -137,18 +144,22 @@ def day_state(state: dict, day: str) -> dict:
 
 # ---------- schedule ----------
 def plan_for(day: str) -> list[tuple[int, str]]:
-    """Deterministic random plan: [(minutes-since-midnight, kind)] for 4-5 posts. One slot may be paper/tool."""
+    """Deterministic random plan: [(minutes-since-midnight, kind)] for 6-7 posts. One slot may be paper/tool."""
     rng = random.Random(f"{day}-aipulse")
-    n = rng.choice([4, 5])
+    legacy = day < NEW_PLAN_FROM                       # days already in progress keep their old 4-5 slot plan
+    windows = WINDOWS_V1 if legacy else WINDOWS
+    n = rng.choice([4, 5] if legacy else [6, 7])
     times = []
-    for w in sorted(rng.sample(range(len(WINDOWS)), n)):
-        sh, sm, eh, em = WINDOWS[w]
+    for w in sorted(rng.sample(range(len(windows)), n)):
+        sh, sm, eh, em = windows[w]
         times.append(rng.randint(sh * 60 + sm, eh * 60 + em))
     kinds = ["news"] * n
     wd = datetime.strptime(day, "%Y-%m-%d").weekday()
     special = "paper" if wd in PAPER_WEEKDAYS else "tool" if wd in TOOL_WEEKDAYS else None
     if special:
         kinds[rng.randrange(1, n)] = special        # never the first slot of the day
+    if not legacy and wd in TERM_WEEKDAYS:
+        kinds[rng.choice([i for i, k in enumerate(kinds) if k == "news" and i >= 1])] = "term"
     return list(zip(times, kinds))
 
 
@@ -527,6 +538,10 @@ def write_post(cand: dict, article: str, kind: str = "news") -> dict:
         extra = ("This is a research paper abstract. Explain it in plain words for a general audience, and attribute "
                  "everything to the authors ('the authors report...', 'the paper proposes...'). Do not add context "
                  "or claims about importance that the abstract does not state. Category must be Research.\n")
+    if kind == "term":
+        extra = ("This is the introduction of a Wikipedia article about an AI concept. Write a plain-words explainer "
+                 "for a general audience: what it is and why it matters, using only what the text says. The headline "
+                 "must start with 'AI explained: '. Category must be Explainer. image_queries must be [].\n")
     prompt = (
         "Write a short Telegram news post using ONLY facts stated in the ARTICLE below. Rules:\n"
         "- Never add facts, numbers, names, dates or context from your own knowledge.\n"
@@ -655,6 +670,8 @@ def trust_badge(kind: str, cand: dict, breaking: bool = False) -> str:
     """One line telling readers how solid the claim is. Derived only from how the story was sourced."""
     if kind == "paper":
         return "📄 arXiv preprint · authors' own claims, peer review not confirmed"
+    if kind == "term":
+        return "📖 Explainer · summarised from the Wikipedia article"
     if kind == "tool":
         return "🧰 Open-source project · stats from GitHub"
     if (cand.get("tier") or tier_of(cand.get("url", ""))) == "primary":
@@ -829,7 +846,8 @@ def send_alert(text: str):
 
 def build_post(pick: dict, cand: dict, date: str, also, kind: str = "news", breaking: bool = False,
                badge: str = "") -> str:
-    cat = "Research" if kind == "paper" else (pick.get("category") if pick.get("category") in CATEGORIES else "Other")
+    cat = "Research" if kind == "paper" else "Explainer" if kind == "term" else \
+        (pick.get("category") if pick.get("category") in CATEGORIES else "Other")
     tag_list, seen = [], set()
     for t in list(pick.get("hashtags", []))[:3] + ["AI"]:          # always end with #AI, never twice
         t = re.sub(r"\W", "", str(t))
@@ -842,9 +860,11 @@ def build_post(pick: dict, cand: dict, date: str, also, kind: str = "news", brea
         head = "🚨 <b>BREAKING</b> · " + head
     elif kind == "paper":
         head += " · Paper in plain words"
+    elif kind == "term":
+        head += " · AI term explained"
     parts = [head, "", f"<b>{html.escape(pick['headline'])}</b>", "",
              html.escape(pick["summary"]), "", f"📌 {html.escape(pick['key_detail'])}", ""]
-    label = "📄 Paper" if kind == "paper" else "🔗 Source"
+    label = "📄 Paper" if kind == "paper" else "📖 Read more" if kind == "term" else "🔗 Source"
     line = f'{label}: <a href="{html.escape(cand["url"], quote=True)}">{html.escape(cand["source"])}</a>'
     if date:
         line += f" ({html.escape(fmt_date(date))})"
@@ -931,7 +951,7 @@ def run_pipeline(state, ds, cands, dry, silent, kind="news", breaking=False, ran
             article, art_date = cand["text"], cand.get("date", "")
         else:
             article, art_date, _ = fetch_article(cand["url"])
-        if len(article) < (400 if kind == "paper" else 600):
+        if len(article) < (400 if kind in ("paper", "term") else 600):
             log("  article too short / unreadable - skipped")
             reject(state, ds, cand, "unreadable")
             continue
@@ -954,12 +974,13 @@ def run_pipeline(state, ds, cands, dry, silent, kind="news", breaking=False, ran
             reject(state, ds, cand, reason_key(problems[0]))
             continue
 
-        cat = "Research" if kind == "paper" else (pick.get("category") if pick.get("category") in CATEGORIES else "Other")
+        cat = "Research" if kind == "paper" else "Explainer" if kind == "term" else \
+            (pick.get("category") if pick.get("category") in CATEGORIES else "Other")
         date = cand.get("date") or art_date
         badge = trust_badge(kind, cand, breaking)
         text = build_post(pick, cand, date, cand.get("also"), kind, breaking, badge)
         card = safe_card(pick["headline"], cat, f"{cand['source']}" + (f"  ·  {fmt_date(date)}" if date else ""),
-                         "Breaking" if breaking else "Paper" if kind == "paper" else "")
+                         "Breaking" if breaking else "Paper" if kind == "paper" else "Explainer" if kind == "term" else "")
         if dry:
             log(f"--- DRY RUN POST (passed all checks, silent={silent}, card={'yes' if card else 'no'}) ---\n" + text)
             if kind == "news":
@@ -1032,6 +1053,36 @@ def post_paper(state, ds, dry, silent) -> bool:
     return run_pipeline(state, ds, cands, dry, silent, "paper")
 
 
+def wiki_extract(title: str) -> tuple[str, str]:
+    """(plain-text intro, canonical url) of an English Wikipedia article, or ("", "")."""
+    r = requests.get("https://en.wikipedia.org/w/api.php", timeout=20, headers={"User-Agent": UA}, params={
+        "action": "query", "prop": "extracts|pageprops", "exintro": 1, "explaintext": 1, "redirects": 1,
+        "titles": title.split("#")[0], "format": "json"})
+    r.raise_for_status()
+    page = next(iter((r.json().get("query") or {}).get("pages", {}).values()), {})
+    if page.get("missing") is not None or "disambiguation" in (page.get("pageprops") or {}):
+        return "", ""
+    return (page.get("extract") or "").strip()[:4500], "https://en.wikipedia.org/wiki/" + quote(page.get("title", "").replace(" ", "_"), safe="()_,-")
+
+
+def post_term(state, ds, dry, silent) -> bool:
+    """Weekly 'AI term explained'. Text comes only from the term's Wikipedia introduction, then the usual checks."""
+    seen = set(state["posted_urls"]) | set(state["rejected"])
+    for name, title in TERMS:
+        try:
+            text, url = wiki_extract(title)
+        except Exception as e:
+            log("  wikipedia lookup failed:", e)
+            return False
+        if not text or norm_url(url) in seen:
+            continue
+        cand = {"title": name, "url": url, "source": "Wikipedia", "snippet": text[:200], "score": 0, "text": text,
+                "date": "", "ts": None, "also": None}
+        return run_pipeline(state, ds, [cand], dry, silent, "term", ranked=[0])
+    log("No unused terms left.")
+    return False
+
+
 def post_tool(state, ds, dry, silent) -> bool:
     seen = set(state["posted_urls"])
     cands = [c for c in get_tool_candidates() if norm_url(c["url"]) not in seen]
@@ -1075,6 +1126,8 @@ def run_slot(kind, state, ds, dry, silent) -> bool:
         ok = post_paper(state, ds, dry, silent)
     elif kind == "tool":
         ok = post_tool(state, ds, dry, silent)
+    elif kind == "term":
+        ok = post_term(state, ds, dry, silent)
     return ok or post_one(state, ds, dry, silent)       # special lanes fall back to news
 
 
@@ -1164,6 +1217,7 @@ def post_weekly(state, now, dry) -> bool:
         f'{i}. {CATEGORIES.get(p.get("category"), "📰")} {html.escape(p["headline"])} - '
         f'<a href="{html.escape(p["url"], quote=True)}">{html.escape(p["source"])}</a>'
         for i, p in enumerate(chosen, 1)]
+        + (["", html.escape(CROSSPROMO_LINE)] if CROSSPROMO_LINE.strip().lower() != "off" else [])
         + (["", f"📣 Know someone who follows AI? Forward this post or share the channel: {channel_link()}"]
            if channel_link() else []) + ["", "#AI #WeekInAI"])
     options = [p["headline"][:100] for p in chosen[:4]]
@@ -1384,6 +1438,14 @@ def main():
         return handle_failure(e)
 
 
+def run_extras(state, ds, now, now_min, dry) -> bool:
+    try:
+        return extras.run_due(sys.modules[__name__], state, ds, now, now_min, dry)
+    except Exception as e:                          # an extra must never break the schedule
+        log("extra error:", e)
+        return False
+
+
 def _main():
     global CURRENT_STATE
     mode = os.getenv("MODE") or "auto"
@@ -1422,8 +1484,8 @@ def _main():
         post_digest(state, ds, now.strftime("%d %b"), dry)
     elif mode == "weekly_now":
         post_weekly(state, now, dry)
-    elif mode in ("force_post", "force_paper", "force_tool"):
-        run_slot({"force_post": "news", "force_paper": "paper", "force_tool": "tool"}[mode], state, ds, dry,
+    elif mode in ("force_post", "force_paper", "force_tool", "force_term"):
+        run_slot({"force_post": "news", "force_paper": "paper", "force_tool": "tool", "force_term": "term"}[mode], state, ds, dry,
                  is_quiet(now_min))
     else:
         try:
@@ -1460,6 +1522,8 @@ def _main():
                 state["report"] = week
             else:
                 log(build_report(state, now))
+        elif run_extras(state, ds, now, now_min, dry):
+            pass
         else:
             log("Nothing due.")
 
