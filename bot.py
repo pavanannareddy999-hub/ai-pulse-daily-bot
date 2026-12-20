@@ -483,13 +483,19 @@ def rank_candidates(cands: list[dict], kind: str = "news") -> list[int]:
         task = ("choose up to 3 research papers that a general tech audience can understand and care about "
                 "(a clear result, new capability or notable finding; not narrow or purely incremental work).")
     else:
-        lines = [f"[{i}] ({c['source']}) {c['title']}" for i, c in enumerate(cands)]
+        lines = [f"[{i}] ({c['source']}{', company' if c.get('tier') == 'primary' else ''}) {c['title']}"
+                 for i, c in enumerate(cands)]
         task = ("choose up to 3 headlines that are clearly about AI, concrete (a release, result, product, research "
-                "finding, funding or policy event - not opinion or listicles) and most newsworthy. Prefer variety.")
+                "finding, funding or policy event - not opinion or listicles) and most newsworthy. Prefer variety. "
+                "Prefer items published by the company or lab itself (marked 'company') over press coverage, "
+                "unless the press story is clearly much bigger.")
     prompt = ("You curate a Telegram channel about AI. From the numbered candidates below " + task +
               ' Return JSON: {"ranked": [indices, best first]}. Return an empty list if none qualify.\n\n'
               + "\n".join(lines))
-    return [i for i in gemini_json(prompt, 0.3).get("ranked", []) if isinstance(i, int) and 0 <= i < len(cands)]
+    ranked = [i for i in gemini_json(prompt, 0.3).get("ranked", []) if isinstance(i, int) and 0 <= i < len(cands)]
+    if kind in ("news", "breaking"):                 # company / primary sources are tried before press outlets
+        ranked.sort(key=lambda i: cands[i].get("tier") != "primary")
+    return ranked
 
 
 def pick_major(cands: list[dict]):
@@ -962,7 +968,7 @@ def post_one(state, ds, dry, silent) -> bool:
             continue
         kept.append(toks)
         cands.append(c)
-    cands = sorted(cands, key=lambda c: -c["score"])[:25]
+    cands = sorted(cands, key=lambda c: (c["tier"] != "primary", -c["score"]))[:25]
     log(f"{len(cands)} trusted, non-duplicate candidates (of {len(pool)} fresh); "
         f"diversity guard skipped {skipped_company}")
     if not cands:

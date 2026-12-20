@@ -84,6 +84,14 @@ def test_verify_accepts_titlecase_verb_forms_but_not_invented_names():
     assert any("zephyrix" in x for x in bot.verify_local(bad, art))
 
 
+def test_rank_tries_primary_sources_before_press(monkeypatch):
+    cs = [dict(title="a", source="Press", url="u1", score=9, snippet="", tier="press"),
+          dict(title="b", source="OpenAI", url="u2", score=1, snippet="", tier="primary"),
+          dict(title="c", source="Press", url="u3", score=5, snippet="", tier="press")]
+    monkeypatch.setattr(bot, "gemini_json", lambda *a, **k: {"ranked": [0, 2, 1]})
+    assert bot.rank_candidates(cs, "news")[0] == 1
+
+
 # ---------- news pipeline ----------
 def test_post_one_posts_card_records_state_and_archive(tgm, pipeline, state, tmp_path):
     st, ds = state
