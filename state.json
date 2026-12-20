@@ -190,7 +190,7 @@
    "breaking": 0,
    "stats": {
     "tried": 3,
-    "no_cands": 2,
+    "no_cands": 3,
     "fallback": 4,
     "rejects": {
      "name": 2
