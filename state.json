@@ -67,7 +67,9 @@
   "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock",
   "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium",
   "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-  "https://economictimes.indiatimes.com/tech/artificial-intelligence/south-korea-eyes-ai-exports-as-foreign-interest-grows-deputy-pm-says/articleshow/136846997.cms"
+  "https://economictimes.indiatimes.com/tech/artificial-intelligence/south-korea-eyes-ai-exports-as-foreign-interest-grows-deputy-pm-says/articleshow/136846997.cms",
+  "https://economictimes.indiatimes.com/tech/artificial-intelligence/openai-says-its-researchers-often-cant-tell-what-their-ai-tools-decided-even-on-key-choices/articleshow/136867779.cms",
+  "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore"
  ],
  "days": {
   "2026-12-19": {
@@ -139,10 +141,12 @@
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 0,
+    "tried": 2,
     "no_cands": 0,
-    "fallback": 0,
-    "rejects": {}
+    "fallback": 2,
+    "rejects": {
+     "name": 2
+    }
    }
   }
  },
