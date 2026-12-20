@@ -75,6 +75,15 @@ def test_verify_rejects_invented_number_name_and_quote():
     assert bot.verify_local(dict(PICK, claims=[]), ARTICLE)
 
 
+def test_verify_accepts_titlecase_verb_forms_but_not_invented_names():
+    art = "Amazon said SageMaker now lets teams add numeric targets. The company is introducing new options."
+    ok = {"headline": "Amazon SageMaker Adds Numeric Targets", "summary": "Teams can add targets.",
+          "key_detail": "Amazon is Introducing options.", "claims": [{"quote": "SageMaker now lets teams add numeric targets"}]}
+    assert bot.verify_local(ok, art) == []
+    bad = dict(ok, summary="Teams can add targets, says Zephyrix.")
+    assert any("zephyrix" in x for x in bot.verify_local(bad, art))
+
+
 # ---------- news pipeline ----------
 def test_post_one_posts_card_records_state_and_archive(tgm, pipeline, state, tmp_path):
     st, ds = state

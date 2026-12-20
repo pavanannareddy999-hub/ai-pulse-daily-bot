@@ -412,6 +412,12 @@ def entities_in(s: str) -> set:
     return ents
 
 
+def _stem_in(e: str, art: str) -> bool:
+    """Title-case headlines capitalise verbs ('Adds', 'Introduces'); accept them if their stem is in the article."""
+    base = re.sub(r"(ing|ed|es|s)$", "", e)
+    return len(base) >= 3 and base in art
+
+
 def verify_local(pick: dict, article: str) -> list[str]:
     """Hard programmatic checks. Returns a list of problems (empty = pass)."""
     problems = []
@@ -428,7 +434,7 @@ def verify_local(pick: dict, article: str) -> list[str]:
     for n in numbers_in(text) - art_nums:
         problems.append(f"number not in article: {n}")
     for e in entities_in(text):
-        if e not in art:
+        if e not in art and not _stem_in(e, art):
             problems.append(f"name/term not in article: {e}")
     return problems
 
