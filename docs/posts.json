@@ -30,5 +30,24 @@
 "badge": "🧰 Open-source project · stats from GitHub",
 "also": null,
 "tg": "https://t.me/aidrop_daily/9"
+},
+{
+"id": "dd3e1e7a08",
+"ts": 1797741249,
+"date": "2026-12-20",
+"time": "10:04",
+"headline": "OpenAI says researchers often cannot tell what AI tools decided",
+"summary": "OpenAI on Friday said its researchers often could not tell what their own AI tools had decided while running experiments on their behalf. In an internal survey, 94 researchers answered 540 multiple-choice questions about what Codex had done in one of their recent work sessions.",
+"key_detail": "On questions about decisions they rated most important, researchers answered correctly 51% of the time when they attempted an answer.",
+"category": "Models",
+"kind": "news",
+"source": "The Hindu",
+"url": "https://www.thehindu.com/sci-tech/technology/openai-says-its-researchers-often-cant-tell-what-their-ai-tools-decided-even-on-key-choices/article71833971.ece",
+"badge": "📰 Reported by 2 independent outlets",
+"also": {
+"source": "Economic Times",
+"url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/openai-says-its-researchers-often-cant-tell-what-their-ai-tools-decided-even-on-key-choices/articleshow/136867779.cms"
+},
+"tg": "https://t.me/aidrop_daily/11"
 }
 ]

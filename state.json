@@ -3,7 +3,9 @@
   "https://openai.com/index/introducing-gpt-live-1-2",
   "https://openai.com/business/customer-stories/qodo",
   "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations",
-  "https://github.com/lymvista/DeskDive"
+  "https://github.com/lymvista/DeskDive",
+  "https://www.thehindu.com/sci-tech/technology/openai-says-its-researchers-often-cant-tell-what-their-ai-tools-decided-even-on-key-choices/article71833971.ece",
+  "https://economictimes.indiatimes.com/tech/artificial-intelligence/openai-says-its-researchers-often-cant-tell-what-their-ai-tools-decided-even-on-key-choices/articleshow/136867779.cms"
  ],
  "posted_titles": [
   [
@@ -61,6 +63,39 @@
    "deskdive",
    "lymvista",
    "tool"
+  ],
+  [
+   "choices",
+   "decided",
+   "even",
+   "key",
+   "often",
+   "openai",
+   "researchers",
+   "tell",
+   "their",
+   "tools"
+  ],
+  [
+   "cannot",
+   "decided",
+   "often",
+   "openai",
+   "researchers",
+   "tell",
+   "tools"
+  ],
+  [
+   "choices",
+   "decided",
+   "even",
+   "key",
+   "often",
+   "openai",
+   "researchers",
+   "tell",
+   "their",
+   "tools"
   ]
  ],
  "rejected": [
@@ -135,15 +170,28 @@
    }
   },
   "2026-12-20": {
-   "done": [],
+   "done": [
+    0
+   ],
    "missed": [],
-   "posts": [],
+   "posts": [
+    {
+     "headline": "OpenAI says researchers often cannot tell what AI tools decided",
+     "url": "https://www.thehindu.com/sci-tech/technology/openai-says-its-researchers-often-cant-tell-what-their-ai-tools-decided-even-on-key-choices/article71833971.ece",
+     "source": "The Hindu",
+     "category": "Models",
+     "kind": "news",
+     "message_id": 11,
+     "chat": "@aidrop_daily",
+     "company": "OpenAI"
+    }
+   ],
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 2,
+    "tried": 3,
     "no_cands": 0,
-    "fallback": 2,
+    "fallback": 4,
     "rejects": {
      "name": 2
     }
@@ -465,5 +513,5 @@
    }
   }
  },
- "last_post_ts": 1797685418.6383588
+ "last_post_ts": 1797741249.2331684
 }
