@@ -53,7 +53,13 @@ KEEP_URLS, KEEP_TITLES = 800, 200
 PAPER_WEEKDAYS = {0, 2, 4, 6}   # Mon, Wed, Fri, Sun get a paper slot
 TOOL_WEEKDAYS = {1, 3, 5}       # Tue, Thu, Sat get a tool slot
 SITE_DIR = Path(os.getenv("SITE_DIR") or "docs")          # GitHub Pages folder (public archive site)
-MAX_PER_COMPANY = int(os.getenv("MAX_PER_COMPANY") or 2)  # diversity guard: scheduled posts per company per day
+MAX_PER_COMPANY = int(os.getenv("MAX_PER_COMPANY") or 3)  # diversity guard: scheduled posts per company per day
+# "claims" (default): a press story without a second outlet is allowed unless the article itself uses rumour /
+# unconfirmed language. "all": every press story needs a second outlet (safest, fewer posts).
+TWO_SOURCE_RULE = (os.getenv("TWO_SOURCE_RULE") or "claims").strip().lower()
+UNCONFIRMED = re.compile(r"\b(reportedly|rumou?rs?|rumou?red|allegedly|unconfirmed|leak(?:ed|s)?|speculat\w+|"
+                         r"according to (?:people|sources)|sources (?:say|said|familiar)|people familiar|"
+                         r"not (?:yet )?confirmed)\b", re.I)
 ARCHIVE_DIRTY = False
 COMPANY_KEYWORDS = [("OpenAI", r"openai|chatgpt|\bgpt-?\d|\bsora\b|\bcodex\b"),
                     ("Google", r"google|gemini|deepmind|alphafold|\bgemma\b"),
@@ -65,6 +71,7 @@ DOMAIN_COMPANY = {"openai.com": "OpenAI", "blog.google": "Google", "deepmind.goo
                   "anthropic.com": "Anthropic", "ai.meta.com": "Meta", "microsoft.com": "Microsoft",
                   "nvidia.com": "NVIDIA", "aws.amazon.com": "Amazon", "mistral.ai": "Mistral"}
 
+import photos  # noqa: E402
 from sources import *  # noqa: E402,F401,F403  (static lists live in sources.py)
 
 # ---------- helpers ----------
@@ -477,6 +484,11 @@ def gemini_json(prompt: str, temperature: float = 0.2) -> dict:
     raise RuntimeError(f"All Gemini models failed. Last: {last}")
 
 
+def _source_rank(c: dict) -> int:
+    """0 = company announcement, 1 = press confirmed by a second outlet, 2 = single-outlet press."""
+    return 0 if c.get("tier") == "primary" else 2 if c.get("solo") else 1
+
+
 def rank_candidates(cands: list[dict], kind: str = "news") -> list[int]:
     if kind == "paper":
         lines = [f"[{i}] {c['title']} ({c['score']} upvotes) - {c['snippet'][:160]}" for i, c in enumerate(cands)]
@@ -494,7 +506,7 @@ def rank_candidates(cands: list[dict], kind: str = "news") -> list[int]:
               + "\n".join(lines))
     ranked = [i for i in gemini_json(prompt, 0.3).get("ranked", []) if isinstance(i, int) and 0 <= i < len(cands)]
     if kind in ("news", "breaking"):                 # company / primary sources are tried before press outlets
-        ranked.sort(key=lambda i: cands[i].get("tier") != "primary")
+        ranked.sort(key=lambda i: _source_rank(cands[i]))
     return ranked
 
 
@@ -528,7 +540,9 @@ def write_post(cand: dict, article: str, kind: str = "news") -> dict:
         '"category": "one of: Models, Research, Robotics, Tools, Policy, Funding, Hardware, India (mainly about '
         'Indian companies/policy/market), Other", '
         '"claims": [{"text": "claim in the post", "quote": "exact verbatim quote from the article, 20+ chars"}], '
-        '"hashtags": ["3 single-word tags"]}\n'
+        '"hashtags": ["3 single-word tags"], '
+        '"image_queries": ["up to 3 names of physical products, devices or robots that the article names, e.g. '
+        '\'Boston Dynamics Atlas\'; no people, logos, software or abstract ideas; [] if none"]}\n'
         'If the article does not contain enough concrete information, return {"skip": true}.\n\n'
         f"ARTICLE TITLE: {cand['title']}\nARTICLE TEXT:\n{article}")
     return gemini_json(prompt, 0.2)
@@ -888,6 +902,26 @@ def reject(state, ds, cand, key):
     ds["stats"]["rejects"][key] = ds["stats"]["rejects"].get(key, 0) + 1
 
 
+def send_photos(pick: dict, article: str, reply_to: int):
+    """Optional follow-up album of free-licensed illustrative photos. Never blocks or breaks the post."""
+    try:
+        imgs = photos.find_images(pick, article)
+        if not imgs:
+            return
+        common = {"chat_id": target_channel(), "disable_notification": True, "reply_to_message_id": reply_to,
+                  "allow_sending_without_reply": True}
+        cap = photos.caption(imgs)
+        if len(imgs) == 1:
+            tg("sendPhoto", photo=imgs[0]["url"], caption=cap, parse_mode="HTML", **common)
+        else:
+            media = [{"type": "photo", "media": i["url"]} for i in imgs]
+            media[0].update({"caption": cap, "parse_mode": "HTML"})
+            tg("sendMediaGroup", media=media, **common)
+        log(f"  sent {len(imgs)} illustrative photo(s)")
+    except Exception as e:                                     # photos are a bonus; the post is already out
+        log("  photos skipped:", e)
+
+
 def run_pipeline(state, ds, cands, dry, silent, kind="news", breaking=False, ranked=None) -> bool:
     for idx in (ranked if ranked is not None else rank_candidates(cands, kind))[:3]:
         cand = cands[idx]
@@ -900,6 +934,10 @@ def run_pipeline(state, ds, cands, dry, silent, kind="news", breaking=False, ran
         if len(article) < (400 if kind == "paper" else 600):
             log("  article too short / unreadable - skipped")
             reject(state, ds, cand, "unreadable")
+            continue
+        if cand.get("solo") and UNCONFIRMED.search(article):
+            log("  single-outlet story uses rumour/unconfirmed language - skipped")
+            reject(state, ds, cand, "unconfirmed")
             continue
         pick = write_post(cand, article, kind)
         if pick.get("skip") or not all(k in pick for k in ("headline", "summary", "key_detail")):
@@ -924,12 +962,16 @@ def run_pipeline(state, ds, cands, dry, silent, kind="news", breaking=False, ran
                          "Breaking" if breaking else "Paper" if kind == "paper" else "")
         if dry:
             log(f"--- DRY RUN POST (passed all checks, silent={silent}, card={'yes' if card else 'no'}) ---\n" + text)
+            if kind == "news":
+                log("photos that would be added:", [i["page"] for i in photos.find_images(pick, article)] or "none")
             if card:
                 Path("card_preview.png").write_bytes(card)
             return True
         mid = send_telegram(text, cand["url"], silent, card, share_title=pick["headline"])
         if is_staging():
             send_telegram(evidence_note(pick, cand), silent=True, reply_to=mid)
+        if kind == "news":
+            send_photos(pick, article, mid)
         record_post(state, ds, cand, pick["headline"], cat, "breaking" if breaking else kind, mid, cand.get("also"),
                     pick, badge)
         log("Posted:", cand["title"])
@@ -965,10 +1007,12 @@ def post_one(state, ds, dry, silent) -> bool:
         c["also"] = find_corroboration(c, pool)
         # press stories need a second independent publisher; primary = the company itself
         if c["tier"] == "press" and not c["also"]:
-            continue
+            if TWO_SOURCE_RULE == "all":
+                continue
+            c["solo"] = True                         # single-outlet: allowed, but screened for rumour language
         kept.append(toks)
         cands.append(c)
-    cands = sorted(cands, key=lambda c: (c["tier"] != "primary", -c["score"]))[:25]
+    cands = sorted(cands, key=lambda c: (_source_rank(c), -c["score"]))[:25]
     log(f"{len(cands)} trusted, non-duplicate candidates (of {len(pool)} fresh); "
         f"diversity guard skipped {skipped_company}")
     if not cands:

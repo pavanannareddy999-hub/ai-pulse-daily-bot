@@ -92,6 +92,27 @@ def test_rank_tries_primary_sources_before_press(monkeypatch):
     assert bot.rank_candidates(cs, "news")[0] == 1
 
 
+def test_single_outlet_press_story_allowed_in_claims_mode(tgm, pipeline, state):
+    st, ds = state
+    pipeline([cand("Startup unveils model", "https://techcrunch.com/a", "TechCrunch")])
+    assert bot.post_one(st, ds, False, False) is True
+    assert "Single-outlet report" in tgm.photos[-1]["caption"]
+
+
+def test_single_outlet_story_with_rumour_language_is_rejected(tgm, pipeline, state, monkeypatch):
+    st, ds = state
+    monkeypatch.setattr(bot, "fetch_article", lambda u: (ARTICLE + " The model was reportedly leaked.", "", "t"))
+    pipeline([cand("Startup unveils model", "https://techcrunch.com/a", "TechCrunch")])
+    monkeypatch.setattr(bot, "fetch_article", lambda u: (ARTICLE + " The model was reportedly leaked.", "", "t"))
+    assert bot.post_one(st, ds, False, False) is False
+    assert ds["stats"]["rejects"].get("unconfirmed") == 1
+
+
+def test_company_and_corroborated_sources_rank_before_single_outlet():
+    cs = [dict(tier="press", solo=True), dict(tier="press"), dict(tier="primary")]
+    assert [bot._source_rank(c) for c in cs] == [2, 1, 0]
+
+
 # ---------- news pipeline ----------
 def test_post_one_posts_card_records_state_and_archive(tgm, pipeline, state, tmp_path):
     st, ds = state
@@ -125,7 +146,8 @@ def test_rejected_story_is_not_posted_and_never_retried(tgm, pipeline, state, mo
     assert ds["stats"]["no_cands"] == 1
 
 
-def test_press_story_needs_second_publisher(tgm, pipeline, state):
+def test_press_story_needs_second_publisher_when_rule_is_all(tgm, pipeline, state, monkeypatch):
+    monkeypatch.setattr(bot, "TWO_SOURCE_RULE", "all")
     st, ds = state
     pipeline([cand("Startup unveils model", "https://techcrunch.com/a", "TechCrunch")])
     assert bot.post_one(st, ds, False, False) is False
@@ -146,6 +168,7 @@ def test_same_story_from_other_outlet_is_not_reposted(tgm, pipeline, state):
 
 def test_company_diversity_guard(tgm, pipeline, state, monkeypatch):
     st, ds = state
+    monkeypatch.setattr(bot, "MAX_PER_COMPANY", 2)
     ds["posts"] += [{"company": "OpenAI"}, {"company": "OpenAI"}]
     pipeline([cand("OpenAI ships another model", "https://openai.com/index/c")])
     assert bot.post_one(st, ds, False, False) is False                    # guard skips a third OpenAI post

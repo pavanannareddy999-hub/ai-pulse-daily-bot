@@ -7,6 +7,7 @@ import pytest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import bot  # noqa: E402
+import photos  # noqa: E402
 
 ARTICLE = ("Acme Labs today announced Orion-2, a language model with a 200,000 token context window. "
            "The company said Orion-2 scored 81.5% on the MMLU benchmark in internal tests. ") * 6
@@ -55,7 +56,7 @@ def env(tmp_path, monkeypatch):
                      GEMINI_API_KEY="k", ALERT_CHAT_ID="42", POST_TARGET="live", CHANNEL_HANDLE="@live").items():
         monkeypatch.setenv(k, v)
     for k in ("MODE", "DRY_RUN", "TARGET_POST", "NOTE", "WEBHOOK_URL", "BUTTONDOWN_API_KEY", "SITE_URL",
-              "MAX_PER_COMPANY"):
+              "MAX_PER_COMPANY", "TWO_SOURCE_RULE", "PHOTOS"):
         monkeypatch.delenv(k, raising=False)
     monkeypatch.setattr(bot, "STATE_FILE", tmp_path / "state.json")
     monkeypatch.setattr(bot, "SITE_DIR", tmp_path / "docs")
@@ -66,6 +67,7 @@ def env(tmp_path, monkeypatch):
         raise AssertionError(f"unmocked network call: {a[:1]}")
     monkeypatch.setattr(bot.requests, "get", no_net)
     monkeypatch.setattr(bot.requests, "post", no_net)
+    monkeypatch.setattr(bot, "send_photos", lambda pick, article, mid: None)
 
 
 @pytest.fixture

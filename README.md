@@ -37,7 +37,7 @@ If a paper/tool slot has nothing suitable it falls back to news. Posts after 21:
 Posts in a public channel get a "📤 Share" button next to "Read the source" (it links to the post itself, so it needs a public @username channel; private/staging channels skip it). The Sunday roundup ends with an invite line.
 
 ### Diversity guard
-Scheduled news posts are limited to 2 per company per day (variable `MAX_PER_COMPANY`). Breaking news is exempt.
+Scheduled news posts are limited to 3 per company per day (variable `MAX_PER_COMPANY`, default 3). Breaking news is exempt.
 
 ## Setup (10 min)
 1. Telegram: @BotFather -> /newbot -> copy token.
@@ -49,7 +49,7 @@ Scheduled news posts are limited to 2 per company per day (variable `MAX_PER_COM
 7. Repo -> Settings -> Secrets and variables -> Actions:
    - Secrets: TELEGRAM_BOT_TOKEN, TELEGRAM_CHANNEL (@yourchannel), TELEGRAM_CHANNEL_STAGING, ALERT_CHAT_ID, GEMINI_API_KEY
    - Variables: POST_TARGET = staging (switch to live after a week of review)
-   - Optional variables: SITE_URL (your GitHub Pages address), MAX_PER_COMPANY (default 2), CHANNEL_NAME (shown on image cards, default "AI Pulse Daily"), CHANNEL_HANDLE (@handle footer), CONTACT_HANDLE (welcome post), GEMINI_MODEL, GEMINI_FALLBACK_MODELS, EXTRA_FEEDS ("Name|feedurl, ...")
+   - Optional variables: SITE_URL (your GitHub Pages address), MAX_PER_COMPANY (default 3), TWO_SOURCE_RULE (claims or all), PHOTOS (on or off), CHANNEL_NAME (shown on image cards, default "AI Pulse Daily"), CHANNEL_HANDLE (@handle footer), CONTACT_HANDLE (welcome post), GEMINI_MODEL, GEMINI_FALLBACK_MODELS, EXTRA_FEEDS ("Name|feedurl, ...")
    - Optional secrets: BUTTONDOWN_API_KEY (email newsletter, creates a DRAFT; set variable NEWSLETTER_AUTOSEND=1 to send automatically), WEBHOOK_URL (Zapier/Make/IFTTT: receives the daily recap as JSON so you can cross-post to X, Instagram, etc.)
 8. Actions -> "AI news poster" -> Run workflow, in this order:
    - mode test_alert -> you get a DM.
@@ -99,3 +99,8 @@ Handled failures save state first, so nothing gets reposted. If the alert itself
 - Some days will have fewer than 4 posts if not enough stories pass verification - by design.
 - If GitHub ever pauses the schedule after long inactivity, re-enable it in the Actions tab (the stale alert will tell you).
 - Edit PRIMARY_DOMAINS / PRESS_DOMAINS / WINDOWS / PAPER_WEEKDAYS / TOOL_WEEKDAYS in bot.py to tune.
+
+
+## Source rule and photos
+- `TWO_SOURCE_RULE` (default `claims`): a press story with no second outlet is still posted if it passes every accuracy check and its article has no rumour language (reportedly, leaked, unconfirmed, sources say). It carries the "Single-outlet report" badge. Company announcements are tried first, then press stories confirmed by two outlets, then single-outlet ones. Set `all` to require a second outlet for every press story (safest, fewer posts).
+- Photos (`photos.py`, `PHOTOS=off` to disable): when an article names a physical product, device or robot, the bot searches Wikimedia Commons and replies to the post with up to 3 free-licensed photos (CC BY, CC BY-SA, CC0, public domain). A product name is used only if the article itself names it, logos, screenshots, portraits and similar files are skipped, and every photo is credited and labelled illustrative. It never copies images from news sites and never blocks a post if the search fails.
