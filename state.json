@@ -266,7 +266,8 @@
     }
    },
    "extras": [
-    "number"
+    "number",
+    "spotlight"
    ]
   }
  },
