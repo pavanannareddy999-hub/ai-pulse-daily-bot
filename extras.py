@@ -53,7 +53,7 @@ def make_number_card(b, number: str, label: str, footer: str) -> bytes:
             break
     d.text((72, 190), number, font=f, fill=(255, 255, 255))
     lf = b._font("Medium", 44)
-    for i, line in enumerate(b._wrap(d, label, lf, W - 160)[:2]):
+    for i, line in enumerate(b._wrap(d, label, lf, W - 160)[:3]):
         d.text((72, 190 + int(size * 1.25) + i * 58), line, font=lf, fill=(205, 214, 240))
     d.line([(72, H - 96), (W - 72, H - 96)], fill=(70, 82, 120), width=2)
     d.text((72, H - 76), footer, font=b._font("Medium", 28), fill=(170, 182, 214))
@@ -72,17 +72,26 @@ def post_number(b, state, ds, now, now_min, dry) -> str:
     r = b.gemini_json(
         "Below are today's verified posts. Pick the single most striking NUMBER that appears in them (a size, "
         "speed, price, percentage or count) that makes sense on its own with a short label. Copy the number "
-        "exactly as written in the post. The label (max 8 words) may use only words from that post. Return JSON "
+        "exactly as written in the post, including an attached unit such as '900-page', '81.5%' or '$20 billion'. "
+        "The label (max 10 words) must be a COMPLETE, self-explanatory phrase, never cut off mid-thought, and may "
+        "use only words from that post. Return JSON "
         '{"index": int, "number": "...", "label": "..."} or {"index": -1} if no number stands out.\n\n'
         + "\n".join(lines), 0.1)
     i, number, label = r.get("index"), str(r.get("number", "")).strip(), str(r.get("label", "")).strip()
-    if not isinstance(i, int) or not 0 <= i < len(entries) or not number or not label or len(label) > 70 \
+    if not isinstance(i, int) or not 0 <= i < len(entries) or not number or not label or len(label) > 80 \
             or not re.search(r"\d", number) or len(number) > 14:
         return "skip"
     e = entries[i]
     src = _text(e)
     if number not in src or _grounded(b, label, src):
         b.log("  number of the day rejected:", number, label)
+        return "skip"
+    check = b.gemini_json(
+        "You are a strict editor. Using ONLY the POST, decide whether this line reads as a complete, "
+        "grammatical phrase that is not cut off and that accurately describes the number. "
+        'Return JSON {"ok": bool}\n\n' + f"POST:\n{src}\n\nLINE: {number} - {label}", 0.0)
+    if not check.get("ok"):
+        b.log("  number of the day rejected by editor check:", number, label)
         return "skip"
     caption = "\n".join(["🔢 <b>Number of the day</b>", "", f"<b>{html.escape(number)}</b> · {html.escape(label)}", "",
                          f'From: {html.escape(e["headline"])} · <a href="{html.escape(e["url"], quote=True)}">'

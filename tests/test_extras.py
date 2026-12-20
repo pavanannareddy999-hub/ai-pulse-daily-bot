@@ -20,10 +20,19 @@ def setup(monkeypatch, entries, reply):
 
 def test_number_of_the_day_posts_a_grounded_card(tgm, monkeypatch, state):
     st, ds = state
-    setup(monkeypatch, [entry(1), entry(2)], {"index": 0, "number": "200,000", "label": "token context window"})
+    setup(monkeypatch, [entry(1), entry(2)], lambda p: {"ok": True} if "strict editor" in p else
+          {"index": 0, "number": "200,000", "label": "token context window"})
     assert extras.post_number(bot, st, ds, NOW, 18 * 60 + 40, False) == "done"
     cap = tgm.photos[-1]["caption"]
     assert "Number of the day" in cap and "200,000" in cap and "Orion-1" in cap
+
+
+def test_number_line_that_reads_cut_off_is_rejected(tgm, monkeypatch, state):
+    st, ds = state
+    setup(monkeypatch, [entry(1), entry(2)], lambda p: {"ok": False} if "strict editor" in p else
+          {"index": 0, "number": "200,000", "label": "token context"})
+    assert extras.post_number(bot, st, ds, NOW, 18 * 60 + 40, False) == "skip"
+    assert not tgm.photos
 
 
 def test_number_not_in_post_is_rejected_and_needs_two_posts(tgm, monkeypatch, state):
