@@ -11,7 +11,8 @@
   "https://www.thehindu.com/sci-tech/technology/anthropic-offers-100-million-in-grants-to-help-prove-hundreds-of-biology-conjectures/article71834299.ece",
   "https://economictimes.indiatimes.com/tech/artificial-intelligence/nvidia-to-help-develop-research-centre-with-israels-sheba-medical-center/articleshow/136908401.cms",
   "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls",
-  "https://inc42.com/buzz/lymph-labs-raises-%e2%82%b938-cr-from-upgrad-to-build-ai-platform-for-doctors"
+  "https://inc42.com/buzz/lymph-labs-raises-%e2%82%b938-cr-from-upgrad-to-build-ai-platform-for-doctors",
+  "https://openai.com/index/voyager"
  ],
  "posted_titles": [
   [
@@ -218,6 +219,19 @@
    "platform",
    "raises",
    "upgrad"
+  ],
+  [
+   "introducing",
+   "openai",
+   "voyager"
+  ],
+  [
+   "first",
+   "gpt-ada",
+   "model",
+   "openai",
+   "program",
+   "voyager"
   ]
  ],
  "rejected": [
@@ -364,7 +378,8 @@
     0,
     1,
     2,
-    3
+    3,
+    5
    ],
    "missed": [
     4
@@ -409,14 +424,24 @@
      "message_id": 25,
      "chat": "@aidrop_daily",
      "company": null
+    },
+    {
+     "headline": "OpenAI announces Voyager program with first model GPT-Ada",
+     "url": "https://openai.com/index/voyager",
+     "source": "OpenAI",
+     "category": "Models",
+     "kind": "news",
+     "message_id": 27,
+     "chat": "@aidrop_daily",
+     "company": "OpenAI"
     }
    ],
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 16,
+    "tried": 17,
     "no_cands": 0,
-    "fallback": 29,
+    "fallback": 33,
     "rejects": {
      "thin": 7,
      "name": 4,
@@ -743,7 +768,7 @@
    }
   }
  },
- "last_post_ts": 1797842506.3625107,
+ "last_post_ts": 1797863794.455921,
  "weekly": "2026-W51",
  "report": "2026-W52"
 }
