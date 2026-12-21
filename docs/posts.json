@@ -113,5 +113,21 @@
 "badge": "📰 Single-outlet report",
 "also": null,
 "tg": "https://t.me/aidrop_daily/23"
+},
+{
+"id": "bf6839663c",
+"ts": 1797836938,
+"date": "2026-12-21",
+"time": "12:38",
+"headline": "US Senate Passes Additional Export Controls on Advanced AI Chips",
+"summary": "According to CNBC, the U.S. Senate has unanimously passed additional export controls. The bill includes provisions from the AI Overwatch Act, the Chip Security Act, and the Match Act. It will now move to the House, which could take it up on Monday.",
+"key_detail": "The bill is designed to block the most powerful AI chips from being exported to adversaries such as China and Iran.",
+"category": "Policy",
+"kind": "news",
+"source": "TechCrunch",
+"url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+"badge": "📰 Single-outlet report",
+"also": null,
+"tg": "https://t.me/aidrop_daily/24"
 }
 ]

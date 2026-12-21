@@ -9,7 +9,8 @@
   "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
   "https://arxiv.org/abs/2612.23279",
   "https://www.thehindu.com/sci-tech/technology/anthropic-offers-100-million-in-grants-to-help-prove-hundreds-of-biology-conjectures/article71834299.ece",
-  "https://economictimes.indiatimes.com/tech/artificial-intelligence/nvidia-to-help-develop-research-centre-with-israels-sheba-medical-center/articleshow/136908401.cms"
+  "https://economictimes.indiatimes.com/tech/artificial-intelligence/nvidia-to-help-develop-research-centre-with-israels-sheba-medical-center/articleshow/136908401.cms",
+  "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls"
  ],
  "posted_titles": [
   [
@@ -183,6 +184,22 @@
    "nvidia",
    "sheba",
    "team"
+  ],
+  [
+   "chip",
+   "controls",
+   "export",
+   "passes",
+   "senate"
+  ],
+  [
+   "additional",
+   "advanced",
+   "chips",
+   "controls",
+   "export",
+   "passes",
+   "senate"
   ]
  ],
  "rejected": [
@@ -193,7 +210,8 @@
   "https://economictimes.indiatimes.com/tech/artificial-intelligence/openai-says-its-researchers-often-cant-tell-what-their-ai-tools-decided-even-on-key-choices/articleshow/136867779.cms",
   "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore",
   "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case",
-  "https://www.thehindu.com/sci-tech/technology/google-launches-gemini-helium-touting-best-in-class-intelligence-for-high-volume-workflows/article71834193.ece"
+  "https://www.thehindu.com/sci-tech/technology/google-launches-gemini-helium-touting-best-in-class-intelligence-for-high-volume-workflows/article71834193.ece",
+  "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21"
  ],
  "days": {
   "2026-12-19": {
@@ -317,7 +335,8 @@
   "2026-12-21": {
    "done": [
     0,
-    1
+    1,
+    2
    ],
    "missed": [],
    "posts": [
@@ -340,17 +359,28 @@
      "message_id": 23,
      "chat": "@aidrop_daily",
      "company": "NVIDIA"
+    },
+    {
+     "headline": "US Senate Passes Additional Export Controls on Advanced AI Chips",
+     "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+     "source": "TechCrunch",
+     "category": "Policy",
+     "kind": "news",
+     "message_id": 24,
+     "chat": "@aidrop_daily",
+     "company": null
     }
    ],
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 4,
+    "tried": 6,
     "no_cands": 0,
-    "fallback": 6,
+    "fallback": 7,
     "rejects": {
      "thin": 1,
-     "name": 1
+     "name": 1,
+     "unreadable": 1
     }
    },
    "extras": []
@@ -671,7 +701,7 @@
    }
   }
  },
- "last_post_ts": 1797829684.2611127,
+ "last_post_ts": 1797836938.8188074,
  "weekly": "2026-W51",
  "report": "2026-W52"
 }
