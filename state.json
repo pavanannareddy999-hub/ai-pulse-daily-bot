@@ -475,6 +475,20 @@
    "extras": [
     "number"
    ]
+  },
+  "2026-12-22": {
+   "done": [],
+   "missed": [],
+   "posts": [],
+   "digest": false,
+   "breaking": 0,
+   "stats": {
+    "tried": 0,
+    "no_cands": 0,
+    "fallback": 1,
+    "rejects": {}
+   },
+   "extras": []
   }
  },
  "page_cache": {
