@@ -231,7 +231,9 @@
   "https://www.thehindu.com/sci-tech/technology/google-launches-gemini-helium-touting-best-in-class-intelligence-for-high-volume-workflows/article71834193.ece",
   "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21",
   "https://www.thehindu.com/sci-tech/technology/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals/article71839979.ece",
-  "https://www.livemint.com/technology/openai-halts-experiment-after-ai-agents-pursue-own-goals-including-group-wedding-11797823156665.html"
+  "https://www.livemint.com/technology/openai-halts-experiment-after-ai-agents-pursue-own-goals-including-group-wedding-11797823156665.html",
+  "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+  "https://inc42.com/buzz/blume-backed-flash-ai-to-shut-down-after-failing-to-raise-fresh-capital"
  ],
  "days": {
   "2026-12-19": {
@@ -405,11 +407,11 @@
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 9,
+    "tried": 11,
     "no_cands": 0,
-    "fallback": 15,
+    "fallback": 18,
     "rejects": {
-     "thin": 2,
+     "thin": 4,
      "name": 2,
      "unreadable": 1
     }
