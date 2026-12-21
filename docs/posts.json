@@ -97,5 +97,21 @@
 "badge": "📰 Single-outlet report",
 "also": null,
 "tg": "https://t.me/aidrop_daily/22"
+},
+{
+"id": "a19ce77ae1",
+"ts": 1797829684,
+"date": "2026-12-21",
+"time": "10:38",
+"headline": "Israel's Sheba Medical Center and Nvidia team up",
+"summary": "Israel's Sheba Medical Center said on Sunday it was teaming up with Nvidia to establish a research centre in southern Israel. The centre will develop artificial intelligence models to predict health and mental health risks, assess their impact, and advance preventive medicine.",
+"key_detail": "State-backed Israel Innovation Authority will award the project a grant of about 69 million shekels ($21 million).",
+"category": "Research",
+"kind": "news",
+"source": "Economic Times",
+"url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/nvidia-to-help-develop-research-centre-with-israels-sheba-medical-center/articleshow/136908401.cms",
+"badge": "📰 Single-outlet report",
+"also": null,
+"tg": "https://t.me/aidrop_daily/23"
 }
 ]

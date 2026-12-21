@@ -8,7 +8,8 @@
   "https://economictimes.indiatimes.com/tech/artificial-intelligence/openai-says-its-researchers-often-cant-tell-what-their-ai-tools-decided-even-on-key-choices/articleshow/136867779.cms",
   "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
   "https://arxiv.org/abs/2612.23279",
-  "https://www.thehindu.com/sci-tech/technology/anthropic-offers-100-million-in-grants-to-help-prove-hundreds-of-biology-conjectures/article71834299.ece"
+  "https://www.thehindu.com/sci-tech/technology/anthropic-offers-100-million-in-grants-to-help-prove-hundreds-of-biology-conjectures/article71834299.ece",
+  "https://economictimes.indiatimes.com/tech/artificial-intelligence/nvidia-to-help-develop-research-centre-with-israels-sheba-medical-center/articleshow/136908401.cms"
  ],
  "posted_titles": [
   [
@@ -163,6 +164,25 @@
    "help",
    "offers",
    "prove"
+  ],
+  [
+   "center",
+   "centre",
+   "develop",
+   "help",
+   "israel",
+   "medical",
+   "nvidia",
+   "research",
+   "sheba"
+  ],
+  [
+   "center",
+   "israel",
+   "medical",
+   "nvidia",
+   "sheba",
+   "team"
   ]
  ],
  "rejected": [
@@ -296,7 +316,8 @@
   },
   "2026-12-21": {
    "done": [
-    0
+    0,
+    1
    ],
    "missed": [],
    "posts": [
@@ -309,14 +330,24 @@
      "message_id": 22,
      "chat": "@aidrop_daily",
      "company": "Anthropic"
+    },
+    {
+     "headline": "Israel's Sheba Medical Center and Nvidia team up",
+     "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/nvidia-to-help-develop-research-centre-with-israels-sheba-medical-center/articleshow/136908401.cms",
+     "source": "Economic Times",
+     "category": "Research",
+     "kind": "news",
+     "message_id": 23,
+     "chat": "@aidrop_daily",
+     "company": "NVIDIA"
     }
    ],
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 3,
+    "tried": 4,
     "no_cands": 0,
-    "fallback": 3,
+    "fallback": 6,
     "rejects": {
      "thin": 1,
      "name": 1
@@ -640,7 +671,7 @@
    }
   }
  },
- "last_post_ts": 1797824565.703714,
+ "last_post_ts": 1797829684.2611127,
  "weekly": "2026-W51",
  "report": "2026-W52"
 }
