@@ -10,7 +10,8 @@
   "https://arxiv.org/abs/2612.23279",
   "https://www.thehindu.com/sci-tech/technology/anthropic-offers-100-million-in-grants-to-help-prove-hundreds-of-biology-conjectures/article71834299.ece",
   "https://economictimes.indiatimes.com/tech/artificial-intelligence/nvidia-to-help-develop-research-centre-with-israels-sheba-medical-center/articleshow/136908401.cms",
-  "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls"
+  "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls",
+  "https://inc42.com/buzz/lymph-labs-raises-%e2%82%b938-cr-from-upgrad-to-build-ai-platform-for-doctors"
  ],
  "posted_titles": [
   [
@@ -200,6 +201,23 @@
    "export",
    "passes",
    "senate"
+  ],
+  [
+   "build",
+   "doctors",
+   "labs",
+   "lymph",
+   "platform",
+   "raises",
+   "upgrad"
+  ],
+  [
+   "build",
+   "labs",
+   "lymph",
+   "platform",
+   "raises",
+   "upgrad"
   ]
  ],
  "rejected": [
@@ -211,7 +229,8 @@
   "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore",
   "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case",
   "https://www.thehindu.com/sci-tech/technology/google-launches-gemini-helium-touting-best-in-class-intelligence-for-high-volume-workflows/article71834193.ece",
-  "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21"
+  "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21",
+  "https://www.thehindu.com/sci-tech/technology/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals/article71839979.ece"
  ],
  "days": {
   "2026-12-19": {
@@ -336,7 +355,8 @@
    "done": [
     0,
     1,
-    2
+    2,
+    3
    ],
    "missed": [],
    "posts": [
@@ -369,17 +389,27 @@
      "message_id": 24,
      "chat": "@aidrop_daily",
      "company": null
+    },
+    {
+     "headline": "Lymph Labs Raises \u20b938 Cr From upGrad To Build AI Platform",
+     "url": "https://inc42.com/buzz/lymph-labs-raises-%e2%82%b938-cr-from-upgrad-to-build-ai-platform-for-doctors/",
+     "source": "Inc42",
+     "category": "Funding",
+     "kind": "news",
+     "message_id": 25,
+     "chat": "@aidrop_daily",
+     "company": null
     }
    ],
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 6,
+    "tried": 8,
     "no_cands": 0,
-    "fallback": 9,
+    "fallback": 13,
     "rejects": {
      "thin": 1,
-     "name": 1,
+     "name": 2,
      "unreadable": 1
     }
    },
@@ -701,7 +731,7 @@
    }
   }
  },
- "last_post_ts": 1797836938.8188074,
+ "last_post_ts": 1797842506.3625107,
  "weekly": "2026-W51",
  "report": "2026-W52"
 }
