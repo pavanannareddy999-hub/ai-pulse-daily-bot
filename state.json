@@ -12,7 +12,8 @@
   "https://economictimes.indiatimes.com/tech/artificial-intelligence/nvidia-to-help-develop-research-centre-with-israels-sheba-medical-center/articleshow/136908401.cms",
   "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls",
   "https://inc42.com/buzz/lymph-labs-raises-%e2%82%b938-cr-from-upgrad-to-build-ai-platform-for-doctors",
-  "https://openai.com/index/voyager"
+  "https://openai.com/index/voyager",
+  "https://arxiv.org/abs/2612.12272"
  ],
  "posted_titles": [
   [
@@ -232,6 +233,18 @@
    "openai",
    "program",
    "voyager"
+  ],
+  [
+   "demystifying",
+   "images",
+   "thinking"
+  ],
+  [
+   "images",
+   "investigates",
+   "mechanism",
+   "study",
+   "thinking"
   ]
  ],
  "rejected": [
@@ -379,7 +392,8 @@
     1,
     2,
     3,
-    5
+    5,
+    6
    ],
    "missed": [
     4
@@ -434,14 +448,24 @@
      "message_id": 27,
      "chat": "@aidrop_daily",
      "company": "OpenAI"
+    },
+    {
+     "headline": "Study investigates the mechanism of Thinking With Images",
+     "url": "https://arxiv.org/abs/2612.12272",
+     "source": "arXiv",
+     "category": "Research",
+     "kind": "paper",
+     "message_id": 28,
+     "chat": "@aidrop_daily",
+     "company": null
     }
    ],
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 17,
+    "tried": 18,
     "no_cands": 0,
-    "fallback": 33,
+    "fallback": 36,
     "rejects": {
      "thin": 7,
      "name": 4,
@@ -768,7 +792,7 @@
    }
   }
  },
- "last_post_ts": 1797863794.455921,
+ "last_post_ts": 1797867234.3962998,
  "weekly": "2026-W51",
  "report": "2026-W52"
 }

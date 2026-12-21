@@ -161,5 +161,21 @@
 "badge": "🏢 Company announcement · claims are the company's own",
 "also": null,
 "tg": "https://t.me/aidrop_daily/27"
+},
+{
+"id": "7ab584e134",
+"ts": 1797867234,
+"date": "2026-12-21",
+"time": "21:03",
+"headline": "Study investigates the mechanism of Thinking With Images",
+"summary": "The authors report that the mechanism behind Thinking With Images (TWI) is poorly understood. To demystify TWI, the paper proposes systematically ablating each of its components across various frameworks and benchmarks.",
+"key_detail": "The authors report that proper crop feedback after grounding during training is required to improve grounding ability and retain the comparative advantage of TWI on high-resolution benchmarks.",
+"category": "Research",
+"kind": "paper",
+"source": "arXiv",
+"url": "https://arxiv.org/abs/2612.12272",
+"badge": "📄 arXiv preprint · authors' own claims, peer review not confirmed",
+"also": null,
+"tg": "https://t.me/aidrop_daily/28"
 }
 ]
