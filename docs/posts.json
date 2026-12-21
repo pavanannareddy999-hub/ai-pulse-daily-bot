@@ -81,5 +81,21 @@
 "badge": "📄 arXiv preprint · authors' own claims, peer review not confirmed",
 "also": null,
 "tg": "https://t.me/aidrop_daily/20"
+},
+{
+"id": "85cf91aa3c",
+"ts": 1797824565,
+"date": "2026-12-21",
+"time": "09:12",
+"headline": "Anthropic offers grants to help prove biology conjectures",
+"summary": "Anthropic published hundreds of biological hypotheses found with the help of its AI model Claude. The company put out a call to scientists to help prove them with up to $100 million in grant funding.",
+"key_detail": "Scientists can apply for grants worth $120,000 each, including $20,000 for indirect costs and $100,000 in credits to use Claude.",
+"category": "Research",
+"kind": "news",
+"source": "The Hindu",
+"url": "https://www.thehindu.com/sci-tech/technology/anthropic-offers-100-million-in-grants-to-help-prove-hundreds-of-biology-conjectures/article71834299.ece",
+"badge": "📰 Single-outlet report",
+"also": null,
+"tg": "https://t.me/aidrop_daily/22"
 }
 ]

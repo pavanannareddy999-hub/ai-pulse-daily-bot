@@ -7,7 +7,8 @@
   "https://www.thehindu.com/sci-tech/technology/openai-says-its-researchers-often-cant-tell-what-their-ai-tools-decided-even-on-key-choices/article71833971.ece",
   "https://economictimes.indiatimes.com/tech/artificial-intelligence/openai-says-its-researchers-often-cant-tell-what-their-ai-tools-decided-even-on-key-choices/articleshow/136867779.cms",
   "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-  "https://arxiv.org/abs/2612.23279"
+  "https://arxiv.org/abs/2612.23279",
+  "https://www.thehindu.com/sci-tech/technology/anthropic-offers-100-million-in-grants-to-help-prove-hundreds-of-biology-conjectures/article71834299.ece"
  ],
  "posted_titles": [
   [
@@ -141,6 +142,27 @@
    "models",
    "speech",
    "studies"
+  ],
+  [
+   "100",
+   "anthropic",
+   "biology",
+   "conjectures",
+   "grants",
+   "help",
+   "hundreds",
+   "million",
+   "offers",
+   "prove"
+  ],
+  [
+   "anthropic",
+   "biology",
+   "conjectures",
+   "grants",
+   "help",
+   "offers",
+   "prove"
   ]
  ],
  "rejected": [
@@ -149,7 +171,9 @@
   "https://www.anthropic.com/news/expanding-safeguards-ai-research",
   "https://economictimes.indiatimes.com/tech/artificial-intelligence/south-korea-eyes-ai-exports-as-foreign-interest-grows-deputy-pm-says/articleshow/136846997.cms",
   "https://economictimes.indiatimes.com/tech/artificial-intelligence/openai-says-its-researchers-often-cant-tell-what-their-ai-tools-decided-even-on-key-choices/articleshow/136867779.cms",
-  "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore"
+  "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore",
+  "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case",
+  "https://www.thehindu.com/sci-tech/technology/google-launches-gemini-helium-touting-best-in-class-intelligence-for-high-volume-workflows/article71834193.ece"
  ],
  "days": {
   "2026-12-19": {
@@ -271,16 +295,32 @@
    ]
   },
   "2026-12-21": {
-   "done": [],
+   "done": [
+    0
+   ],
    "missed": [],
-   "posts": [],
+   "posts": [
+    {
+     "headline": "Anthropic offers grants to help prove biology conjectures",
+     "url": "https://www.thehindu.com/sci-tech/technology/anthropic-offers-100-million-in-grants-to-help-prove-hundreds-of-biology-conjectures/article71834299.ece",
+     "source": "The Hindu",
+     "category": "Research",
+     "kind": "news",
+     "message_id": 22,
+     "chat": "@aidrop_daily",
+     "company": "Anthropic"
+    }
+   ],
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 0,
+    "tried": 3,
     "no_cands": 0,
-    "fallback": 0,
-    "rejects": {}
+    "fallback": 3,
+    "rejects": {
+     "thin": 1,
+     "name": 1
+    }
    },
    "extras": []
   }
@@ -600,6 +640,6 @@
    }
   }
  },
- "last_post_ts": 1797779335.8065178,
+ "last_post_ts": 1797824565.703714,
  "weekly": "2026-W51"
 }
