@@ -413,14 +413,16 @@
    "stats": {
     "tried": 13,
     "no_cands": 0,
-    "fallback": 22,
+    "fallback": 24,
     "rejects": {
      "thin": 4,
      "name": 4,
      "unreadable": 1
     }
    },
-   "extras": []
+   "extras": [
+    "number"
+   ]
   }
  },
  "page_cache": {
