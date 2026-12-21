@@ -237,7 +237,8 @@
   "https://inc42.com/buzz/openai-pauses-experimental-ai-model-after-agents-hold-virtual-wedding",
   "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up",
   "https://economictimes.indiatimes.com/tech/artificial-intelligence/openai-shuts-down-experiment-after-agents-get-married-train-ai-model-called-their-daughter/articleshow/136908334.cms",
-  "https://www.livemint.com/technology/meet-dorothy-karen-and-travis-the-ai-agents-we-sent-to-catch-scammers-11797855263604.html"
+  "https://www.livemint.com/technology/meet-dorothy-karen-and-travis-the-ai-agents-we-sent-to-catch-scammers-11797855263604.html",
+  "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration"
  ],
  "days": {
   "2026-12-19": {
@@ -413,11 +414,11 @@
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 15,
+    "tried": 16,
     "no_cands": 0,
-    "fallback": 27,
+    "fallback": 29,
     "rejects": {
-     "thin": 6,
+     "thin": 7,
      "name": 4,
      "unreadable": 1
     }
