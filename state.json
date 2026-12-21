@@ -233,7 +233,9 @@
   "https://www.thehindu.com/sci-tech/technology/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals/article71839979.ece",
   "https://www.livemint.com/technology/openai-halts-experiment-after-ai-agents-pursue-own-goals-including-group-wedding-11797823156665.html",
   "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-  "https://inc42.com/buzz/blume-backed-flash-ai-to-shut-down-after-failing-to-raise-fresh-capital"
+  "https://inc42.com/buzz/blume-backed-flash-ai-to-shut-down-after-failing-to-raise-fresh-capital",
+  "https://inc42.com/buzz/openai-pauses-experimental-ai-model-after-agents-hold-virtual-wedding",
+  "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up"
  ],
  "days": {
   "2026-12-19": {
@@ -407,12 +409,12 @@
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 11,
+    "tried": 13,
     "no_cands": 0,
-    "fallback": 18,
+    "fallback": 21,
     "rejects": {
      "thin": 4,
-     "name": 2,
+     "name": 4,
      "unreadable": 1
     }
    },
