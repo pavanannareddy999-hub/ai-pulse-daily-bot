@@ -44,3 +44,25 @@ def test_find_images_skips_queries_not_in_article_and_respects_switch(monkeypatc
 def test_caption_credits_and_labels_photos_as_illustrative():
     cap = photos.caption([{"url": "u", "page": "https://commons.wikimedia.org/wiki/F", "artist": "A<b>", "license": "CC0"}])
     assert "Illustrative" in cap and "not from the article" in cap and "A&lt;b&gt;" in cap
+
+
+class Reply:
+    def __init__(self, status, body):
+        self.status_code, self.body = status, body
+
+    def json(self):
+        return self.body
+
+    def raise_for_status(self):
+        pass
+
+
+def test_busy_commons_search_is_retried_then_given_up(monkeypatch):
+    busy = Reply(200, {"error": {"code": "cirrussearch-too-busy-error"}})
+    good = Reply(200, data(page("File:Atlas robot.jpg")))
+    waits, replies = [], [busy, Reply(429, {}), good]
+    monkeypatch.setattr(photos.time, "sleep", waits.append)
+    monkeypatch.setattr(photos.requests, "get", lambda *a, **k: replies.pop(0))
+    assert len(photos.commons_search(["Atlas robot"])) == 1 and waits == [5, 10]
+    replies[:] = [busy] * 3
+    assert photos.commons_search(["Atlas robot"]) == [] and not replies

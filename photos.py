@@ -10,11 +10,12 @@ No photos are copied from news sites. Set PHOTOS=off to disable.
 import html
 import os
 import re
+import time
 
 import requests
 
 COMMONS_API = "https://commons.wikimedia.org/w/api.php"
-UA = {"User-Agent": "AIDropBot/1.0 (Telegram channel @aidrop_daily; educational news bot)"}
+UA = {"User-Agent": "AIDropBot/1.0 (https://t.me/aidrop_daily; https://github.com/pavanannareddy999-hub/ai-pulse-daily-bot)"}
 MAX_IMAGES = 3
 OK_LICENSE = re.compile(r"^(CC[ -]BY(-SA)?([ -]\d(\.\d)?)?|CC0.*|Public domain.*|PD.*)", re.I)
 BAD_TITLE = re.compile(r"logo|icon|wordmark|signature|screenshot|portrait|headshot|diagram|flag|map\b|poster|"
@@ -69,16 +70,38 @@ def parse_commons(data: dict, query: str, limit: int) -> list[dict]:
     return out[:limit]
 
 
+def is_busy(r) -> bool:
+    """Wikimedia says 'slow down': HTTP 429/503, or a 200 reply whose JSON holds a busy error."""
+    if r.status_code in (429, 503):
+        return True
+    try:
+        code = (r.json().get("error") or {}).get("code", "")
+    except ValueError:
+        return False
+    return "too-busy" in code or code in ("ratelimited", "maxlag")
+
+
+def commons_get(params: dict) -> dict:
+    """Up to 3 tries with short waits (kept short: the post is already out and the run still has to save it)."""
+    for wait in (5, 10, None):
+        r = requests.get(COMMONS_API, headers=UA, timeout=20, params=params)
+        if not is_busy(r):
+            r.raise_for_status()
+            return r.json()
+        if wait:
+            time.sleep(wait)
+    raise RuntimeError("Wikimedia Commons is busy, gave up after 3 tries")
+
+
 def commons_search(queries: list[str]) -> list[dict]:
     imgs, seen = [], set()
     for q in queries:
         try:
-            r = requests.get(COMMONS_API, headers=UA, timeout=20, params={
+            data = commons_get({
                 "action": "query", "generator": "search", "gsrsearch": q + " filetype:bitmap",
                 "gsrnamespace": 6, "gsrlimit": 12, "prop": "imageinfo",
                 "iiprop": "url|mime|size|extmetadata", "iiurlwidth": 1280, "format": "json"})
-            r.raise_for_status()
-            found = parse_commons(r.json(), q, 2)
+            found = parse_commons(data, q, 2)
         except Exception as e:
             print(f"[photos] search failed for '{q}': {e}")
             continue
