@@ -680,7 +680,7 @@
    "stats": {
     "tried": 16,
     "no_cands": 0,
-    "fallback": 35,
+    "fallback": 37,
     "rejects": {
      "quote": 1,
      "name": 4,
@@ -689,7 +689,9 @@
      "judge": 1
     }
    },
-   "extras": []
+   "extras": [
+    "number"
+   ]
   }
  },
  "page_cache": {
