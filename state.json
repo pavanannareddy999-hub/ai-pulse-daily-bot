@@ -17,7 +17,8 @@
   "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
   "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
   "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws",
-  "https://www.anthropic.com/news/piloting-a-speed-limit"
+  "https://www.anthropic.com/news/piloting-a-speed-limit",
+  "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
  ],
  "posted_titles": [
   [
@@ -300,6 +301,28 @@
    "piloting",
    "self-improvement",
    "speed"
+  ],
+  [
+   "action",
+   "agentic",
+   "control",
+   "isaac",
+   "jetson",
+   "microduck",
+   "nano",
+   "orin",
+   "prompt",
+   "sim"
+  ],
+  [
+   "agentic",
+   "control",
+   "isaac",
+   "jetson",
+   "microduck",
+   "nano",
+   "orin",
+   "sim"
   ]
  ],
  "rejected": [
@@ -543,7 +566,8 @@
    "done": [
     0,
     1,
-    2
+    2,
+    3
    ],
    "missed": [],
    "posts": [
@@ -576,14 +600,24 @@
      "message_id": 32,
      "chat": "@aidrop_daily",
      "company": "Anthropic"
+    },
+    {
+     "headline": "Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+     "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+     "source": "Hugging Face",
+     "category": "Robotics",
+     "kind": "news",
+     "message_id": 33,
+     "chat": "@aidrop_daily",
+     "company": null
     }
    ],
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 11,
+    "tried": 12,
     "no_cands": 0,
-    "fallback": 28,
+    "fallback": 29,
     "rejects": {
      "quote": 1,
      "name": 4,
@@ -919,7 +953,7 @@
    }
   }
  },
- "last_post_ts": 1797919500.491047,
+ "last_post_ts": 1797928496.0291486,
  "weekly": "2026-W51",
  "report": "2026-W52"
 }

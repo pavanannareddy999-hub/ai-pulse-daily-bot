@@ -228,5 +228,21 @@
 "badge": "🏢 Company announcement · claims are the company's own",
 "also": null,
 "tg": "https://t.me/aidrop_daily/32"
+},
+{
+"id": "d7185ea5b9",
+"ts": 1797928496,
+"date": "2026-12-22",
+"time": "14:04",
+"headline": "Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+"summary": "NVIDIA Isaac Sim now supports Microduck’s native APIs for building and testing robot applications. An agent application running on NVIDIA Jetson Orin Nano uses NVIDIA Cosmos and Nemotron 3.5 Bolt.",
+"key_detail": "The application uses NVIDIA Nemotron 3.5 Bolt E2B 2GB for language understanding, tool selection, and Microduck responses.",
+"category": "Robotics",
+"kind": "news",
+"source": "Hugging Face",
+"url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+"badge": "🏢 Company announcement · claims are the company's own",
+"also": null,
+"tg": "https://t.me/aidrop_daily/33"
 }
 ]
