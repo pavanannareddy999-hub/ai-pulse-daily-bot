@@ -16,7 +16,8 @@
   "https://arxiv.org/abs/2612.12272",
   "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
   "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-  "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws"
+  "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws",
+  "https://www.anthropic.com/news/piloting-a-speed-limit"
  ],
  "posted_titles": [
   [
@@ -287,6 +288,18 @@
    "introducing",
    "opus",
    "sonnet"
+  ],
+  [
+   "limit",
+   "piloting",
+   "self-improvement",
+   "speed"
+  ],
+  [
+   "limit",
+   "piloting",
+   "self-improvement",
+   "speed"
   ]
  ],
  "rejected": [
@@ -523,7 +536,8 @@
   "2026-12-22": {
    "done": [
     0,
-    1
+    1,
+    2
    ],
    "missed": [],
    "posts": [
@@ -546,14 +560,24 @@
      "message_id": 31,
      "chat": "@aidrop_daily",
      "company": "Anthropic"
+    },
+    {
+     "headline": "Piloting a speed limit on AI self-improvement",
+     "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+     "source": "Anthropic",
+     "category": "Research",
+     "kind": "news",
+     "message_id": 32,
+     "chat": "@aidrop_daily",
+     "company": "Anthropic"
     }
    ],
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 4,
+    "tried": 5,
     "no_cands": 0,
-    "fallback": 19,
+    "fallback": 22,
     "rejects": {
      "quote": 1,
      "name": 1
@@ -887,7 +911,7 @@
    }
   }
  },
- "last_post_ts": 1797915882.1177118,
+ "last_post_ts": 1797919500.491047,
  "weekly": "2026-W51",
  "report": "2026-W52"
 }

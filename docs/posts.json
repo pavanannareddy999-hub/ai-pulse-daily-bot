@@ -212,5 +212,21 @@
 "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/"
 },
 "tg": "https://t.me/aidrop_daily/31"
+},
+{
+"id": "02568edd5c",
+"ts": 1797919500,
+"date": "2026-12-22",
+"time": "11:35",
+"headline": "Piloting a speed limit on AI self-improvement",
+"summary": "Anthropic announced a pilot adopting a 14-day waiting period during which a new frontier model, Model 8, could be used for safety work but not capabilities research. The company states that 0.3% of the new model's usage went directly to capabilities research compared to roughly 12% for their previous model.",
+"key_detail": "Anthropic finished training Model 8 on December 3 and started a 14-day waiting period.",
+"category": "Research",
+"kind": "news",
+"source": "Anthropic",
+"url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+"badge": "🏢 Company announcement · claims are the company's own",
+"also": null,
+"tg": "https://t.me/aidrop_daily/32"
 }
 ]
