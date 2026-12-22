@@ -13,7 +13,8 @@
   "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls",
   "https://inc42.com/buzz/lymph-labs-raises-%e2%82%b938-cr-from-upgrad-to-build-ai-platform-for-doctors",
   "https://openai.com/index/voyager",
-  "https://arxiv.org/abs/2612.12272"
+  "https://arxiv.org/abs/2612.12272",
+  "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
  ],
  "posted_titles": [
   [
@@ -245,6 +246,24 @@
    "mechanism",
    "study",
    "thinking"
+  ],
+  [
+   "4.5x",
+   "dflash2",
+   "drafters",
+   "faster",
+   "laptops",
+   "lfm3",
+   "phones"
+  ],
+  [
+   "4.5x",
+   "dflash2",
+   "drafters",
+   "faster",
+   "laptops",
+   "lfm3",
+   "phones"
   ]
  ],
  "rejected": [
@@ -265,7 +284,9 @@
   "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up",
   "https://economictimes.indiatimes.com/tech/artificial-intelligence/openai-shuts-down-experiment-after-agents-get-married-train-ai-model-called-their-daughter/articleshow/136908334.cms",
   "https://www.livemint.com/technology/meet-dorothy-karen-and-travis-the-ai-agents-we-sent-to-catch-scammers-11797855263604.html",
-  "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration"
+  "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+  "https://openai.com/index/introducing-gpt-6-2-cyber",
+  "https://openai.com/index/gpt-ada-physics"
  ],
  "days": {
   "2026-12-19": {
@@ -477,16 +498,32 @@
    ]
   },
   "2026-12-22": {
-   "done": [],
+   "done": [
+    0
+   ],
    "missed": [],
-   "posts": [],
+   "posts": [
+    {
+     "headline": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+     "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+     "source": "Hugging Face",
+     "category": "Models",
+     "kind": "news",
+     "message_id": 30,
+     "chat": "@aidrop_daily",
+     "company": null
+    }
+   ],
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 0,
+    "tried": 3,
     "no_cands": 0,
-    "fallback": 11,
-    "rejects": {}
+    "fallback": 16,
+    "rejects": {
+     "quote": 1,
+     "name": 1
+    }
    },
    "extras": []
   }
@@ -816,7 +853,7 @@
    }
   }
  },
- "last_post_ts": 1797867234.3962998,
+ "last_post_ts": 1797908796.0022662,
  "weekly": "2026-W51",
  "report": "2026-W52"
 }

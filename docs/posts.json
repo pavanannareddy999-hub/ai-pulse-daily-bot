@@ -177,5 +177,21 @@
 "badge": "📄 arXiv preprint · authors' own claims, peer review not confirmed",
 "also": null,
 "tg": "https://t.me/aidrop_daily/28"
+},
+{
+"id": "a1a890e0b6",
+"ts": 1797908796,
+"date": "2026-12-22",
+"time": "08:36",
+"headline": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+"summary": "Liquid AI released the LFM3-DFlash2 drafter family, featuring speculative-decoding draft models for LFM3-1.7B and LFM3-VL-2B. According to the researchers, these drafters provide faster decoding on laptops and phones with the same output as the target model alone. On an Apple M5 Max, LFM3-1.7B generates 1,353 tokens per second, while on a Samsung Galaxy S26 Ultra it generates 178 tokens per second.",
+"key_detail": "According to the researchers, each drafter has 338.8M parameters and drafts the next 15 tokens in one pass.",
+"category": "Models",
+"kind": "news",
+"source": "Hugging Face",
+"url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+"badge": "🏢 Company announcement · claims are the company's own",
+"also": null,
+"tg": "https://t.me/aidrop_daily/30"
 }
 ]
