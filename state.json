@@ -322,7 +322,10 @@
   "https://www.livemint.com/technology/meet-dorothy-karen-and-travis-the-ai-agents-we-sent-to-catch-scammers-11797855263604.html",
   "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
   "https://openai.com/index/introducing-gpt-6-2-cyber",
-  "https://openai.com/index/gpt-ada-physics"
+  "https://openai.com/index/gpt-ada-physics",
+  "https://www.anthropic.com/news/updating-claudes-constitution",
+  "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+  "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation"
  ],
  "days": {
   "2026-12-19": {
@@ -575,12 +578,13 @@
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 5,
+    "tried": 8,
     "no_cands": 0,
-    "fallback": 22,
+    "fallback": 26,
     "rejects": {
      "quote": 1,
-     "name": 1
+     "name": 3,
+     "thin": 1
     }
    },
    "extras": []
