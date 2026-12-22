@@ -19,7 +19,8 @@
   "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws",
   "https://www.anthropic.com/news/piloting-a-speed-limit",
   "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-  "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills"
+  "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills",
+  "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands"
  ],
  "posted_titles": [
   [
@@ -341,6 +342,26 @@
    "sonnet",
    "updates",
    "version"
+  ],
+  [
+   "against",
+   "china",
+   "chip",
+   "congress",
+   "hands",
+   "just",
+   "own",
+   "took",
+   "war"
+  ],
+  [
+   "china",
+   "chip",
+   "congress",
+   "legislation",
+   "passes",
+   "restrict",
+   "sales"
   ]
  ],
  "rejected": [
@@ -369,7 +390,9 @@
   "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation",
   "https://openai.com/index/next-generation-game-development",
   "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-  "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia"
+  "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+  "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros",
+  "https://economictimes.indiatimes.com/tech/technology/whatsapp-hit-with-india-antitrust-scrutiny-over-its-blocking-of-rival-ai-agents/articleshow/136946950.cms"
  ],
  "days": {
   "2026-12-19": {
@@ -586,7 +609,8 @@
     1,
     2,
     3,
-    4
+    4,
+    5
    ],
    "missed": [],
    "posts": [
@@ -639,19 +663,30 @@
      "message_id": 34,
      "chat": "@aidrop_daily",
      "company": "Anthropic"
+    },
+    {
+     "headline": "Congress passes legislation to restrict AI chip sales to China",
+     "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+     "source": "Wired",
+     "category": "Policy",
+     "kind": "news",
+     "message_id": 35,
+     "chat": "@aidrop_daily",
+     "company": null
     }
    ],
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 13,
+    "tried": 16,
     "no_cands": 0,
-    "fallback": 31,
+    "fallback": 35,
     "rejects": {
      "quote": 1,
      "name": 4,
      "thin": 2,
-     "unconfirmed": 1
+     "unconfirmed": 2,
+     "judge": 1
     }
    },
    "extras": []
@@ -979,10 +1014,15 @@
     "title": "",
     "date": "",
     "first_seen": 0
+   },
+   "https://cohere.com/blog/from-ai-agents-to-human-agency": {
+    "title": "Human Agency: Four Trends to Watch in 2027",
+    "date": "2026-12-22",
+    "first_seen": 1797940957.0288134
    }
   }
  },
- "last_post_ts": 1797932105.9087496,
+ "last_post_ts": 1797941581.2596152,
  "weekly": "2026-W51",
  "report": "2026-W52"
 }

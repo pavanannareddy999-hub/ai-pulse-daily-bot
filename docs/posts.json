@@ -260,5 +260,21 @@
 "badge": "📰 Single-outlet report",
 "also": null,
 "tg": "https://t.me/aidrop_daily/34"
+},
+{
+"id": "054558035a",
+"ts": 1797941581,
+"date": "2026-12-22",
+"time": "17:43",
+"headline": "Congress passes legislation to restrict AI chip sales to China",
+"summary": "Congress passed sweeping legislation that reduces the Trump administration's power over AI chip sales to China. The measure will now go to President Donald Trump's desk after passing the Senate and the House of Representatives.",
+"key_detail": "According to Republican representative Bill Huizenga, the legislation provides a very doable way of giving Americans confidence that chips are not being smuggled.",
+"category": "Policy",
+"kind": "news",
+"source": "Wired",
+"url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+"badge": "📰 Single-outlet report",
+"also": null,
+"tg": "https://t.me/aidrop_daily/35"
 }
 ]
