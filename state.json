@@ -398,7 +398,8 @@
   "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
   "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
   "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros",
-  "https://economictimes.indiatimes.com/tech/technology/whatsapp-hit-with-india-antitrust-scrutiny-over-its-blocking-of-rival-ai-agents/articleshow/136946950.cms"
+  "https://economictimes.indiatimes.com/tech/technology/whatsapp-hit-with-india-antitrust-scrutiny-over-its-blocking-of-rival-ai-agents/articleshow/136946950.cms",
+  "https://openai.com/index/chatgpt-financial-services-updates"
  ],
  "days": {
   "2026-12-19": {
@@ -717,10 +718,12 @@
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 0,
+    "tried": 1,
     "no_cands": 0,
-    "fallback": 0,
-    "rejects": {}
+    "fallback": 2,
+    "rejects": {
+     "name": 1
+    }
    },
    "extras": []
   }
