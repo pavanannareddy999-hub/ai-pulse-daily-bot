@@ -276,5 +276,21 @@
 "badge": "📰 Single-outlet report",
 "also": null,
 "tg": "https://t.me/aidrop_daily/35"
+},
+{
+"id": "70886da8a2",
+"ts": 1797948156,
+"date": "2026-12-22",
+"time": "19:32",
+"headline": "Tool: stencil-hq/tern",
+"summary": "⌥ Terminal with the workspace wired in. Built by Stencil Labs.",
+"key_detail": "⭐ 2,765 stars · Rust · MIT · created 08 Dec 2026",
+"category": "Tools",
+"kind": "tool",
+"source": "GitHub",
+"url": "https://github.com/stencil-hq/tern",
+"badge": "🧰 Open-source project · stats from GitHub",
+"also": null,
+"tg": "https://t.me/aidrop_daily/37"
 }
 ]

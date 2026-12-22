@@ -20,7 +20,8 @@
   "https://www.anthropic.com/news/piloting-a-speed-limit",
   "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
   "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills",
-  "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands"
+  "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands",
+  "https://github.com/stencil-hq/tern"
  ],
  "posted_titles": [
   [
@@ -362,6 +363,11 @@
    "passes",
    "restrict",
    "sales"
+  ],
+  [
+   "stencil-hq",
+   "tern",
+   "tool"
   ]
  ],
  "rejected": [
@@ -610,7 +616,8 @@
     2,
     3,
     4,
-    5
+    5,
+    6
    ],
    "missed": [],
    "posts": [
@@ -673,6 +680,16 @@
      "message_id": 35,
      "chat": "@aidrop_daily",
      "company": null
+    },
+    {
+     "headline": "Tool: stencil-hq/tern",
+     "url": "https://github.com/stencil-hq/tern",
+     "source": "GitHub",
+     "category": "Tools",
+     "kind": "tool",
+     "message_id": 37,
+     "chat": "@aidrop_daily",
+     "company": null
     }
    ],
    "digest": false,
@@ -680,7 +697,7 @@
    "stats": {
     "tried": 16,
     "no_cands": 0,
-    "fallback": 37,
+    "fallback": 38,
     "rejects": {
      "quote": 1,
      "name": 4,
@@ -1024,7 +1041,7 @@
    }
   }
  },
- "last_post_ts": 1797941581.2596152,
+ "last_post_ts": 1797948156.908912,
  "weekly": "2026-W51",
  "report": "2026-W52"
 }
