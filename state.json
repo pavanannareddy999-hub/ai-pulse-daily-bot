@@ -485,7 +485,7 @@
    "stats": {
     "tried": 0,
     "no_cands": 0,
-    "fallback": 5,
+    "fallback": 6,
     "rejects": {}
    },
    "extras": []
@@ -622,6 +622,11 @@
     "title": "Updating Claude\u2019s constitution",
     "date": "2026-12-21",
     "first_seen": 1797876079.62324
+   },
+   "https://www.anthropic.com/news/piloting-a-speed-limit": {
+    "title": "Piloting a speed limit on AI self-improvement",
+    "date": "2026-12-21",
+    "first_seen": 1797897687.2938643
    }
   },
   "Meta AI": {
