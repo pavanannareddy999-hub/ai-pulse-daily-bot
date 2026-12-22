@@ -78,6 +78,13 @@ document.querySelectorAll('.chip').forEach(c=>c.addEventListener('click',()=>{
 """
 
 
+# links to our other archive sites, shown at the bottom of every page
+MORE_FROM_US = ('More from us: '
+             '<a href="https://pavanannareddy999-hub.github.io/wartech-daily-bot/">🛡 WarTech Daily</a>'
+             ' · '
+             '<a href="https://pavanannareddy999-hub.github.io/cybersecurity-stories-bot/">🔐 Cyber Security Stories</a>')
+
+
 def esc(s) -> str:
     return html.escape(str(s if s is not None else ""), quote=True)
 
@@ -118,7 +125,8 @@ def page(title: str, desc: str, body: str, cfg: dict, canonical: str = "", rel: 
             f'<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E'
             f'%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%237c5cff%27/%3E%3Ctext x=%2732%27 y=%2744%27 '
             f'font-size=%2730%27 text-anchor=%27middle%27 fill=%27white%27 font-family=%27Arial%27 font-weight=%27700%27%3EAI%3C/text%3E%3C/svg%3E">'
-            f'<style>{CSS}</style></head><body><div class="wrap">{body}</div></body></html>')
+            f'<style>{CSS}</style></head><body><div class="wrap">{body}'
+            f'<footer><p>{MORE_FROM_US}</p></footer></div></body></html>')
 
 
 def _header(cfg: dict, rel: str, n: int, updated: str) -> str:

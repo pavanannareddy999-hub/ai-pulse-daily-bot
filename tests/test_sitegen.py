@@ -29,6 +29,8 @@ def test_build_writes_all_files_and_escapes_html(tmp_path):
     assert "javascript:alert" not in index                                      # unsafe links neutralised
     assert "Headline 1" in index and "Headline 3" not in index                  # removed posts hidden
     assert "Headline 3" in (tmp_path / "corrections.html").read_text()
+    for f in ("index.html", "corrections.html", "archive/2026-12.html"):       # links to our other sites everywhere
+        assert sitegen.MORE_FROM_US in (tmp_path / f).read_text()
     assert "Join on Telegram" in index and 'href="feed.xml"' in index
 
 
