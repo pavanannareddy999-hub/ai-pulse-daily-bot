@@ -198,9 +198,21 @@ def similar(a: set, b: set, thr: float = 0.5) -> bool:
     return bool(a | b) and inter >= 3 and inter / len(a | b) >= thr
 
 
+GENERIC_TOKENS = {c.lower() for c, _ in COMPANY_KEYWORDS} | {"model", "models", "version", "update", "updates", "new"}
+
+
+def same_story(a: set, b: set) -> bool:
+    """similar(), plus reworded headlines about one versioned release ('Opus 5.6 and Sonnet 5.6 launched' vs
+    'Anthropic updates Sonnet and Opus models to version 5.6'): 3+ shared specific words, one a version number."""
+    if similar(a, b):
+        return True
+    shared = (a & b) - GENERIC_TOKENS
+    return len(shared) >= 3 and any(re.search(r"\d", w) and not re.fullmatch(r"(19|20)\d\d", w) for w in shared)
+
+
 def is_dup_story(title: str, state: dict) -> bool:
     a = title_tokens(title)
-    return any(similar(a, set(t)) for t in state["posted_titles"])
+    return any(same_story(a, set(t)) for t in state["posted_titles"])
 
 
 def remember_story(state: dict, *titles: str):
@@ -1018,7 +1030,7 @@ def post_one(state, ds, dry, silent) -> bool:
         if norm_url(c["url"]) in seen or is_dup_story(c["title"], state):
             continue
         toks = title_tokens(c["title"])
-        if any(similar(toks, k) for k in kept):
+        if any(same_story(toks, k) for k in kept):
             continue
         comp = company_of(c["title"], c["url"])
         if comp and today_companies[comp] >= MAX_PER_COMPANY:
