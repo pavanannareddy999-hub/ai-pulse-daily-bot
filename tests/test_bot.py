@@ -62,6 +62,15 @@ def test_story_dedupe_and_corroboration():
     assert not bot.is_dup_story("Anthropic ships a new coding agent", st)
 
 
+def test_reworded_release_is_duplicate():
+    st = {"posted_titles": []}
+    bot.remember_story(st, "Opus 5.6 and Sonnet 5.6 launched with improved capabilities")
+    assert bot.is_dup_story("Anthropic updates Sonnet and Opus models to version 5.6", st)
+    st = {"posted_titles": []}
+    bot.remember_story(st, "OpenAI launches GPT-6 for developers")
+    assert not bot.is_dup_story("OpenAI cuts GPT-6 API prices by half for small developers worldwide", st)   # same product, different news
+
+
 def test_company_detection():
     assert bot.company_of("ChatGPT gets memory") == "OpenAI"
     assert bot.company_of("Claude adds tools") == "Anthropic"
