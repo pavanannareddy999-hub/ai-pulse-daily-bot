@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pavanannareddy999-hub.github.io/ai-pulse-daily-bot/sitemap.xml
