@@ -18,7 +18,8 @@
   "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
   "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws",
   "https://www.anthropic.com/news/piloting-a-speed-limit",
-  "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
+  "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+  "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills"
  ],
  "posted_titles": [
   [
@@ -323,6 +324,23 @@
    "nano",
    "orin",
    "sim"
+  ],
+  [
+   "anthropic",
+   "enhanced",
+   "models",
+   "opus",
+   "skills",
+   "sonnet"
+  ],
+  [
+   "5.6",
+   "anthropic",
+   "models",
+   "opus",
+   "sonnet",
+   "updates",
+   "version"
   ]
  ],
  "rejected": [
@@ -567,7 +585,8 @@
     0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "missed": [],
    "posts": [
@@ -610,14 +629,24 @@
      "message_id": 33,
      "chat": "@aidrop_daily",
      "company": null
+    },
+    {
+     "headline": "Anthropic updates Sonnet and Opus models to version 5.6",
+     "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+     "source": "TechCrunch",
+     "category": "Models",
+     "kind": "news",
+     "message_id": 34,
+     "chat": "@aidrop_daily",
+     "company": "Anthropic"
     }
    ],
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 12,
+    "tried": 13,
     "no_cands": 0,
-    "fallback": 29,
+    "fallback": 31,
     "rejects": {
      "quote": 1,
      "name": 4,
@@ -953,7 +982,7 @@
    }
   }
  },
- "last_post_ts": 1797928496.0291486,
+ "last_post_ts": 1797932105.9087496,
  "weekly": "2026-W51",
  "report": "2026-W52"
 }
