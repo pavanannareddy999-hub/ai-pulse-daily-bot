@@ -692,12 +692,12 @@
      "company": null
     }
    ],
-   "digest": false,
+   "digest": true,
    "breaking": 0,
    "stats": {
     "tried": 16,
     "no_cands": 0,
-    "fallback": 43,
+    "fallback": 44,
     "rejects": {
      "quote": 1,
      "name": 4,
