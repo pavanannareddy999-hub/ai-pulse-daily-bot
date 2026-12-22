@@ -485,7 +485,7 @@
    "stats": {
     "tried": 0,
     "no_cands": 0,
-    "fallback": 8,
+    "fallback": 9,
     "rejects": {}
    },
    "extras": []
