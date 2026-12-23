@@ -27,7 +27,8 @@
   "https://openai.com/index/openai-safety-cases-update",
   "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock",
   "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination",
-  "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock"
+  "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock",
+  "https://arxiv.org/abs/2612.37744"
  ],
  "posted_titles": [
   [
@@ -485,6 +486,26 @@
    "build",
    "self-correcting",
    "text-to-sql"
+  ],
+  [
+   "across",
+   "budgets",
+   "family",
+   "learning",
+   "memory",
+   "model",
+   "moe",
+   "nested-moe",
+   "one",
+   "pretrained"
+  ],
+  [
+   "adapts",
+   "framework",
+   "models",
+   "moe",
+   "nested-moe",
+   "pretrained"
   ]
  ],
  "rejected": [
@@ -855,7 +876,8 @@
     2,
     3,
     4,
-    5
+    5,
+    6
    ],
    "missed": [],
    "posts": [
@@ -918,14 +940,24 @@
      "message_id": 47,
      "chat": "@aidrop_daily",
      "company": "Amazon"
+    },
+    {
+     "headline": "Nested-MoE Framework Adapts Pretrained MoE Models",
+     "url": "https://arxiv.org/abs/2612.37744",
+     "source": "arXiv",
+     "category": "Research",
+     "kind": "paper",
+     "message_id": 50,
+     "chat": "@aidrop_daily",
+     "company": null
     }
    ],
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 27,
+    "tried": 28,
     "no_cands": 0,
-    "fallback": 52,
+    "fallback": 55,
     "rejects": {
      "name": 5,
      "quote": 1,
@@ -1273,7 +1305,7 @@
    }
   }
  },
- "last_post_ts": 1798031251.6645553,
+ "last_post_ts": 1798047266.3333972,
  "weekly": "2026-W51",
  "report": "2026-W52"
 }

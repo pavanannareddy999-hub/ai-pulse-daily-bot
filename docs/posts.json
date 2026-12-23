@@ -388,5 +388,21 @@
 "badge": "🏢 Company announcement · claims are the company's own",
 "also": null,
 "tg": "https://t.me/aidrop_daily/47"
+},
+{
+"id": "212ea9cad5",
+"ts": 1798047266,
+"date": "2026-12-23",
+"time": "23:04",
+"headline": "Nested-MoE Framework Adapts Pretrained MoE Models",
+"summary": "The authors present Nested-MoE, a lightweight two-stage framework designed to adapt one pretrained mixture-of-experts model into a strictly nested family of sub-models across memory budgets. The authors report that the framework uses recalibrated backward expert ordering and verifier-protected joint distillation.",
+"key_detail": "The authors report that Nested-MoE achieves higher average accuracy than static expert pruning baselines before recovery.",
+"category": "Research",
+"kind": "paper",
+"source": "arXiv",
+"url": "https://arxiv.org/abs/2612.37744",
+"badge": "📄 arXiv preprint · authors' own claims, peer review not confirmed",
+"also": null,
+"tg": "https://t.me/aidrop_daily/50"
 }
 ]
