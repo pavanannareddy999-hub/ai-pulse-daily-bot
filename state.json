@@ -22,7 +22,8 @@
   "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills",
   "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands",
   "https://github.com/stencil-hq/tern",
-  "https://mistral.ai/news/mistral-discovery"
+  "https://mistral.ai/news/mistral-discovery",
+  "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai"
  ],
  "posted_titles": [
   [
@@ -382,6 +383,30 @@
    "mistral",
    "research",
    "team"
+  ],
+  [
+   "agent",
+   "agentcore",
+   "agentic",
+   "amazon",
+   "bedrock",
+   "closes",
+   "loop",
+   "optimization",
+   "production",
+   "sagemaker",
+   "traces",
+   "turning",
+   "zuora"
+  ],
+  [
+   "agent",
+   "agentcore",
+   "amazon",
+   "bedrock",
+   "sagemaker",
+   "uses",
+   "zuora"
   ]
  ],
  "rejected": [
@@ -416,7 +441,8 @@
   "https://openai.com/index/chatgpt-financial-services-updates",
   "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson",
   "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
-  "https://openai.com/index/opening-an-openai-office-in-canada"
+  "https://openai.com/index/opening-an-openai-office-in-canada",
+  "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge"
  ],
  "days": {
   "2026-12-19": {
@@ -730,7 +756,8 @@
   },
   "2026-12-23": {
    "done": [
-    0
+    0,
+    1
    ],
    "missed": [],
    "posts": [
@@ -743,18 +770,29 @@
      "message_id": 39,
      "chat": "@aidrop_daily",
      "company": "Mistral"
+    },
+    {
+     "headline": "Zuora uses Amazon Bedrock AgentCore and Amazon SageMaker AI for agent RL",
+     "url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
+     "source": "AWS ML",
+     "category": "Models",
+     "kind": "news",
+     "message_id": 40,
+     "chat": "@aidrop_daily",
+     "company": "Amazon"
     }
    ],
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 5,
+    "tried": 7,
     "no_cands": 0,
-    "fallback": 9,
+    "fallback": 14,
     "rejects": {
      "name": 2,
      "quote": 1,
-     "thin": 1
+     "thin": 1,
+     "judge": 1
     }
    },
    "extras": []
@@ -1090,7 +1128,7 @@
    }
   }
  },
- "last_post_ts": 1797996929.4713557,
+ "last_post_ts": 1798000560.7135458,
  "weekly": "2026-W51",
  "report": "2026-W52"
 }

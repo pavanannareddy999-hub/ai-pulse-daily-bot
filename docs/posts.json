@@ -308,5 +308,21 @@
 "badge": "🏢 Company announcement · claims are the company's own",
 "also": null,
 "tg": "https://t.me/aidrop_daily/39"
+},
+{
+"id": "8426a1b67f",
+"ts": 1798000560,
+"date": "2026-12-23",
+"time": "10:06",
+"headline": "Zuora uses Amazon Bedrock AgentCore and Amazon SageMaker AI for agent RL",
+"summary": "Zuora improved its customer reliability engineering AI agent by turning production traces for agentic reinforcement learning using Amazon Bedrock AgentCore and Amazon SageMaker AI. In Zuora's testing, these steps raised P2 incident recall from 55.6% to 95.7% in offline evaluation and from 45.3% to 93.3% in online production evaluation.",
+"key_detail": "Zuora's CRE agent investigates telemetry anomalies and handles 80-100 alerts per day.",
+"category": "Models",
+"kind": "news",
+"source": "AWS ML",
+"url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
+"badge": "🏢 Company announcement · claims are the company's own",
+"also": null,
+"tg": "https://t.me/aidrop_daily/40"
 }
 ]
