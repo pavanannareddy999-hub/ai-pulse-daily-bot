@@ -527,7 +527,11 @@
   "https://www.thehindu.com/sci-tech/technology/whatsapp-hit-with-india-antitrust-scrutiny-over-its-blocking-of-rival-ai-agents/article71847604.ece",
   "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad",
   "https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-says/articleshow/136967926.cms",
-  "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces"
+  "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+  "https://arxiv.org/abs/2612.35593",
+  "https://arxiv.org/abs/2612.37602",
+  "https://arxiv.org/abs/2612.35514",
+  "https://huggingface.co/zai-org/GLM-5.4"
  ],
  "days": {
   "2026-12-19": {
@@ -914,13 +918,13 @@
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 18,
+    "tried": 22,
     "no_cands": 0,
-    "fallback": 37,
+    "fallback": 43,
     "rejects": {
-     "name": 4,
+     "name": 5,
      "quote": 1,
-     "thin": 5,
+     "thin": 8,
      "judge": 2
     }
    },
