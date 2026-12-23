@@ -324,5 +324,21 @@
 "badge": "🏢 Company announcement · claims are the company's own",
 "also": null,
 "tg": "https://t.me/aidrop_daily/40"
+},
+{
+"id": "c0efd3bb69",
+"ts": 1798006139,
+"date": "2026-12-23",
+"time": "11:38",
+"headline": "OpenAI shares updates on safety cases for research workloads",
+"summary": "OpenAI states that every research job involving inference must be covered by an approved safety case enforced by a central system called Control Room. OpenAI says that safety cases help build confidence that safeguards can manage risks during training and deployment.",
+"key_detail": "OpenAI reports that reviewing a new safety case can take weeks depending on the complexity of the proposed workload.",
+"category": "Policy",
+"kind": "news",
+"source": "OpenAI",
+"url": "https://openai.com/index/openai-safety-cases-update",
+"badge": "🏢 Company announcement · claims are the company's own",
+"also": null,
+"tg": "https://t.me/aidrop_daily/41"
 }
 ]

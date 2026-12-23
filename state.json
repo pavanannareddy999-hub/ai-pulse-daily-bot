@@ -23,7 +23,8 @@
   "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands",
   "https://github.com/stencil-hq/tern",
   "https://mistral.ai/news/mistral-discovery",
-  "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai"
+  "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai",
+  "https://openai.com/index/openai-safety-cases-update"
  ],
  "posted_titles": [
   [
@@ -407,6 +408,22 @@
    "sagemaker",
    "uses",
    "zuora"
+  ],
+  [
+   "approach",
+   "cases",
+   "openai",
+   "safety",
+   "update"
+  ],
+  [
+   "cases",
+   "openai",
+   "research",
+   "safety",
+   "shares",
+   "updates",
+   "workloads"
   ]
  ],
  "rejected": [
@@ -442,7 +459,9 @@
   "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson",
   "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
   "https://openai.com/index/opening-an-openai-office-in-canada",
-  "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge"
+  "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge",
+  "https://en.wikipedia.org/wiki/Large_language_model",
+  "https://mistral.ai/pricing"
  ],
  "days": {
   "2026-12-19": {
@@ -757,7 +776,8 @@
   "2026-12-23": {
    "done": [
     0,
-    1
+    1,
+    2
    ],
    "missed": [],
    "posts": [
@@ -780,18 +800,28 @@
      "message_id": 40,
      "chat": "@aidrop_daily",
      "company": "Amazon"
+    },
+    {
+     "headline": "OpenAI shares updates on safety cases for research workloads",
+     "url": "https://openai.com/index/openai-safety-cases-update",
+     "source": "OpenAI",
+     "category": "Policy",
+     "kind": "news",
+     "message_id": 41,
+     "chat": "@aidrop_daily",
+     "company": "OpenAI"
     }
    ],
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 7,
+    "tried": 10,
     "no_cands": 0,
-    "fallback": 14,
+    "fallback": 19,
     "rejects": {
      "name": 2,
      "quote": 1,
-     "thin": 1,
+     "thin": 3,
      "judge": 1
     }
    },
@@ -1128,7 +1158,7 @@
    }
   }
  },
- "last_post_ts": 1798000560.7135458,
+ "last_post_ts": 1798006139.9934676,
  "weekly": "2026-W51",
  "report": "2026-W52"
 }
