@@ -10,7 +10,7 @@ on:
         type: choice
         default: auto
         options: [auto, force_post, force_paper, force_tool, force_term, digest_now, weekly_now, report_now,
-                  setup_channel, test_alert, retract, correction, rebuild_site]
+                  setup_channel, test_alert, retract, correction, rebuild_site, whatsapp_test]
       target:
         description: "retract/correction: source URL of the post, or 'last'"
         type: string
@@ -63,6 +63,7 @@ jobs:
           CHANNEL_NAME: ${{ vars.CHANNEL_NAME }}
           SITE_URL: ${{ vars.SITE_URL }}
           MAX_PER_COMPANY: ${{ vars.MAX_PER_COMPANY }}
+          WHATSAPP_PER_DAY: ${{ vars.WHATSAPP_PER_DAY }}
           GITHUB_API_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           BUTTONDOWN_API_KEY: ${{ secrets.BUTTONDOWN_API_KEY }}
           NEWSLETTER_AUTOSEND: ${{ vars.NEWSLETTER_AUTOSEND }}

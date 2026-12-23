@@ -28,7 +28,7 @@ def cand(title="Acme Labs announces Orion-2 language model", url="https://openai
 class FakeTelegram:
     """Records Bot API calls. Messages get incrementing ids starting at 100."""
     def __init__(self):
-        self.calls, self.photos, self.alerts, self.next_id = [], [], [], 100
+        self.calls, self.photos, self.dms, self.alerts, self.next_id = [], [], [], [], 100
 
     def tg(self, method, **payload):
         self.calls.append((method, payload))
@@ -42,7 +42,7 @@ class FakeTelegram:
             def json(s): return s._j
         if "sendPhoto" in url:
             self.next_id += 1
-            self.photos.append(kw["data"])
+            (self.dms if kw["data"]["chat_id"] == "42" else self.photos).append(kw["data"])   # 42 = owner
             return R({"result": {"message_id": self.next_id}})
         return R({"result": {"message_id": 1}})
 
@@ -56,7 +56,7 @@ def env(tmp_path, monkeypatch):
                      GEMINI_API_KEY="k", ALERT_CHAT_ID="42", POST_TARGET="live", CHANNEL_HANDLE="@live").items():
         monkeypatch.setenv(k, v)
     for k in ("MODE", "DRY_RUN", "TARGET_POST", "NOTE", "WEBHOOK_URL", "BUTTONDOWN_API_KEY", "SITE_URL",
-              "MAX_PER_COMPANY", "TWO_SOURCE_RULE", "PHOTOS"):
+              "MAX_PER_COMPANY", "TWO_SOURCE_RULE", "PHOTOS", "WHATSAPP_PER_DAY"):
         monkeypatch.delenv(k, raising=False)
     monkeypatch.setattr(bot, "STATE_FILE", tmp_path / "state.json")
     monkeypatch.setattr(bot, "SITE_DIR", tmp_path / "docs")

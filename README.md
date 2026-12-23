@@ -117,3 +117,10 @@ All three use only posts the bot already published, and numbers and names are ch
 - **Term explainer** now runs on Wednesdays and Saturdays.
 - **Reactions**: turn them on in Telegram (channel > Manage > Reactions), no bot code needed.
 Each extra runs at most once a day, within 3 hours of its time, and never blocks the news schedule.
+
+## WhatsApp channel (whatsapp.py)
+WhatsApp has no official API for posting to Channels, so the last step is manual. After a news post goes live, the bot also DMs you (`ALERT_CHAT_ID`) the image card with WhatsApp-formatted text. Tap the text to copy it, share the image to your WhatsApp channel and paste the text as its caption.
+- Up to 3 a day: one news story each from the morning, afternoon and evening, and breaking news whenever it happens. Change the limit with the variable `WHATSAPP_PER_DAY` (`0` turns it off).
+- No extra Gemini calls. Staging posts are not copied, and a failed copy never affects the Telegram post.
+- `retract` and `correction` remind you to fix the WhatsApp channel when that post was copied to you.
+- Mode `whatsapp_test` sends you the newest post in this format.

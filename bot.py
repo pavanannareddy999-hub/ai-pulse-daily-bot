@@ -79,6 +79,7 @@ DOMAIN_COMPANY = {"openai.com": "OpenAI", "blog.google": "Google", "deepmind.goo
 
 import extras  # noqa: E402
 import photos  # noqa: E402
+import whatsapp  # noqa: E402
 from sources import *  # noqa: E402,F401,F403  (static lists live in sources.py)
 
 # ---------- helpers ----------
@@ -1007,6 +1008,10 @@ def run_pipeline(state, ds, cands, dry, silent, kind="news", breaking=False, ran
             send_photos(pick, article, mid)
         record_post(state, ds, cand, pick["headline"], cat, "breaking" if breaking else kind, mid, cand.get("also"),
                     pick, badge)
+        whatsapp.offer(sys.modules[__name__], ds, {
+            "headline": pick["headline"], "summary": pick["summary"], "key_detail": pick["key_detail"],
+            "category": cat, "kind": "breaking" if breaking else kind, "source": cand["source"], "url": cand["url"],
+            "also": cand.get("also"), "badge": badge}, card)
         log("Posted:", cand["title"])
         return True
     log("No candidate passed verification.")
@@ -1317,7 +1322,8 @@ def retract(state, target, dry):
     tg("deleteMessage", chat_id=p["chat"], message_id=p["message_id"])
     p["retracted"] = True
     archive_remove(p["url"], os.getenv("NOTE", "").strip())
-    send_alert(f"Deleted post: {p['headline']}")
+    send_alert(f"Deleted post: {p['headline']}" + (
+        "\n\nYou were sent a WhatsApp copy of this one: delete it from the WhatsApp channel too." if p.get("whatsapp") else ""))
     log("Deleted", p["headline"])
 
 
@@ -1333,7 +1339,9 @@ def correct(state, target, note, dry):
     tg("sendMessage", chat_id=p["chat"], text=text, parse_mode="HTML", reply_to_message_id=p["message_id"],
        allow_sending_without_reply=True)
     archive_correct(p["url"], note.strip())
-    send_alert(f"Correction posted under: {p['headline']}")
+    send_alert(f"Correction posted under: {p['headline']}" + (
+        f"\n\nYou were sent a WhatsApp copy of this one. Post this there too:\n✏️ Correction: {note.strip()[:900]}"
+        if p.get("whatsapp") else ""))
 
 
 # ---------- channel setup / stale alert ----------
@@ -1470,6 +1478,9 @@ def _main():
 
     if mode == "test_alert":
         send_alert("✅ Alert test: you will get messages here if the bot stops posting or a run fails.")
+        return
+    if mode == "whatsapp_test":
+        whatsapp.resend_latest(sys.modules[__name__], dry)
         return
     if mode == "setup_channel":
         setup_channel(dry)
