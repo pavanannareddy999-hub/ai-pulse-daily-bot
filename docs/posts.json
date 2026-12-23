@@ -292,5 +292,21 @@
 "badge": "🧰 Open-source project · stats from GitHub",
 "also": null,
 "tg": "https://t.me/aidrop_daily/37"
+},
+{
+"id": "89ef39eb0c",
+"ts": 1797996929,
+"date": "2026-12-23",
+"time": "09:05",
+"headline": "Mistral AI announces Mistral Discovery research team",
+"summary": "Mistral AI has launched Mistral Discovery, a new research team dedicated to scientific discovery and open AI models. According to Mistral AI, the team combines domain scientists, AI researchers, and engineers to tackle fundamental challenges in physics, mathematics, and biology.",
+"key_detail": "Mistral AI states that Mistral 5 Flash and Nano lead open-weight models on frontier physics and mathematics benchmarks.",
+"category": "Models",
+"kind": "news",
+"source": "mistral.ai",
+"url": "https://mistral.ai/news/mistral-discovery/",
+"badge": "🏢 Company announcement · claims are the company's own",
+"also": null,
+"tg": "https://t.me/aidrop_daily/39"
 }
 ]
