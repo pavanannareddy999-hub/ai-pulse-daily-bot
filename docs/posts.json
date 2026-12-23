@@ -372,5 +372,21 @@
 "badge": "🏢 Company announcement · claims are the company's own",
 "also": null,
 "tg": "https://t.me/aidrop_daily/46"
+},
+{
+"id": "ef059b55ee",
+"ts": 1798031251,
+"date": "2026-12-23",
+"time": "18:37",
+"headline": "Build a self-correcting Text-to-SQL agent with Amazon Bedrock",
+"summary": "You deploy a self-correcting Text-to-SQL agent built with the Strands Agents SDK and Amazon Bedrock, and host it on Amazon Bedrock AgentCore runtime. The agent answers natural-language questions by generating, validating, and executing SQL, and self-corrects on failure by feeding error context back to the model.",
+"key_detail": "The agent answered all eight test questions correctly on a small benchmark on a risk-analytics database.",
+"category": "Tools",
+"kind": "news",
+"source": "AWS ML",
+"url": "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/",
+"badge": "🏢 Company announcement · claims are the company's own",
+"also": null,
+"tg": "https://t.me/aidrop_daily/47"
 }
 ]

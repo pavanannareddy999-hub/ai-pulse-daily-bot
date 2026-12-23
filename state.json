@@ -26,7 +26,8 @@
   "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai",
   "https://openai.com/index/openai-safety-cases-update",
   "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock",
-  "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination"
+  "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination",
+  "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock"
  ],
  "posted_titles": [
   [
@@ -466,6 +467,24 @@
    "cohere",
    "combination",
    "complete"
+  ],
+  [
+   "agent",
+   "amazon",
+   "bedrock",
+   "build",
+   "caching",
+   "self-correcting",
+   "semantic",
+   "text-to-sql"
+  ],
+  [
+   "agent",
+   "amazon",
+   "bedrock",
+   "build",
+   "self-correcting",
+   "text-to-sql"
   ]
  ],
  "rejected": [
@@ -826,7 +845,8 @@
     1,
     2,
     3,
-    4
+    4,
+    5
    ],
    "missed": [],
    "posts": [
@@ -879,14 +899,24 @@
      "message_id": 46,
      "chat": "@aidrop_daily",
      "company": null
+    },
+    {
+     "headline": "Build a self-correcting Text-to-SQL agent with Amazon Bedrock",
+     "url": "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/",
+     "source": "AWS ML",
+     "category": "Tools",
+     "kind": "news",
+     "message_id": 47,
+     "chat": "@aidrop_daily",
+     "company": "Amazon"
     }
    ],
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 17,
+    "tried": 18,
     "no_cands": 0,
-    "fallback": 33,
+    "fallback": 36,
     "rejects": {
      "name": 4,
      "quote": 1,
@@ -1232,7 +1262,7 @@
    }
   }
  },
- "last_post_ts": 1798027667.1921816,
+ "last_post_ts": 1798031251.6645553,
  "weekly": "2026-W51",
  "report": "2026-W52"
 }
