@@ -461,7 +461,10 @@
   "https://openai.com/index/opening-an-openai-office-in-canada",
   "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge",
   "https://en.wikipedia.org/wiki/Large_language_model",
-  "https://mistral.ai/pricing"
+  "https://mistral.ai/pricing",
+  "https://www.thehindu.com/sci-tech/technology/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-metr-says/article71847608.ece",
+  "https://www.thehindu.com/sci-tech/technology/whatsapp-hit-with-india-antitrust-scrutiny-over-its-blocking-of-rival-ai-agents/article71847604.ece",
+  "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad"
  ],
  "days": {
   "2026-12-19": {
@@ -815,14 +818,14 @@
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 10,
+    "tried": 13,
     "no_cands": 0,
-    "fallback": 19,
+    "fallback": 24,
     "rejects": {
-     "name": 2,
+     "name": 3,
      "quote": 1,
-     "thin": 3,
-     "judge": 1
+     "thin": 4,
+     "judge": 2
     }
    },
    "extras": []
