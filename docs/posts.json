@@ -340,5 +340,21 @@
 "badge": "🏢 Company announcement · claims are the company's own",
 "also": null,
 "tg": "https://t.me/aidrop_daily/41"
+},
+{
+"id": "ea938a8a6c",
+"ts": 1798020266,
+"date": "2026-12-23",
+"time": "15:34",
+"headline": "Nice One built AI-powered Arabic product search on Amazon Bedrock",
+"summary": "Nice One replaced keyword search with AI-powered semantic search on Amazon Bedrock. According to the article, customer engagement increased by 10 percent compared with the previous keyword search.",
+"key_detail": "The platform now handles more than one million searches every day.",
+"category": "Tools",
+"kind": "news",
+"source": "AWS ML",
+"url": "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock/",
+"badge": "🏢 Company announcement · claims are the company's own",
+"also": null,
+"tg": "https://t.me/aidrop_daily/45"
 }
 ]

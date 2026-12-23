@@ -24,7 +24,8 @@
   "https://github.com/stencil-hq/tern",
   "https://mistral.ai/news/mistral-discovery",
   "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai",
-  "https://openai.com/index/openai-safety-cases-update"
+  "https://openai.com/index/openai-safety-cases-update",
+  "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock"
  ],
  "posted_titles": [
   [
@@ -424,6 +425,30 @@
    "shares",
    "updates",
    "workloads"
+  ],
+  [
+   "ai-powered",
+   "amazon",
+   "arabic",
+   "bedrock",
+   "built",
+   "intent",
+   "keywords",
+   "nice",
+   "one",
+   "product",
+   "search"
+  ],
+  [
+   "ai-powered",
+   "amazon",
+   "arabic",
+   "bedrock",
+   "built",
+   "nice",
+   "one",
+   "product",
+   "search"
   ]
  ],
  "rejected": [
@@ -782,7 +807,8 @@
    "done": [
     0,
     1,
-    2
+    2,
+    3
    ],
    "missed": [],
    "posts": [
@@ -815,14 +841,24 @@
      "message_id": 41,
      "chat": "@aidrop_daily",
      "company": "OpenAI"
+    },
+    {
+     "headline": "Nice One built AI-powered Arabic product search on Amazon Bedrock",
+     "url": "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock/",
+     "source": "AWS ML",
+     "category": "Tools",
+     "kind": "news",
+     "message_id": 45,
+     "chat": "@aidrop_daily",
+     "company": "Amazon"
     }
    ],
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 15,
+    "tried": 16,
     "no_cands": 0,
-    "fallback": 27,
+    "fallback": 30,
     "rejects": {
      "name": 4,
      "quote": 1,
@@ -1163,7 +1199,7 @@
    }
   }
  },
- "last_post_ts": 1798006139.9934676,
+ "last_post_ts": 1798020266.343303,
  "weekly": "2026-W51",
  "report": "2026-W52"
 }
