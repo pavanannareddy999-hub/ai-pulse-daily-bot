@@ -532,7 +532,11 @@
   "https://arxiv.org/abs/2612.37602",
   "https://arxiv.org/abs/2612.35514",
   "https://huggingface.co/zai-org/GLM-5.4",
-  "https://arxiv.org/abs/2612.36899"
+  "https://arxiv.org/abs/2612.36899",
+  "https://arxiv.org/abs/2612.30173",
+  "https://arxiv.org/abs/2612.36998",
+  "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off",
+  "https://inc42.com/buzz/time-spent-on-chatgpt-voice-in-india-rises-nearly-7x-in-2026-openai"
  ],
  "days": {
   "2026-12-19": {
@@ -919,13 +923,13 @@
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 23,
+    "tried": 27,
     "no_cands": 0,
-    "fallback": 46,
+    "fallback": 52,
     "rejects": {
      "name": 5,
      "quote": 1,
-     "thin": 9,
+     "thin": 13,
      "judge": 2
     }
    },
