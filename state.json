@@ -464,7 +464,9 @@
   "https://mistral.ai/pricing",
   "https://www.thehindu.com/sci-tech/technology/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-metr-says/article71847608.ece",
   "https://www.thehindu.com/sci-tech/technology/whatsapp-hit-with-india-antitrust-scrutiny-over-its-blocking-of-rival-ai-agents/article71847604.ece",
-  "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad"
+  "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad",
+  "https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-says/articleshow/136967926.cms",
+  "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces"
  ],
  "days": {
   "2026-12-19": {
@@ -818,13 +820,13 @@
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 13,
+    "tried": 15,
     "no_cands": 0,
-    "fallback": 24,
+    "fallback": 27,
     "rejects": {
-     "name": 3,
+     "name": 4,
      "quote": 1,
-     "thin": 4,
+     "thin": 5,
      "judge": 2
     }
    },
