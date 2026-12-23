@@ -916,7 +916,7 @@
    "stats": {
     "tried": 18,
     "no_cands": 0,
-    "fallback": 36,
+    "fallback": 37,
     "rejects": {
      "name": 4,
      "quote": 1,
@@ -924,7 +924,9 @@
      "judge": 2
     }
    },
-   "extras": []
+   "extras": [
+    "number"
+   ]
   }
  },
  "page_cache": {
