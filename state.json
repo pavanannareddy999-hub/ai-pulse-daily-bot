@@ -531,7 +531,8 @@
   "https://arxiv.org/abs/2612.35593",
   "https://arxiv.org/abs/2612.37602",
   "https://arxiv.org/abs/2612.35514",
-  "https://huggingface.co/zai-org/GLM-5.4"
+  "https://huggingface.co/zai-org/GLM-5.4",
+  "https://arxiv.org/abs/2612.36899"
  ],
  "days": {
   "2026-12-19": {
@@ -918,13 +919,13 @@
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 22,
+    "tried": 23,
     "no_cands": 0,
-    "fallback": 43,
+    "fallback": 46,
     "rejects": {
      "name": 5,
      "quote": 1,
-     "thin": 8,
+     "thin": 9,
      "judge": 2
     }
    },
