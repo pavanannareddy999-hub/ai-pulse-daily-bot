@@ -356,5 +356,21 @@
 "badge": "🏢 Company announcement · claims are the company's own",
 "also": null,
 "tg": "https://t.me/aidrop_daily/45"
+},
+{
+"id": "db8881b34f",
+"ts": 1798027667,
+"date": "2026-12-23",
+"time": "17:37",
+"headline": "Cohere and Aleph Alpha complete business combination",
+"summary": "Cohere announces that its business combination transaction with Aleph Alpha has officially completed after receiving all required regulatory approvals. The combined company will operate globally under the Cohere brand.",
+"key_detail": "Ilhan Scheer joins Cohere as Chief Operating Officer and Samuel Weinbach joins as Chief Research Officer.",
+"category": "Models",
+"kind": "news",
+"source": "Cohere",
+"url": "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination",
+"badge": "🏢 Company announcement · claims are the company's own",
+"also": null,
+"tg": "https://t.me/aidrop_daily/46"
 }
 ]

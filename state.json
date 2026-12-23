@@ -25,7 +25,8 @@
   "https://mistral.ai/news/mistral-discovery",
   "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai",
   "https://openai.com/index/openai-safety-cases-update",
-  "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock"
+  "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock",
+  "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination"
  ],
  "posted_titles": [
   [
@@ -449,6 +450,22 @@
    "one",
    "product",
    "search"
+  ],
+  [
+   "aleph",
+   "alpha",
+   "business",
+   "cohere",
+   "combination",
+   "complete"
+  ],
+  [
+   "aleph",
+   "alpha",
+   "business",
+   "cohere",
+   "combination",
+   "complete"
   ]
  ],
  "rejected": [
@@ -808,7 +825,8 @@
     0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "missed": [],
    "posts": [
@@ -851,14 +869,24 @@
      "message_id": 45,
      "chat": "@aidrop_daily",
      "company": "Amazon"
+    },
+    {
+     "headline": "Cohere and Aleph Alpha complete business combination",
+     "url": "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination",
+     "source": "Cohere",
+     "category": "Models",
+     "kind": "news",
+     "message_id": 46,
+     "chat": "@aidrop_daily",
+     "company": null
     }
    ],
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 16,
+    "tried": 17,
     "no_cands": 0,
-    "fallback": 30,
+    "fallback": 33,
     "rejects": {
      "name": 4,
      "quote": 1,
@@ -1196,10 +1224,15 @@
     "title": "Human Agency: Four Trends to Watch in 2027",
     "date": "2026-12-22",
     "first_seen": 1797940957.0288134
+   },
+   "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination": {
+    "title": "Cohere & Aleph Alpha complete business combination",
+    "date": "2026-12-23",
+    "first_seen": 1798027355.3421514
    }
   }
  },
- "last_post_ts": 1798020266.343303,
+ "last_post_ts": 1798027667.1921816,
  "weekly": "2026-W51",
  "report": "2026-W52"
 }
