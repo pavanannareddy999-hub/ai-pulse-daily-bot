@@ -499,3 +499,25 @@ def test_hashtags_are_not_duplicated():
     assert text.count("#AI") == 1 and "#OpenAI #ChatGPT #AI" in text
     p2 = dict(PICK, hashtags=["Robots", "ai", "Robots"])
     assert "#Robots #ai" in bot.build_post(p2, cand(), "2026-12-19", None)
+
+
+@pytest.mark.parametrize("title,promo", [
+    ("Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock", True),
+    ("How Zuora uses Amazon Bedrock AgentCore for agent RL", True),
+    ("How Nice One built AI-powered Arabic product search", True),
+    ("Cohere and Aleph Alpha complete business combination", False),
+    ("Introducing GPT-6", False),
+    ("Zuora uses Amazon Bedrock AgentCore for agent RL", True),
+    ("Anthropic signs a chip deal with Amazon", False),
+    ("OpenAI models arrive on AWS", False),
+    ("Google launches Gemini 4 with a longer context window", False),
+    ("Congress passes legislation to restrict AI chip sales to China", False),
+])
+def test_vendor_tutorials_are_not_news(title, promo):
+    assert bot.is_promo(title) is promo
+
+
+def test_promo_only_pool_posts_nothing(tgm, pipeline, state):
+    st, ds = state
+    pipeline([cand(title="Build an agent with Amazon Bedrock", url="https://aws.amazon.com/blogs/machine-learning/x")])
+    assert not bot.post_one(st, ds, False, False) and tgm.photos == []

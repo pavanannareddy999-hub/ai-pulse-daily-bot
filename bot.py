@@ -508,6 +508,10 @@ def gemini_json(prompt: str, temperature: float = 0.2) -> dict:
     raise RuntimeError(f"All Gemini models failed. Last: {last}")
 
 
+def is_promo(title: str, url: str = "") -> bool:
+    return bool(PROMO_TITLE.search(title or "") or PROMO_URL.search(url or ""))
+
+
 def _source_rank(c: dict) -> int:
     """0 = company announcement, 1 = press confirmed by a second outlet, 2 = single-outlet press."""
     return 0 if c.get("tier") == "primary" else 2 if c.get("solo") else 1
@@ -522,7 +526,8 @@ def rank_candidates(cands: list[dict], kind: str = "news") -> list[int]:
         lines = [f"[{i}] ({c['source']}{', company' if c.get('tier') == 'primary' else ''}) {c['title']}"
                  for i, c in enumerate(cands)]
         task = ("choose up to 3 headlines that are clearly about AI, concrete (a release, result, product, research "
-                "finding, funding or policy event - not opinion or listicles) and most newsworthy. Prefer variety. "
+                "finding, funding or policy event - not opinion, listicles, tutorials, how-to guides or customer "
+                "success stories) and most newsworthy. Prefer variety. "
                 "Prefer items published by the company or lab itself (marked 'company') over press coverage, "
                 "unless the press story is clearly much bigger.")
     prompt = ("You curate a Telegram channel about AI. From the numbered candidates below " + task +
@@ -561,6 +566,8 @@ def write_post(cand: dict, article: str, kind: str = "news") -> dict:
         "- Attribute claims to who made them (e.g. 'OpenAI says...', 'according to the researchers'). "
         "Do not present company claims or benchmark numbers as independently verified.\n"
         "- No speculation, predictions, hype words or opinions.\n"
+        "- Write in the third person and name the company or people. Never address the reader as 'you' and never "
+        "write 'the creators', 'the company' or 'the article' before naming who it is.\n"
         "- Every sentence must be backed by an exact quote copied character-for-character from the article.\n"
         + extra +
         'Return JSON: {"headline": "max 90 chars, no emoji", "summary": "2-3 short factual sentences", '
@@ -1041,7 +1048,7 @@ def post_one(state, ds, dry, silent) -> bool:
         if any(same_story(toks, k) for k in kept):
             continue
         comp = company_of(c["title"], c["url"])
-        if comp and today_companies[comp] >= MAX_PER_COMPANY:
+        if comp and today_companies[comp] >= min(MAX_PER_COMPANY, COMPANY_DAY_LIMIT.get(comp, MAX_PER_COMPANY)):
             skipped_company += 1
             continue
         c["tier"] = tier_of(c["url"])
@@ -1053,7 +1060,10 @@ def post_one(state, ds, dry, silent) -> bool:
             c["solo"] = True                         # single-outlet: allowed, but screened for rumour language
         kept.append(toks)
         cands.append(c)
-    cands = sorted(cands, key=lambda c: (_source_rank(c), -c["score"]))[:25]
+    news_only = [c for c in cands if not is_promo(c["title"], c["url"])]
+    if len(news_only) < len(cands):
+        log(f"left out {len(cands) - len(news_only)} vendor tutorials / customer stories")
+    cands = sorted(news_only, key=lambda c: (_source_rank(c), -c["score"]))[:25]
     log(f"{len(cands)} trusted, non-duplicate candidates (of {len(pool)} fresh); "
         f"diversity guard skipped {skipped_company}")
     if not cands:

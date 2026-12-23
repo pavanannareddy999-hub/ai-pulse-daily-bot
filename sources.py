@@ -49,6 +49,16 @@ PAGE_SOURCES = {
 BREAKING_PAGES = ["Anthropic", "Meta AI", "Mistral"]
 AI_WORDS = re.compile(r"\b(ai|a\.i\.|artificial intelligence|llm|llms|gpt|gemini|claude|openai|anthropic|deepmind|"
                       r"machine learning|chatbot|generative|copilot|robot|robotics|neural|agentic|agents?)\b", re.I)
+# Vendor tutorials and customer stories ("Build a ... with Amazon Bedrock", "How Zuora uses ..."): marketing, not news.
+PROMO_TITLE = re.compile(r"^(?:build(?:ing)?|deploy(?:ing)?|creat(?:e|ing)|implement(?:ing)?|automat(?:e|ing)|"
+                         r"optimi[sz](?:e|ing)|accelerat(?:e|ing)|set(?:ting)? up|get(?:ting)? started|"
+                         r"(?:a )?(?:step-by-step|hands-on|guide|tutorial)|how to)\b|"
+                         r"^how .{2,60}? (?:uses?|used|built|builds|scale[sd]?|improve[sd]?|reduce[sd]?|cuts?|"
+                         r"achieve[sd]?|transform(?:s|ed)?|accelerate[sd]?|automate[sd]?|optimi[sz]e[sd]?)\b|"
+                         r"\b(?:using|with|on|uses?) (?:amazon|aws) (?:bedrock|sagemaker|q|quick|nova|lambda|neptune|opensearch|trainium|inferentia)\b|\bcustomer stor(?:y|ies)\b", re.I)
+PROMO_URL = re.compile(r"/customer-stor(?:y|ies)/", re.I)
+COMPANY_DAY_LIMIT = {"Amazon": 1}      # stricter than MAX_PER_COMPANY: the AWS blog publishes many posts a day
+
 STOPWORDS = set("the a an of to in on for and or with by at from is are new its it as this that how why what "
                 "ai says said will can into over after more about launches launch releases release announces "
                 "announced unveils introduces".split())
