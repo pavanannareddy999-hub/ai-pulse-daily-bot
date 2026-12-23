@@ -68,3 +68,9 @@ def test_test_mode_empty_archive(tgm):
 
 def test_follow_link_in_posts():
     assert bot.WHATSAPP_URL in bot.build_post(PICK, cand(), "", None)
+
+
+def test_announce_posts_once_and_pins(tgm):
+    whatsapp.announce(bot, False)
+    assert tgm.methods() == ["sendMessage", "pinChatMessage"]
+    assert tgm.calls[0][1]["chat_id"] == "@live" and bot.WHATSAPP_URL in tgm.calls[0][1]["text"]

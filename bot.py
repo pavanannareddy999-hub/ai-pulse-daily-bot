@@ -1482,6 +1482,9 @@ def _main():
     if mode == "test_alert":
         send_alert("✅ Alert test: you will get messages here if the bot stops posting or a run fails.")
         return
+    if mode == "whatsapp_announce":
+        whatsapp.announce(sys.modules[__name__], dry)
+        return
     if mode == "whatsapp_test":
         whatsapp.resend_latest(sys.modules[__name__], dry)
         return

@@ -10,7 +10,7 @@ on:
         type: choice
         default: auto
         options: [auto, force_post, force_paper, force_tool, force_term, digest_now, weekly_now, report_now,
-                  setup_channel, test_alert, retract, correction, rebuild_site, whatsapp_test]
+                  setup_channel, test_alert, retract, correction, rebuild_site, whatsapp_test, whatsapp_announce]
       target:
         description: "retract/correction: source URL of the post, or 'last'"
         type: string

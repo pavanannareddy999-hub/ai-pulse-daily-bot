@@ -103,3 +103,19 @@ def resend_latest(bot, dry: bool):
                          "Breaking" if post["kind"] == "breaking" else "")
     if not send(bot, post, card):
         raise RuntimeError("WhatsApp test copy was not delivered. Check ALERT_CHAT_ID and that you pressed /start.")
+
+
+def announce(bot, dry: bool):
+    """Mode whatsapp_announce: post the WhatsApp channel link once in the Telegram channel and pin it."""
+    text = ("💬 <b>AI Drop is now on WhatsApp!</b>\nGet the day's top AI stories there, up to 3 a day, each with its "
+            f"source.\n👉 {bot.WHATSAPP_URL}")
+    if dry:
+        bot.log("--- DRY RUN ANNOUNCEMENT ---\n" + text)
+        return
+    chat = bot.target_channel()
+    mid = bot.tg("sendMessage", chat_id=chat, text=text, parse_mode="HTML")["result"]["message_id"]
+    try:
+        bot.tg("pinChatMessage", chat_id=chat, message_id=mid, disable_notification=True)
+        bot.log("Announcement posted and pinned:", bot.post_link(chat, mid) or mid)
+    except Exception as e:
+        bot.log("Announcement posted but NOT pinned (give the bot 'Pin messages'):", e)
