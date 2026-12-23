@@ -742,6 +742,7 @@ def archive_add(entry: dict):
 def build_site_now():
     import sitegen
     cfg = {"name": CHANNEL_NAME, "site_url": os.getenv("SITE_URL") or "", "tg_link": channel_link(),
+           "wa_link": WHATSAPP_URL,
            "colors": CAT_COLORS, "emojis": CATEGORIES}
     sitegen.build(SITE_DIR, load_archive(), cfg)
     log("Archive site rebuilt:", SITE_DIR)
@@ -891,6 +892,8 @@ def build_post(pick: dict, cand: dict, date: str, also, kind: str = "news", brea
         parts += ["", tags]
     if os.getenv("CHANNEL_HANDLE"):
         parts += ["", f"📢 {html.escape(os.environ['CHANNEL_HANDLE'])}"]
+    if WHATSAPP_LINE:
+        parts.append(WHATSAPP_LINE)
     return "\n".join(parts)
 
 
@@ -1122,7 +1125,7 @@ def post_tool(state, ds, dry, silent) -> bool:
                       f"Project description: {html.escape(c['desc'])}", "", meta,
                       "⚠️ Third-party code: review it before running it.", badge, "",
                       f'🔗 Source: <a href="{html.escape(c["url"], quote=True)}">GitHub</a> (stats as of posting)',
-                      "", "#Tools #OpenSource #AI"])
+                      "", "#Tools #OpenSource #AI"] + ([WHATSAPP_LINE] if WHATSAPP_LINE else []))
     card = safe_card(c["title"], "Tools", f"GitHub  ·  {c['stars']:,} stars", "Tool of the day")
     if dry:
         log("--- DRY RUN TOOL POST ---\n" + text)

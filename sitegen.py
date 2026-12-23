@@ -133,6 +133,8 @@ def _header(cfg: dict, rel: str, n: int, updated: str) -> str:
     btns = []
     if cfg.get("tg_link"):
         btns.append(f'<a class="pri" href="{esc(cfg["tg_link"])}">Join on Telegram</a>')
+    if cfg.get("wa_link"):
+        btns.append(f'<a class="pri" href="{esc(cfg["wa_link"])}">Follow on WhatsApp</a>')
     btns += [f'<a href="{rel}feed.xml">RSS feed</a>', f'<a href="{rel}corrections.html">Corrections</a>']
     return (f'<header><h1>{esc(cfg["name"])}</h1>'
             f'<p class="tag">Verified AI news. Every post links to its original source. '

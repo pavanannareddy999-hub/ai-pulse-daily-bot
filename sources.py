@@ -53,6 +53,9 @@ STOPWORDS = set("the a an of to in on for and or with by at from is are new its 
                 "ai says said will can into over after more about launches launch releases release announces "
                 "announced unveils introduces".split())
 
+WHATSAPP_URL = "https://whatsapp.com/channel/0029VbAI1zcGzzKWGG2NeO24"      # "" removes the link everywhere
+WHATSAPP_LINE = f'💬 <a href="{WHATSAPP_URL}">Follow on WhatsApp</a>' if WHATSAPP_URL else ""
+
 DESCRIPTION = ("Daily AI news: 6-7 posts a day, each linked to its original source (AI labs and top tech press). "
                "Auto-curated with AI and fact-checked against the article.")
 WELCOME = ("👋 <b>Welcome!</b>\n\n"

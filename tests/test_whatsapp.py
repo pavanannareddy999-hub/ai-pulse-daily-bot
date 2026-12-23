@@ -64,3 +64,7 @@ def test_long_text_is_sent_separately(tgm, monkeypatch):
 def test_test_mode_empty_archive(tgm):
     whatsapp.resend_latest(bot, False)
     assert not tgm.dms
+
+
+def test_follow_link_in_posts():
+    assert bot.WHATSAPP_URL in bot.build_post(PICK, cand(), "", None)
