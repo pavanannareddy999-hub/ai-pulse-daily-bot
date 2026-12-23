@@ -413,7 +413,10 @@
   "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
   "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros",
   "https://economictimes.indiatimes.com/tech/technology/whatsapp-hit-with-india-antitrust-scrutiny-over-its-blocking-of-rival-ai-agents/articleshow/136946950.cms",
-  "https://openai.com/index/chatgpt-financial-services-updates"
+  "https://openai.com/index/chatgpt-financial-services-updates",
+  "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson",
+  "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+  "https://openai.com/index/opening-an-openai-office-in-canada"
  ],
  "days": {
   "2026-12-19": {
@@ -745,11 +748,13 @@
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 2,
+    "tried": 5,
     "no_cands": 0,
-    "fallback": 5,
+    "fallback": 9,
     "rejects": {
-     "name": 1
+     "name": 2,
+     "quote": 1,
+     "thin": 1
     }
    },
    "extras": []
