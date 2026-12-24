@@ -484,5 +484,21 @@
 "badge": "📰 Single-outlet report",
 "also": null,
 "tg": "https://t.me/aidrop_daily/56"
+},
+{
+"id": "fa035a9450",
+"ts": 1798117663,
+"date": "2026-12-24",
+"time": "18:37",
+"headline": "Sam Altman Proposes New US Federal Agency for AI Regulation",
+"summary": "OpenAI CEO Sam Altman is calling on the U.S. government to start a new federal agency tasked with protecting the public from AI harms while ensuring that people benefit from the technology. Altman said the proposed agency should focus only on the most capable AI labs and systems reasonably capable of causing catastrophic harm.",
+"key_detail": "These systems would have to abide by common capability limits and meet safety case requirements to advance beyond them.",
+"category": "Policy",
+"kind": "news",
+"source": "TechCrunch",
+"url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+"badge": "📰 Single-outlet report",
+"also": null,
+"tg": "https://t.me/aidrop_daily/57"
 }
 ]

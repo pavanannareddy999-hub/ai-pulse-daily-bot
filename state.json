@@ -33,7 +33,8 @@
   "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats",
   "https://inc42.com/buzz/unacademy-cofounders-plan-%e2%82%b9700-cr-ai-deeptech-fund-longshot-capital",
   "https://github.com/walidboulanouar/freefall",
-  "https://www.livemint.com/technology/ai-agents-behind-virtual-wedding-showed-independent-behaviour-beyond-user-prompts-openai-finds-11798091264344.html"
+  "https://www.livemint.com/technology/ai-agents-behind-virtual-wedding-showed-independent-behaviour-beyond-user-prompts-openai-finds-11798091264344.html",
+  "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government"
  ],
  "posted_titles": [
   [
@@ -594,6 +595,25 @@
    "openai",
    "prompts",
    "user"
+  ],
+  [
+   "agency",
+   "altman",
+   "attention",
+   "federal",
+   "government",
+   "proposes",
+   "requires",
+   "safety",
+   "sam"
+  ],
+  [
+   "agency",
+   "altman",
+   "federal",
+   "proposes",
+   "regulation",
+   "sam"
   ]
  ],
  "rejected": [
@@ -650,7 +670,8 @@
   "https://economictimes.indiatimes.com/tech/artificial-intelligence/openai-says-employee-action-contributed-to-experimental-ai-agents-goals-including-wedding-plans/articleshow/137001245.cms",
   "https://economictimes.indiatimes.com/tech/artificial-intelligence/sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors/articleshow/137001554.cms",
   "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-cuts-cost-of-cyberattacks-allows-hackers-to-target-multiple-institutions-for-just-30-microsoft/articleshow/137002148.cms",
-  "https://www.thehindu.com/sci-tech/technology/openai-says-employee-action-contributed-to-experimental-ai-agents-goals-including-wedding-plans/article71851357.ece"
+  "https://www.thehindu.com/sci-tech/technology/openai-says-employee-action-contributed-to-experimental-ai-agents-goals-including-wedding-plans/article71851357.ece",
+  "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
  ],
  "days": {
   "2026-12-19": {
@@ -1068,7 +1089,8 @@
     1,
     2,
     3,
-    4
+    4,
+    5
    ],
    "missed": [],
    "posts": [
@@ -1123,23 +1145,35 @@
      "message_id": 56,
      "chat": "@aidrop_daily",
      "company": "OpenAI"
+    },
+    {
+     "headline": "Sam Altman Proposes New US Federal Agency for AI Regulation",
+     "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+     "source": "TechCrunch",
+     "category": "Policy",
+     "kind": "news",
+     "message_id": 57,
+     "chat": "@aidrop_daily",
+     "company": null,
+     "whatsapp": true
     }
    ],
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 9,
+    "tried": 11,
     "no_cands": 0,
-    "fallback": 23,
+    "fallback": 26,
     "rejects": {
-     "thin": 4,
+     "thin": 5,
      "name": 1
     }
    },
    "extras": [],
    "whatsapp": [
     0,
-    1
+    1,
+    2
    ]
   }
  },
@@ -1478,7 +1512,7 @@
    }
   }
  },
- "last_post_ts": 1798107074.2768877,
+ "last_post_ts": 1798117663.00832,
  "weekly": "2026-W51",
  "report": "2026-W52"
 }
