@@ -452,5 +452,21 @@
 "badge": "📰 Single-outlet report",
 "also": null,
 "tg": "https://t.me/aidrop_daily/54"
+},
+{
+"id": "b3e2e463e3",
+"ts": 1798099424,
+"date": "2026-12-24",
+"time": "13:33",
+"headline": "Tool: walidboulanouar/freefall",
+"summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+"key_detail": "⭐ 42,008 stars · Python · MIT · created 15 Dec 2026",
+"category": "Tools",
+"kind": "tool",
+"source": "GitHub",
+"url": "https://github.com/walidboulanouar/freefall",
+"badge": "🧰 Open-source project · stats from GitHub",
+"also": null,
+"tg": "https://t.me/aidrop_daily/55"
 }
 ]
