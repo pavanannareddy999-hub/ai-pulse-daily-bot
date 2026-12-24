@@ -671,7 +671,9 @@
   "https://economictimes.indiatimes.com/tech/artificial-intelligence/sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors/articleshow/137001554.cms",
   "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-cuts-cost-of-cyberattacks-allows-hackers-to-target-multiple-institutions-for-just-30-microsoft/articleshow/137002148.cms",
   "https://www.thehindu.com/sci-tech/technology/openai-says-employee-action-contributed-to-experimental-ai-agents-goals-including-wedding-plans/article71851357.ece",
-  "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
+  "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+  "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude",
+  "https://inc42.com/buzz/meity-proposes-rules-for-ai-agents-making-payments-sharing-data"
  ],
  "days": {
   "2026-12-19": {
@@ -1161,11 +1163,11 @@
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 11,
+    "tried": 13,
     "no_cands": 0,
-    "fallback": 30,
+    "fallback": 33,
     "rejects": {
-     "thin": 5,
+     "thin": 7,
      "name": 1
     }
    },
