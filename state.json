@@ -1163,13 +1163,15 @@
    "stats": {
     "tried": 11,
     "no_cands": 0,
-    "fallback": 26,
+    "fallback": 28,
     "rejects": {
      "thin": 5,
      "name": 1
     }
    },
-   "extras": [],
+   "extras": [
+    "number"
+   ],
    "whatsapp": [
     0,
     1,
