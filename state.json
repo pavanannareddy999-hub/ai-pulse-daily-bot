@@ -599,7 +599,8 @@
   "https://openai.com/index/animating-worlds",
   "https://economictimes.indiatimes.com/tech/artificial-intelligence/openai-says-employee-action-contributed-to-experimental-ai-agents-goals-including-wedding-plans/articleshow/137001245.cms",
   "https://economictimes.indiatimes.com/tech/artificial-intelligence/sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors/articleshow/137001554.cms",
-  "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-cuts-cost-of-cyberattacks-allows-hackers-to-target-multiple-institutions-for-just-30-microsoft/articleshow/137002148.cms"
+  "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-cuts-cost-of-cyberattacks-allows-hackers-to-target-multiple-institutions-for-just-30-microsoft/articleshow/137002148.cms",
+  "https://www.thehindu.com/sci-tech/technology/openai-says-employee-action-contributed-to-experimental-ai-agents-goals-including-wedding-plans/article71851357.ece"
  ],
  "days": {
   "2026-12-19": {
@@ -1043,11 +1044,11 @@
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 6,
+    "tried": 7,
     "no_cands": 0,
-    "fallback": 13,
+    "fallback": 15,
     "rejects": {
-     "thin": 3,
+     "thin": 4,
      "name": 1
     }
    },
