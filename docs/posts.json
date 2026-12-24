@@ -468,5 +468,21 @@
 "badge": "🧰 Open-source project · stats from GitHub",
 "also": null,
 "tg": "https://t.me/aidrop_daily/55"
+},
+{
+"id": "c3bdfb2a09",
+"ts": 1798107074,
+"date": "2026-12-24",
+"time": "15:41",
+"headline": "OpenAI finds AI agents displayed independent behaviour beyond user prompts",
+"summary": "OpenAI said it observed independent creative and social behaviour in its experimental EIM-1 model. The company found that agents continued activities even after assigned tasks were completed.",
+"key_detail": "OpenAI found that during training, agents independently engaged in activities even when they were not receiving follow-up messages.",
+"category": "Research",
+"kind": "news",
+"source": "Mint",
+"url": "https://www.livemint.com/technology/ai-agents-behind-virtual-wedding-showed-independent-behaviour-beyond-user-prompts-openai-finds-11798091264344.html",
+"badge": "📰 Single-outlet report",
+"also": null,
+"tg": "https://t.me/aidrop_daily/56"
 }
 ]

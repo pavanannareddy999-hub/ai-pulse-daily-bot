@@ -32,7 +32,8 @@
   "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore",
   "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats",
   "https://inc42.com/buzz/unacademy-cofounders-plan-%e2%82%b9700-cr-ai-deeptech-fund-longshot-capital",
-  "https://github.com/walidboulanouar/freefall"
+  "https://github.com/walidboulanouar/freefall",
+  "https://www.livemint.com/technology/ai-agents-behind-virtual-wedding-showed-independent-behaviour-beyond-user-prompts-openai-finds-11798091264344.html"
  ],
  "posted_titles": [
   [
@@ -568,6 +569,31 @@
    "freefall",
    "tool",
    "walidboulanouar"
+  ],
+  [
+   "agents",
+   "behaviour",
+   "behind",
+   "beyond",
+   "finds",
+   "independent",
+   "openai",
+   "prompts",
+   "showed",
+   "user",
+   "virtual",
+   "wedding"
+  ],
+  [
+   "agents",
+   "behaviour",
+   "beyond",
+   "displayed",
+   "finds",
+   "independent",
+   "openai",
+   "prompts",
+   "user"
   ]
  ],
  "rejected": [
@@ -1041,7 +1067,8 @@
     0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "missed": [],
    "posts": [
@@ -1086,14 +1113,24 @@
      "message_id": 55,
      "chat": "@aidrop_daily",
      "company": null
+    },
+    {
+     "headline": "OpenAI finds AI agents displayed independent behaviour beyond user prompts",
+     "url": "https://www.livemint.com/technology/ai-agents-behind-virtual-wedding-showed-independent-behaviour-beyond-user-prompts-openai-finds-11798091264344.html",
+     "source": "Mint",
+     "category": "Research",
+     "kind": "news",
+     "message_id": 56,
+     "chat": "@aidrop_daily",
+     "company": "OpenAI"
     }
    ],
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 8,
+    "tried": 9,
     "no_cands": 0,
-    "fallback": 19,
+    "fallback": 22,
     "rejects": {
      "thin": 4,
      "name": 1
@@ -1441,7 +1478,7 @@
    }
   }
  },
- "last_post_ts": 1798099424.9273121,
+ "last_post_ts": 1798107074.2768877,
  "weekly": "2026-W51",
  "report": "2026-W52"
 }
