@@ -794,9 +794,35 @@ def target_channel() -> str:
     return os.environ["TELEGRAM_CHANNEL"]
 
 
+def tg_post(method: str, tries: int = 4, **kw):
+    """POST to Telegram, retrying dropped connections, rate limits and server errors.
+    A read timeout is not retried: the message may already be out, and a retry would post it twice.
+    Errors never include the URL, because it contains the bot token."""
+    url = f"https://api.telegram.org/bot{os.environ['TELEGRAM_BOT_TOKEN']}/{method}"
+    for attempt in range(1, tries + 1):
+        wait = 3 * attempt
+        try:
+            r = requests.post(url, **kw)
+        except requests.ConnectionError as e:
+            if attempt == tries:
+                raise RuntimeError(f"Telegram {method}: no connection after {tries} tries ({type(e).__name__})") from None
+            log(f"Telegram {method}: connection dropped, retrying in {wait}s")
+        except requests.RequestException as e:
+            raise RuntimeError(f"Telegram {method}: {type(e).__name__}") from None
+        else:
+            if r.ok or attempt == tries or not (r.status_code == 429 or r.status_code >= 500):
+                return r
+            if r.status_code == 429:
+                try:
+                    wait = min(int(r.json()["parameters"]["retry_after"]) + 1, 60)
+                except Exception:
+                    pass
+            log(f"Telegram {method}: HTTP {r.status_code}, retrying in {wait}s")
+        time.sleep(wait)
+
+
 def tg(method: str, **payload) -> dict:
-    r = requests.post(f"https://api.telegram.org/bot{os.environ['TELEGRAM_BOT_TOKEN']}/{method}",
-                      json=payload, timeout=30)
+    r = tg_post(method, json=payload, timeout=30)
     if not r.ok:
         raise RuntimeError(f"Telegram {method} error {r.status_code}: {r.text[:300]}")
     return r.json()
@@ -837,8 +863,7 @@ def _send(text: str, url: str = "", silent: bool = False, image: bytes | None = 
                 "disable_notification": "true" if silent else "false"}
         if markup:
             data["reply_markup"] = json.dumps(markup)
-        r = requests.post(f"https://api.telegram.org/bot{os.environ['TELEGRAM_BOT_TOKEN']}/sendPhoto",
-                          data=data, files={"photo": ("card.png", image, "image/png")}, timeout=60)
+        r = tg_post("sendPhoto", data=data, files={"photo": ("card.png", image, "image/png")}, timeout=60)
         if not r.ok:
             raise RuntimeError(f"Telegram sendPhoto error {r.status_code}: {r.text[:300]}")
         return r.json()["result"]["message_id"]
