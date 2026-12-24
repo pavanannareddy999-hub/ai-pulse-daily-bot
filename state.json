@@ -29,7 +29,8 @@
   "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination",
   "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock",
   "https://arxiv.org/abs/2612.37744",
-  "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore"
+  "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore",
+  "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats"
  ],
  "posted_titles": [
   [
@@ -525,6 +526,24 @@
    "bedrock",
    "guardrails",
    "third-party"
+  ],
+  [
+   "acquire",
+   "alto",
+   "networks",
+   "palo",
+   "security",
+   "tackle",
+   "terra",
+   "threats"
+  ],
+  [
+   "acquire",
+   "alto",
+   "networks",
+   "palo",
+   "security",
+   "terra"
   ]
  ],
  "rejected": [
@@ -991,7 +1010,8 @@
   },
   "2026-12-24": {
    "done": [
-    0
+    0,
+    1
    ],
    "missed": [],
    "posts": [
@@ -1005,14 +1025,24 @@
      "chat": "@aidrop_daily",
      "company": "Amazon",
      "whatsapp": true
+    },
+    {
+     "headline": "Palo Alto Networks to acquire Terra Security",
+     "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+     "source": "TechCrunch",
+     "category": "Policy",
+     "kind": "news",
+     "message_id": 53,
+     "chat": "@aidrop_daily",
+     "company": null
     }
    ],
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 2,
+    "tried": 3,
     "no_cands": 0,
-    "fallback": 5,
+    "fallback": 8,
     "rejects": {
      "thin": 1
     }
@@ -1358,7 +1388,7 @@
    }
   }
  },
- "last_post_ts": 1798081478.8702965,
+ "last_post_ts": 1798088724.6919956,
  "weekly": "2026-W51",
  "report": "2026-W52"
 }

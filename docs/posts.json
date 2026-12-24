@@ -420,5 +420,21 @@
 "badge": "🏢 Company announcement · claims are the company's own",
 "also": null,
 "tg": "https://t.me/aidrop_daily/52"
+},
+{
+"id": "c5422d67a9",
+"ts": 1798088724,
+"date": "2026-12-24",
+"time": "10:35",
+"headline": "Palo Alto Networks to acquire Terra Security",
+"summary": "Cybersecurity defense giant Palo Alto Networks announced it will buy Israeli startup Terra Security. Palo Alto plans to integrate Terra’s software into its suite of products.",
+"key_detail": "Tech outlet Calcalist reported that the price was $550 million.",
+"category": "Policy",
+"kind": "news",
+"source": "TechCrunch",
+"url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+"badge": "📰 Single-outlet report",
+"also": null,
+"tg": "https://t.me/aidrop_daily/53"
 }
 ]
