@@ -404,5 +404,21 @@
 "badge": "📄 arXiv preprint · authors' own claims, peer review not confirmed",
 "also": null,
 "tg": "https://t.me/aidrop_daily/50"
+},
+{
+"id": "387e9364dd",
+"ts": 1798081478,
+"date": "2026-12-24",
+"time": "08:34",
+"headline": "Third-Party Guardrails Available in Amazon Bedrock AgentCore",
+"summary": "At AWS re:Invent 2026, AWS announced the general availability of third-party guardrails in policy in Amazon Bedrock AgentCore. With third-party guardrails, users can apply security checks from providers that they already use to prompts, model responses, and tool interactions.",
+"key_detail": "At launch, users can use five providers: Check Point AI Guardrails, Netskope AI Guardrails, Rubrik Agent Cloud, SentinelOne Prompt Security, and Zscaler AI Guard.",
+"category": "Tools",
+"kind": "news",
+"source": "AWS ML",
+"url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
+"badge": "🏢 Company announcement · claims are the company's own",
+"also": null,
+"tg": "https://t.me/aidrop_daily/52"
 }
 ]

@@ -28,7 +28,8 @@
   "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock",
   "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination",
   "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock",
-  "https://arxiv.org/abs/2612.37744"
+  "https://arxiv.org/abs/2612.37744",
+  "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore"
  ],
  "posted_titles": [
   [
@@ -506,6 +507,24 @@
    "moe",
    "nested-moe",
    "pretrained"
+  ],
+  [
+   "agentcore",
+   "agents",
+   "amazon",
+   "bedrock",
+   "bring",
+   "guardrails",
+   "third-party",
+   "your"
+  ],
+  [
+   "agentcore",
+   "amazon",
+   "available",
+   "bedrock",
+   "guardrails",
+   "third-party"
   ]
  ],
  "rejected": [
@@ -970,18 +989,35 @@
    ]
   },
   "2026-12-24": {
-   "done": [],
+   "done": [
+    0
+   ],
    "missed": [],
-   "posts": [],
+   "posts": [
+    {
+     "headline": "Third-Party Guardrails Available in Amazon Bedrock AgentCore",
+     "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
+     "source": "AWS ML",
+     "category": "Tools",
+     "kind": "news",
+     "message_id": 52,
+     "chat": "@aidrop_daily",
+     "company": "Amazon",
+     "whatsapp": true
+    }
+   ],
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 0,
+    "tried": 1,
     "no_cands": 0,
-    "fallback": 0,
+    "fallback": 3,
     "rejects": {}
    },
-   "extras": []
+   "extras": [],
+   "whatsapp": [
+    0
+   ]
   }
  },
  "page_cache": {
@@ -1319,7 +1355,7 @@
    }
   }
  },
- "last_post_ts": 1798047266.3333972,
+ "last_post_ts": 1798081478.8702965,
  "weekly": "2026-W51",
  "report": "2026-W52"
 }
