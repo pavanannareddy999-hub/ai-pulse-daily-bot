@@ -30,7 +30,8 @@
   "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock",
   "https://arxiv.org/abs/2612.37744",
   "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore",
-  "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats"
+  "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats",
+  "https://inc42.com/buzz/unacademy-cofounders-plan-%e2%82%b9700-cr-ai-deeptech-fund-longshot-capital"
  ],
  "posted_titles": [
   [
@@ -544,6 +545,23 @@
    "palo",
    "security",
    "terra"
+  ],
+  [
+   "capital",
+   "cofounders",
+   "deeptech",
+   "fund",
+   "longshot",
+   "unacademy",
+   "update"
+  ],
+  [
+   "capital",
+   "cofounders",
+   "deeptech",
+   "fund",
+   "longshot",
+   "unacademy"
   ]
  ],
  "rejected": [
@@ -1015,7 +1033,8 @@
   "2026-12-24": {
    "done": [
     0,
-    1
+    1,
+    2
    ],
    "missed": [],
    "posts": [
@@ -1039,14 +1058,25 @@
      "message_id": 53,
      "chat": "@aidrop_daily",
      "company": null
+    },
+    {
+     "headline": "Unacademy cofounders launch AI and deeptech fund Longshot Capital",
+     "url": "https://inc42.com/buzz/unacademy-cofounders-plan-%e2%82%b9700-cr-ai-deeptech-fund-longshot-capital/",
+     "source": "Inc42",
+     "category": "Funding",
+     "kind": "news",
+     "message_id": 54,
+     "chat": "@aidrop_daily",
+     "company": null,
+     "whatsapp": true
     }
    ],
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 7,
+    "tried": 8,
     "no_cands": 0,
-    "fallback": 15,
+    "fallback": 18,
     "rejects": {
      "thin": 4,
      "name": 1
@@ -1054,7 +1084,8 @@
    },
    "extras": [],
    "whatsapp": [
-    0
+    0,
+    1
    ]
   }
  },
@@ -1393,7 +1424,7 @@
    }
   }
  },
- "last_post_ts": 1798088724.6919956,
+ "last_post_ts": 1798098770.4917285,
  "weekly": "2026-W51",
  "report": "2026-W52"
 }
