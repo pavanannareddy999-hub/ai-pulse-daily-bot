@@ -576,7 +576,8 @@
   "https://arxiv.org/abs/2612.30173",
   "https://arxiv.org/abs/2612.36998",
   "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off",
-  "https://inc42.com/buzz/time-spent-on-chatgpt-voice-in-india-rises-nearly-7x-in-2026-openai"
+  "https://inc42.com/buzz/time-spent-on-chatgpt-voice-in-india-rises-nearly-7x-in-2026-openai",
+  "https://openai.com/index/animating-worlds"
  ],
  "days": {
   "2026-12-19": {
@@ -1009,10 +1010,12 @@
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 1,
+    "tried": 2,
     "no_cands": 0,
-    "fallback": 3,
-    "rejects": {}
+    "fallback": 5,
+    "rejects": {
+     "thin": 1
+    }
    },
    "extras": [],
    "whatsapp": [
