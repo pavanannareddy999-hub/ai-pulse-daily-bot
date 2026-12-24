@@ -1181,6 +1181,20 @@
     1,
     2
    ]
+  },
+  "2026-12-25": {
+   "done": [],
+   "missed": [],
+   "posts": [],
+   "digest": false,
+   "breaking": 0,
+   "stats": {
+    "tried": 0,
+    "no_cands": 0,
+    "fallback": 0,
+    "rejects": {}
+   },
+   "extras": []
   }
  },
  "page_cache": {
