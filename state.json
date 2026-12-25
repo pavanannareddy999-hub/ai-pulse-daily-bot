@@ -726,7 +726,9 @@
   "https://www.livemint.com/technology/govt-says-ai-creating-new-job-opportunities-no-data-maintained-on-ai-related-job-losses-11798173261090.html",
   "https://arxiv.org/abs/2612.41291",
   "https://arxiv.org/abs/2612.39578",
-  "https://arxiv.org/abs/2612.38897"
+  "https://arxiv.org/abs/2612.38897",
+  "https://arxiv.org/abs/2612.35524",
+  "https://arxiv.org/abs/2612.41443"
  ],
  "days": {
   "2026-12-19": {
@@ -1272,13 +1274,13 @@
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 9,
+    "tried": 11,
     "no_cands": 0,
-    "fallback": 28,
+    "fallback": 32,
     "rejects": {
      "name": 2,
      "unconfirmed": 2,
-     "thin": 3
+     "thin": 5
     }
    },
    "extras": [],
