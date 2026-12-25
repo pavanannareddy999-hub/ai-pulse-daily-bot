@@ -728,7 +728,8 @@
   "https://arxiv.org/abs/2612.39578",
   "https://arxiv.org/abs/2612.38897",
   "https://arxiv.org/abs/2612.35524",
-  "https://arxiv.org/abs/2612.41443"
+  "https://arxiv.org/abs/2612.41443",
+  "https://arxiv.org/abs/2612.31967"
  ],
  "days": {
   "2026-12-19": {
@@ -1274,13 +1275,13 @@
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 11,
+    "tried": 12,
     "no_cands": 0,
-    "fallback": 32,
+    "fallback": 35,
     "rejects": {
      "name": 2,
      "unconfirmed": 2,
-     "thin": 5
+     "thin": 6
     }
    },
    "extras": [],
