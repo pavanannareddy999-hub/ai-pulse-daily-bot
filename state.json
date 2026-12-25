@@ -1309,7 +1309,10 @@
      "thin": 6
     }
    },
-   "extras": [],
+   "extras": [
+    "number",
+    "quiz"
+   ],
    "whatsapp": [
     1
    ]
