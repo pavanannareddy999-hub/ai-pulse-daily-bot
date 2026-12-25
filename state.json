@@ -35,7 +35,8 @@
   "https://github.com/walidboulanouar/freefall",
   "https://www.livemint.com/technology/ai-agents-behind-virtual-wedding-showed-independent-behaviour-beyond-user-prompts-openai-finds-11798091264344.html",
   "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government",
-  "https://economictimes.indiatimes.com/tech/artificial-intelligence/urgent-moment-for-ai-openai-ceo-altman-proposes-a-federal-agency-to-place-limits-on-how-smart-ai-can-be/articleshow/137001293.cms"
+  "https://economictimes.indiatimes.com/tech/artificial-intelligence/urgent-moment-for-ai-openai-ceo-altman-proposes-a-federal-agency-to-place-limits-on-how-smart-ai-can-be/articleshow/137001293.cms",
+  "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
  ],
  "posted_titles": [
   [
@@ -638,6 +639,27 @@
    "limit",
    "openai",
    "proposes"
+  ],
+  [
+   "answers",
+   "away",
+   "drive",
+   "employees",
+   "knew",
+   "meta",
+   "might",
+   "publishers",
+   "traffic"
+  ],
+  [
+   "discussed",
+   "employees",
+   "filing",
+   "lawsuit",
+   "meta",
+   "publishers",
+   "risks",
+   "traffic"
   ]
  ],
  "rejected": [
@@ -1210,7 +1232,8 @@
   },
   "2026-12-25": {
    "done": [
-    1
+    1,
+    2
    ],
    "missed": [
     0
@@ -1226,12 +1249,22 @@
      "chat": "@aidrop_daily",
      "company": "OpenAI",
      "whatsapp": true
+    },
+    {
+     "headline": "Meta Employees Discussed AI Traffic Risks to Publishers in Lawsuit Filing",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+     "source": "The Verge",
+     "category": "Policy",
+     "kind": "news",
+     "message_id": 61,
+     "chat": "@aidrop_daily",
+     "company": "Meta"
     }
    ],
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 3,
+    "tried": 4,
     "no_cands": 0,
     "fallback": 14,
     "rejects": {
@@ -1580,7 +1613,7 @@
    }
   }
  },
- "last_post_ts": 1798186192.8425686,
+ "last_post_ts": 1798191349.206951,
  "weekly": "2026-W51",
  "report": "2026-W52"
 }

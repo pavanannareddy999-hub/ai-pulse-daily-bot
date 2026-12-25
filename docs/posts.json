@@ -516,5 +516,21 @@
 "badge": "📰 Single-outlet report",
 "also": null,
 "tg": "https://t.me/aidrop_daily/60"
+},
+{
+"id": "ef080b5efb",
+"ts": 1798191349,
+"date": "2026-12-25",
+"time": "15:05",
+"headline": "Meta Employees Discussed AI Traffic Risks to Publishers in Lawsuit Filing",
+"summary": "An unredacted filing in a lawsuit between Entrepreneur magazine and Meta shows employees discussed the risk their AI models posed to websites. According to the filing, Meta employees acknowledged disintermediating websites and driving traffic away from publishers' links.",
+"key_detail": "Entrepreneur alleges that in one internal test, only 0.24 percent of Meta AI's responses shared any external citation.",
+"category": "Policy",
+"kind": "news",
+"source": "The Verge",
+"url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+"badge": "📰 Single-outlet report",
+"also": null,
+"tg": "https://t.me/aidrop_daily/61"
 }
 ]
