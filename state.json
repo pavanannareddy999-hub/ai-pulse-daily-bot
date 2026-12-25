@@ -1192,7 +1192,7 @@
    "stats": {
     "tried": 1,
     "no_cands": 0,
-    "fallback": 2,
+    "fallback": 3,
     "rejects": {
      "name": 1
     }
