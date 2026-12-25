@@ -532,5 +532,21 @@
 "badge": "📰 Single-outlet report",
 "also": null,
 "tg": "https://t.me/aidrop_daily/61"
+},
+{
+"id": "fca35c8fb2",
+"ts": 1798218251,
+"date": "2026-12-25",
+"time": "22:34",
+"headline": "MoRA-World Hybrid Simulator for Robot Learning",
+"summary": "The authors present MoRA-World, a hybrid neural simulator that combines video generation with explicit 3D guidance ranging from projected gripper trajectories to full simulated scenes. The paper proposes One rightarrow Many rightarrow Photorealistic (OMP) for policy learning, where a coding agent translates a single demonstration into a task program that plans motions for new layouts and replans after failures.",
+"key_detail": "Across three tabletop and two mobile tasks, mean real-robot success rose from 18% for the baseline policies to 66% for policies trained or fine-tuned with OMP data.",
+"category": "Research",
+"kind": "paper",
+"source": "arXiv",
+"url": "https://arxiv.org/abs/2612.40964",
+"badge": "📄 arXiv preprint · authors' own claims, peer review not confirmed",
+"also": null,
+"tg": "https://t.me/aidrop_daily/62"
 }
 ]

@@ -36,7 +36,8 @@
   "https://www.livemint.com/technology/ai-agents-behind-virtual-wedding-showed-independent-behaviour-beyond-user-prompts-openai-finds-11798091264344.html",
   "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government",
   "https://economictimes.indiatimes.com/tech/artificial-intelligence/urgent-moment-for-ai-openai-ceo-altman-proposes-a-federal-agency-to-place-limits-on-how-smart-ai-can-be/articleshow/137001293.cms",
-  "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
+  "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+  "https://arxiv.org/abs/2612.40964"
  ],
  "posted_titles": [
   [
@@ -660,6 +661,19 @@
    "publishers",
    "risks",
    "traffic"
+  ],
+  [
+   "mora-world",
+   "practice",
+   "robots",
+   "world"
+  ],
+  [
+   "hybrid",
+   "learning",
+   "mora-world",
+   "robot",
+   "simulator"
   ]
  ],
  "rejected": [
@@ -1241,7 +1255,8 @@
   "2026-12-25": {
    "done": [
     1,
-    2
+    2,
+    6
    ],
    "missed": [
     0,
@@ -1270,14 +1285,24 @@
      "message_id": 61,
      "chat": "@aidrop_daily",
      "company": "Meta"
+    },
+    {
+     "headline": "MoRA-World Hybrid Simulator for Robot Learning",
+     "url": "https://arxiv.org/abs/2612.40964",
+     "source": "arXiv",
+     "category": "Research",
+     "kind": "paper",
+     "message_id": 62,
+     "chat": "@aidrop_daily",
+     "company": null
     }
    ],
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 12,
+    "tried": 13,
     "no_cands": 0,
-    "fallback": 37,
+    "fallback": 40,
     "rejects": {
      "name": 2,
      "unconfirmed": 2,
@@ -1625,7 +1650,7 @@
    }
   }
  },
- "last_post_ts": 1798191349.206951,
+ "last_post_ts": 1798218251.1060522,
  "weekly": "2026-W51",
  "report": "2026-W52"
 }
