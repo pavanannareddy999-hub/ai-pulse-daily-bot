@@ -34,7 +34,8 @@
   "https://inc42.com/buzz/unacademy-cofounders-plan-%e2%82%b9700-cr-ai-deeptech-fund-longshot-capital",
   "https://github.com/walidboulanouar/freefall",
   "https://www.livemint.com/technology/ai-agents-behind-virtual-wedding-showed-independent-behaviour-beyond-user-prompts-openai-finds-11798091264344.html",
-  "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government"
+  "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government",
+  "https://economictimes.indiatimes.com/tech/artificial-intelligence/urgent-moment-for-ai-openai-ceo-altman-proposes-a-federal-agency-to-place-limits-on-how-smart-ai-can-be/articleshow/137001293.cms"
  ],
  "posted_titles": [
   [
@@ -614,6 +615,29 @@
    "proposes",
    "regulation",
    "sam"
+  ],
+  [
+   "agency",
+   "altman",
+   "ceo",
+   "federal",
+   "limits",
+   "moment",
+   "openai",
+   "place",
+   "proposes",
+   "smart",
+   "urgent"
+  ],
+  [
+   "agency",
+   "altman",
+   "capabilities",
+   "ceo",
+   "federal",
+   "limit",
+   "openai",
+   "proposes"
   ]
  ],
  "rejected": [
@@ -674,7 +698,8 @@
   "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
   "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude",
   "https://inc42.com/buzz/meity-proposes-rules-for-ai-agents-making-payments-sharing-data",
-  "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
+  "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+  "https://www.livemint.com/technology/tech-news/south-koreas-customs-agency-reports-ai-linked-data-breach-860-000-travellers-potentially-affected-11798184971655.html"
  ],
  "days": {
   "2026-12-19": {
@@ -1184,22 +1209,40 @@
    ]
   },
   "2026-12-25": {
-   "done": [],
+   "done": [
+    1
+   ],
    "missed": [
     0
    ],
-   "posts": [],
+   "posts": [
+    {
+     "headline": "OpenAI CEO Altman proposes federal agency to limit AI capabilities",
+     "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/urgent-moment-for-ai-openai-ceo-altman-proposes-a-federal-agency-to-place-limits-on-how-smart-ai-can-be/articleshow/137001293.cms",
+     "source": "Economic Times",
+     "category": "Policy",
+     "kind": "news",
+     "message_id": 60,
+     "chat": "@aidrop_daily",
+     "company": "OpenAI",
+     "whatsapp": true
+    }
+   ],
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 1,
+    "tried": 3,
     "no_cands": 0,
-    "fallback": 8,
+    "fallback": 11,
     "rejects": {
-     "name": 1
+     "name": 1,
+     "unconfirmed": 1
     }
    },
-   "extras": []
+   "extras": [],
+   "whatsapp": [
+    1
+   ]
   }
  },
  "page_cache": {
@@ -1537,7 +1580,7 @@
    }
   }
  },
- "last_post_ts": 1798117663.00832,
+ "last_post_ts": 1798186192.8425686,
  "weekly": "2026-W51",
  "report": "2026-W52"
 }

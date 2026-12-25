@@ -500,5 +500,21 @@
 "badge": "📰 Single-outlet report",
 "also": null,
 "tg": "https://t.me/aidrop_daily/57"
+},
+{
+"id": "3f92890f38",
+"ts": 1798186192,
+"date": "2026-12-25",
+"time": "13:39",
+"headline": "OpenAI CEO Altman proposes federal agency to limit AI capabilities",
+"summary": "OpenAI CEO Sam Altman proposed a federal agency to regulate advanced artificial intelligence systems and place limits on AI intelligence. According to the report, Altman outlined five guiding principles for the proposed regulator to protect the public from serious AI harms.",
+"key_detail": "Altman stated that the proposed agency should focus exclusively on the handful of companies developing the most advanced AI systems.",
+"category": "Policy",
+"kind": "news",
+"source": "Economic Times",
+"url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/urgent-moment-for-ai-openai-ceo-altman-proposes-a-federal-agency-to-place-limits-on-how-smart-ai-can-be/articleshow/137001293.cms",
+"badge": "📰 Single-outlet report",
+"also": null,
+"tg": "https://t.me/aidrop_daily/60"
 }
 ]
