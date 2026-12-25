@@ -721,7 +721,9 @@
   "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude",
   "https://inc42.com/buzz/meity-proposes-rules-for-ai-agents-making-payments-sharing-data",
   "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-  "https://www.livemint.com/technology/tech-news/south-koreas-customs-agency-reports-ai-linked-data-breach-860-000-travellers-potentially-affected-11798184971655.html"
+  "https://www.livemint.com/technology/tech-news/south-koreas-customs-agency-reports-ai-linked-data-breach-860-000-travellers-potentially-affected-11798184971655.html",
+  "https://inc42.com/buzz/cloudsek-ceo-alleges-ai-driven-attack-campaign-after-exposing-ransomware-group",
+  "https://www.livemint.com/technology/govt-says-ai-creating-new-job-opportunities-no-data-maintained-on-ai-related-job-losses-11798173261090.html"
  ],
  "days": {
   "2026-12-19": {
@@ -1264,12 +1266,12 @@
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 4,
+    "tried": 6,
     "no_cands": 0,
     "fallback": 14,
     "rejects": {
-     "name": 1,
-     "unconfirmed": 1
+     "name": 2,
+     "unconfirmed": 2
     }
    },
    "extras": [],
