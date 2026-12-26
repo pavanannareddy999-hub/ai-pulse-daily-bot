@@ -1418,7 +1418,7 @@
      "whatsapp": true
     }
    ],
-   "digest": false,
+   "digest": true,
    "breaking": 0,
    "stats": {
     "tried": 7,
