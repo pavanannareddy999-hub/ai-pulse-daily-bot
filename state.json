@@ -773,7 +773,8 @@
   "https://arxiv.org/abs/2612.31967",
   "https://www.science.org/doi/10.1126/science.ael6556",
   "https://en.wikipedia.org/wiki/Transformer_(deep_learning)",
-  "https://en.wikipedia.org/wiki/Retrieval-augmented_generation"
+  "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+  "https://en.wikipedia.org/wiki/Fine-tuning_(deep_learning)"
  ],
  "days": {
   "2026-12-19": {
@@ -1383,12 +1384,12 @@
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 4,
+    "tried": 5,
     "no_cands": 0,
-    "fallback": 20,
+    "fallback": 22,
     "rejects": {
      "unreadable": 1,
-     "thin": 2
+     "thin": 3
     }
    },
    "extras": [
