@@ -1381,10 +1381,12 @@
    "stats": {
     "tried": 1,
     "no_cands": 0,
-    "fallback": 10,
+    "fallback": 12,
     "rejects": {}
    },
-   "extras": [],
+   "extras": [
+    "number"
+   ],
    "whatsapp": [
     1
    ]
