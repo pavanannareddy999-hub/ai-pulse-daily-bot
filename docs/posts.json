@@ -580,5 +580,21 @@
 "badge": "📰 Single-outlet report",
 "also": null,
 "tg": "https://t.me/aidrop_daily/65"
+},
+{
+"id": "f8b3d07981",
+"ts": 1798306508,
+"date": "2026-12-26",
+"time": "23:05",
+"headline": "Meta smart glasses banned in the Netherlands by court",
+"summary": "The Amsterdam District Court ordered Meta to stop selling its camera-equipped smart glasses in the Netherlands over privacy concerns regarding secret filming. Meta has rejected the court's findings and said it plans to appeal the decision.",
+"key_detail": "The Amsterdam District Court said the glasses could allow users to record other people without their knowledge, raising concerns about secret filming in public places.",
+"category": "Policy",
+"kind": "news",
+"source": "Mint",
+"url": "https://www.livemint.com/technology/metas-259-25-768-smart-glasses-banned-in-the-netherlands-why-has-a-court-called-them-a-privacy-risk-11798299117746.html",
+"badge": "📰 Single-outlet report",
+"also": null,
+"tg": "https://t.me/aidrop_daily/66"
 }
 ]
