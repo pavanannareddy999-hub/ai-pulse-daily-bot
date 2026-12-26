@@ -564,5 +564,21 @@
 "badge": "🧰 Open-source project · stats from GitHub",
 "also": null,
 "tg": "https://t.me/aidrop_daily/64"
+},
+{
+"id": "f5dc897b4a",
+"ts": 1798285311,
+"date": "2026-12-26",
+"time": "17:11",
+"headline": "Google Replaces Gemini Gems With Skills for All Users",
+"summary": "Google is replacing Gems inside Gemini with Skills. Skills will be available to every Gemini user whether paying for a subscription or not. Skills can be used in any Gemini chat, allowing multiple Skills to be combined together.",
+"key_detail": "For Workspace Business accounts the transition will happen in March 2027, and for Workspace Education accounts, it is scheduled for June 2027.",
+"category": "Tools",
+"kind": "news",
+"source": "Wired",
+"url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+"badge": "📰 Single-outlet report",
+"also": null,
+"tg": "https://t.me/aidrop_daily/65"
 }
 ]

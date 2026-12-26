@@ -38,7 +38,8 @@
   "https://economictimes.indiatimes.com/tech/artificial-intelligence/urgent-moment-for-ai-openai-ceo-altman-proposes-a-federal-agency-to-place-limits-on-how-smart-ai-can-be/articleshow/137001293.cms",
   "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
   "https://arxiv.org/abs/2612.40964",
-  "https://github.com/51bodila/all-uncensored-ai"
+  "https://github.com/51bodila/all-uncensored-ai",
+  "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use"
  ],
  "posted_titles": [
   [
@@ -680,6 +681,26 @@
    "51bodila",
    "all-uncensored-ai",
    "tool"
+  ],
+  [
+   "becoming",
+   "everyone",
+   "free",
+   "gemini",
+   "gems",
+   "google",
+   "skills",
+   "they",
+   "use"
+  ],
+  [
+   "all",
+   "gemini",
+   "gems",
+   "google",
+   "replaces",
+   "skills",
+   "users"
   ]
  ],
  "rejected": [
@@ -1325,7 +1346,8 @@
   },
   "2026-12-26": {
    "done": [
-    2
+    2,
+    3
    ],
    "missed": [
     0,
@@ -1341,17 +1363,31 @@
      "message_id": 64,
      "chat": "@aidrop_daily",
      "company": null
+    },
+    {
+     "headline": "Google Replaces Gemini Gems With Skills for All Users",
+     "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+     "source": "Wired",
+     "category": "Tools",
+     "kind": "news",
+     "message_id": 65,
+     "chat": "@aidrop_daily",
+     "company": "Google",
+     "whatsapp": true
     }
    ],
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 0,
+    "tried": 1,
     "no_cands": 0,
-    "fallback": 8,
+    "fallback": 10,
     "rejects": {}
    },
-   "extras": []
+   "extras": [],
+   "whatsapp": [
+    1
+   ]
   }
  },
  "page_cache": {
@@ -1689,7 +1725,7 @@
    }
   }
  },
- "last_post_ts": 1798281244.6079407,
+ "last_post_ts": 1798285311.9032915,
  "weekly": "2026-W51",
  "report": "2026-W52"
 }
