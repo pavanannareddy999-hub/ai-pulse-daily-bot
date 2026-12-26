@@ -770,7 +770,8 @@
   "https://arxiv.org/abs/2612.38897",
   "https://arxiv.org/abs/2612.35524",
   "https://arxiv.org/abs/2612.41443",
-  "https://arxiv.org/abs/2612.31967"
+  "https://arxiv.org/abs/2612.31967",
+  "https://www.science.org/doi/10.1126/science.ael6556"
  ],
  "days": {
   "2026-12-19": {
@@ -1379,10 +1380,12 @@
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 1,
+    "tried": 2,
     "no_cands": 0,
-    "fallback": 12,
-    "rejects": {}
+    "fallback": 13,
+    "rejects": {
+     "unreadable": 1
+    }
    },
    "extras": [
     "number"
