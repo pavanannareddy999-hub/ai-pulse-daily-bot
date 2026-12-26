@@ -1326,7 +1326,7 @@
    "stats": {
     "tried": 0,
     "no_cands": 0,
-    "fallback": 1,
+    "fallback": 2,
     "rejects": {}
    },
    "extras": []
