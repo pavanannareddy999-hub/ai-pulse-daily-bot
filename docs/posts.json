@@ -548,5 +548,21 @@
 "badge": "📄 arXiv preprint · authors' own claims, peer review not confirmed",
 "also": null,
 "tg": "https://t.me/aidrop_daily/62"
+},
+{
+"id": "34d40a7d42",
+"ts": 1798281244,
+"date": "2026-12-26",
+"time": "16:04",
+"headline": "Tool: 51bodila/all-uncensored-ai",
+"summary": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+"key_detail": "⭐ 8,733 stars · Python · MIT · created 10 Dec 2026",
+"category": "Tools",
+"kind": "tool",
+"source": "GitHub",
+"url": "https://github.com/51bodila/all-uncensored-ai",
+"badge": "🧰 Open-source project · stats from GitHub",
+"also": null,
+"tg": "https://t.me/aidrop_daily/64"
 }
 ]

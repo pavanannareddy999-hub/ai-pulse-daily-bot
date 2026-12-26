@@ -37,7 +37,8 @@
   "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government",
   "https://economictimes.indiatimes.com/tech/artificial-intelligence/urgent-moment-for-ai-openai-ceo-altman-proposes-a-federal-agency-to-place-limits-on-how-smart-ai-can-be/articleshow/137001293.cms",
   "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-  "https://arxiv.org/abs/2612.40964"
+  "https://arxiv.org/abs/2612.40964",
+  "https://github.com/51bodila/all-uncensored-ai"
  ],
  "posted_titles": [
   [
@@ -674,6 +675,11 @@
    "mora-world",
    "robot",
    "simulator"
+  ],
+  [
+   "51bodila",
+   "all-uncensored-ai",
+   "tool"
   ]
  ],
  "rejected": [
@@ -1318,18 +1324,31 @@
    ]
   },
   "2026-12-26": {
-   "done": [],
+   "done": [
+    2
+   ],
    "missed": [
     0,
     1
    ],
-   "posts": [],
+   "posts": [
+    {
+     "headline": "Tool: 51bodila/all-uncensored-ai",
+     "url": "https://github.com/51bodila/all-uncensored-ai",
+     "source": "GitHub",
+     "category": "Tools",
+     "kind": "tool",
+     "message_id": 64,
+     "chat": "@aidrop_daily",
+     "company": null
+    }
+   ],
    "digest": false,
    "breaking": 0,
    "stats": {
     "tried": 0,
     "no_cands": 0,
-    "fallback": 7,
+    "fallback": 8,
     "rejects": {}
    },
    "extras": []
@@ -1670,7 +1689,7 @@
    }
   }
  },
- "last_post_ts": 1798218251.1060522,
+ "last_post_ts": 1798281244.6079407,
  "weekly": "2026-W51",
  "report": "2026-W52"
 }
