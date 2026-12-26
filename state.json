@@ -771,7 +771,8 @@
   "https://arxiv.org/abs/2612.35524",
   "https://arxiv.org/abs/2612.41443",
   "https://arxiv.org/abs/2612.31967",
-  "https://www.science.org/doi/10.1126/science.ael6556"
+  "https://www.science.org/doi/10.1126/science.ael6556",
+  "https://en.wikipedia.org/wiki/Transformer_(deep_learning)"
  ],
  "days": {
   "2026-12-19": {
@@ -1352,7 +1353,8 @@
    ],
    "missed": [
     0,
-    1
+    1,
+    4
    ],
    "posts": [
     {
@@ -1380,11 +1382,12 @@
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 2,
+    "tried": 3,
     "no_cands": 0,
-    "fallback": 16,
+    "fallback": 18,
     "rejects": {
-     "unreadable": 1
+     "unreadable": 1,
+     "thin": 1
     }
    },
    "extras": [
