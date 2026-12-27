@@ -1450,7 +1450,7 @@
    "stats": {
     "tried": 1,
     "no_cands": 0,
-    "fallback": 12,
+    "fallback": 13,
     "rejects": {
      "judge": 1
     }
