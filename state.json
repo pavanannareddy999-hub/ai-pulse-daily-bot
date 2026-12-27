@@ -1442,7 +1442,8 @@
    "done": [],
    "missed": [
     0,
-    1
+    1,
+    2
    ],
    "posts": [],
    "digest": false,
@@ -1450,7 +1451,7 @@
    "stats": {
     "tried": 1,
     "no_cands": 0,
-    "fallback": 13,
+    "fallback": 14,
     "rejects": {
      "judge": 1
     }
