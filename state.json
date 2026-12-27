@@ -40,7 +40,8 @@
   "https://arxiv.org/abs/2612.40964",
   "https://github.com/51bodila/all-uncensored-ai",
   "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use",
-  "https://www.livemint.com/technology/metas-259-25-768-smart-glasses-banned-in-the-netherlands-why-has-a-court-called-them-a-privacy-risk-11798299117746.html"
+  "https://www.livemint.com/technology/metas-259-25-768-smart-glasses-banned-in-the-netherlands-why-has-a-court-called-them-a-privacy-risk-11798299117746.html",
+  "https://www.livemint.com/technology/elon-musk-reveals-grok-4-8-upgrade-and-new-3-6t-ai-model-says-training-will-take-around-20-days-11798381880699.html"
  ],
  "posted_titles": [
   [
@@ -725,6 +726,30 @@
    "meta",
    "netherlands",
    "smart"
+  ],
+  [
+   "3.6t",
+   "4.8",
+   "around",
+   "days",
+   "elon",
+   "grok",
+   "model",
+   "musk",
+   "reveals",
+   "take",
+   "training",
+   "upgrade"
+  ],
+  [
+   "3.6t",
+   "4.8",
+   "elon",
+   "grok",
+   "model",
+   "musk",
+   "reveals",
+   "upgrade"
   ]
  ],
  "rejected": [
@@ -800,7 +825,9 @@
   "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
   "https://en.wikipedia.org/wiki/Fine-tuning_(deep_learning)",
   "https://en.wikipedia.org/wiki/Reinforcement_learning_from_human_feedback",
-  "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back"
+  "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
+  "https://arxiv.org/abs/2612.41450",
+  "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini"
  ],
  "days": {
   "2026-12-19": {
@@ -1439,7 +1466,9 @@
    ]
   },
   "2026-12-27": {
-   "done": [],
+   "done": [
+    5
+   ],
    "missed": [
     0,
     1,
@@ -1447,18 +1476,35 @@
     3,
     4
    ],
-   "posts": [],
+   "posts": [
+    {
+     "headline": "Elon Musk reveals Grok 4.8 upgrade and new 3.6T AI model",
+     "url": "https://www.livemint.com/technology/elon-musk-reveals-grok-4-8-upgrade-and-new-3-6t-ai-model-says-training-will-take-around-20-days-11798381880699.html",
+     "source": "Mint",
+     "category": "Models",
+     "kind": "news",
+     "message_id": 70,
+     "chat": "@aidrop_daily",
+     "company": "xAI",
+     "whatsapp": true
+    }
+   ],
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 1,
+    "tried": 4,
     "no_cands": 0,
-    "fallback": 20,
+    "fallback": 27,
     "rejects": {
-     "judge": 1
+     "judge": 1,
+     "thin": 1,
+     "name": 1
     }
    },
-   "extras": []
+   "extras": [],
+   "whatsapp": [
+    2
+   ]
   }
  },
  "page_cache": {
@@ -1796,7 +1842,7 @@
    }
   }
  },
- "last_post_ts": 1798306508.5318866,
+ "last_post_ts": 1798386034.9227815,
  "weekly": "2026-W52",
  "report": "2026-W52"
 }

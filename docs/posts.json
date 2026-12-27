@@ -596,5 +596,21 @@
 "badge": "📰 Single-outlet report",
 "also": null,
 "tg": "https://t.me/aidrop_daily/66"
+},
+{
+"id": "d74f3a96d2",
+"ts": 1798386034,
+"date": "2026-12-27",
+"time": "21:10",
+"headline": "Elon Musk reveals Grok 4.8 upgrade and new 3.6T AI model",
+"summary": "Elon Musk announced that the upcoming Grok 4.8 release will use a larger 1.8-trillion-parameter model instead of a 1.7-trillion-parameter version. Elon Musk also revealed that training has started on a much larger 3.6-trillion-parameter looped model.",
+"key_detail": "Elon Musk stated that the model would use a training run involving around 220,000 Nvidia GB300 chips and a token horizon of about 130 trillion.",
+"category": "Models",
+"kind": "news",
+"source": "Mint",
+"url": "https://www.livemint.com/technology/elon-musk-reveals-grok-4-8-upgrade-and-new-3-6t-ai-model-says-training-will-take-around-20-days-11798381880699.html",
+"badge": "📰 Single-outlet report",
+"also": null,
+"tg": "https://t.me/aidrop_daily/70"
 }
 ]
