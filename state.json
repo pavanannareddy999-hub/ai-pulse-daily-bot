@@ -1443,7 +1443,8 @@
    "missed": [
     0,
     1,
-    2
+    2,
+    3
    ],
    "posts": [],
    "digest": false,
@@ -1451,7 +1452,7 @@
    "stats": {
     "tried": 1,
     "no_cands": 0,
-    "fallback": 15,
+    "fallback": 16,
     "rejects": {
      "judge": 1
     }
