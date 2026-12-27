@@ -799,7 +799,8 @@
   "https://en.wikipedia.org/wiki/Transformer_(deep_learning)",
   "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
   "https://en.wikipedia.org/wiki/Fine-tuning_(deep_learning)",
-  "https://en.wikipedia.org/wiki/Reinforcement_learning_from_human_feedback"
+  "https://en.wikipedia.org/wiki/Reinforcement_learning_from_human_feedback",
+  "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back"
  ],
  "days": {
   "2026-12-19": {
@@ -1447,10 +1448,12 @@
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 0,
+    "tried": 1,
     "no_cands": 0,
-    "fallback": 7,
-    "rejects": {}
+    "fallback": 10,
+    "rejects": {
+     "judge": 1
+    }
    },
    "extras": []
   }
