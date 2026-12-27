@@ -1444,7 +1444,8 @@
     0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "posts": [],
    "digest": false,
@@ -1452,7 +1453,7 @@
    "stats": {
     "tried": 1,
     "no_cands": 0,
-    "fallback": 18,
+    "fallback": 20,
     "rejects": {
      "judge": 1
     }
@@ -1796,6 +1797,6 @@
   }
  },
  "last_post_ts": 1798306508.5318866,
- "weekly": "2026-W51",
+ "weekly": "2026-W52",
  "report": "2026-W52"
 }
