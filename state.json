@@ -830,68 +830,6 @@
   "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini"
  ],
  "days": {
-  "2026-12-19": {
-   "done": [
-    2,
-    3
-   ],
-   "missed": [
-    0,
-    1
-   ],
-   "posts": [
-    {
-     "headline": "OpenAI introduces GPT-Live-1.2 with full-duplex video",
-     "url": "https://openai.com/index/introducing-gpt-live-1-2/",
-     "source": "openai.com",
-     "category": "Models",
-     "kind": "news",
-     "message_id": 14,
-     "chat": "-1005882923415",
-     "company": "OpenAI"
-    },
-    {
-     "headline": "Qodo Reports Faster Code Reviews and Fewer Tokens with OpenAI Models",
-     "url": "https://openai.com/business/customer-stories/qodo",
-     "source": "OpenAI",
-     "category": "Tools",
-     "kind": "news",
-     "message_id": 18,
-     "chat": "-1005882923415",
-     "company": "OpenAI"
-    },
-    {
-     "headline": "Amazon SageMaker AI Adds Numeric Targets for Inference Recommendations",
-     "url": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/",
-     "source": "AWS ML",
-     "category": "Tools",
-     "kind": "news",
-     "message_id": 8,
-     "chat": "@aidrop_daily",
-     "company": "Amazon"
-    },
-    {
-     "headline": "Tool: lymvista/DeskDive",
-     "url": "https://github.com/lymvista/DeskDive",
-     "source": "GitHub",
-     "category": "Tools",
-     "kind": "tool",
-     "message_id": 9,
-     "chat": "@aidrop_daily",
-     "company": null
-    }
-   ],
-   "digest": true,
-   "breaking": 0,
-   "stats": {
-    "tried": 7,
-    "no_cands": 0,
-    "fallback": 4,
-    "rejects": {
-     "name": 4
-    }
-   }
-  },
   "2026-12-20": {
    "done": [
     0,
@@ -1508,6 +1446,20 @@
    "whatsapp": [
     2
    ]
+  },
+  "2026-12-28": {
+   "done": [],
+   "missed": [],
+   "posts": [],
+   "digest": false,
+   "breaking": 0,
+   "stats": {
+    "tried": 0,
+    "no_cands": 0,
+    "fallback": 0,
+    "rejects": {}
+   },
+   "extras": []
   }
  },
  "page_cache": {
