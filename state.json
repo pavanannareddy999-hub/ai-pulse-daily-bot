@@ -1439,14 +1439,16 @@
   },
   "2026-12-27": {
    "done": [],
-   "missed": [],
+   "missed": [
+    0
+   ],
    "posts": [],
    "digest": false,
    "breaking": 0,
    "stats": {
     "tried": 0,
     "no_cands": 0,
-    "fallback": 5,
+    "fallback": 6,
     "rejects": {}
    },
    "extras": []
