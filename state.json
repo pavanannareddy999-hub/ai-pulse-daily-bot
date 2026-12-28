@@ -929,7 +929,8 @@
   "https://www.livemint.com/technology/south-korea-mounts-all-out-efforts-to-fix-errors-in-homegrown-ai-service-11798442205481.html",
   "https://arxiv.org/abs/2612.41456",
   "https://arxiv.org/abs/2612.40502",
-  "https://arxiv.org/abs/2612.41454"
+  "https://arxiv.org/abs/2612.41454",
+  "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
  ],
  "days": {
   "2026-12-20": {
@@ -1607,11 +1608,11 @@
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 11,
+    "tried": 12,
     "no_cands": 0,
-    "fallback": 31,
+    "fallback": 33,
     "rejects": {
-     "thin": 6,
+     "thin": 7,
      "unconfirmed": 1
     }
    },
