@@ -42,7 +42,8 @@
   "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use",
   "https://www.livemint.com/technology/metas-259-25-768-smart-glasses-banned-in-the-netherlands-why-has-a-court-called-them-a-privacy-risk-11798299117746.html",
   "https://www.livemint.com/technology/elon-musk-reveals-grok-4-8-upgrade-and-new-3-6t-ai-model-says-training-will-take-around-20-days-11798381880699.html",
-  "https://economictimes.indiatimes.com/tech/technology/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies/articleshow/137095479.cms"
+  "https://economictimes.indiatimes.com/tech/technology/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies/articleshow/137095479.cms",
+  "https://www.livemint.com/technology/tech-news/china-produced-over-40-000-humanoid-robots-in-first-half-of-2026-output-on-track-to-more-than-100-000-this-year-report-11798441681982.html"
  ],
  "posted_titles": [
   [
@@ -769,6 +770,34 @@
    "mass",
    "production",
    "starts"
+  ],
+  [
+   "000",
+   "100",
+   "2026",
+   "china",
+   "first",
+   "half",
+   "humanoid",
+   "output",
+   "produced",
+   "report",
+   "robots",
+   "than",
+   "track",
+   "year"
+  ],
+  [
+   "000",
+   "100",
+   "2026",
+   "china",
+   "exceed",
+   "expects",
+   "humanoid",
+   "production",
+   "robot",
+   "units"
   ]
  ],
  "rejected": [
@@ -1471,7 +1500,8 @@
   },
   "2026-12-28": {
    "done": [
-    0
+    0,
+    2
    ],
    "missed": [
     1
@@ -1487,14 +1517,25 @@
      "chat": "@aidrop_daily",
      "company": null,
      "whatsapp": true
+    },
+    {
+     "headline": "China Expects Humanoid Robot Production to Exceed 100,000 Units in 2026",
+     "url": "https://www.livemint.com/technology/tech-news/china-produced-over-40-000-humanoid-robots-in-first-half-of-2026-output-on-track-to-more-than-100-000-this-year-report-11798441681982.html",
+     "source": "Mint",
+     "category": "Robotics",
+     "kind": "news",
+     "message_id": 73,
+     "chat": "@aidrop_daily",
+     "company": null,
+     "whatsapp": true
     }
    ],
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 4,
+    "tried": 5,
     "no_cands": 0,
-    "fallback": 12,
+    "fallback": 13,
     "rejects": {
      "thin": 2,
      "unconfirmed": 1
@@ -1502,7 +1543,8 @@
    },
    "extras": [],
    "whatsapp": [
-    0
+    0,
+    1
    ]
   }
  },
@@ -1841,7 +1883,7 @@
    }
   }
  },
- "last_post_ts": 1798428944.3066773,
+ "last_post_ts": 1798445426.9668665,
  "weekly": "2026-W52",
  "report": "2026-W53"
 }

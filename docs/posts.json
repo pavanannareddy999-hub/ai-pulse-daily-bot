@@ -628,5 +628,21 @@
 "badge": "📰 Single-outlet report",
 "also": null,
 "tg": "https://t.me/aidrop_daily/72"
+},
+{
+"id": "ae9b414452",
+"ts": 1798445426,
+"date": "2026-12-28",
+"time": "13:40",
+"headline": "China Expects Humanoid Robot Production to Exceed 100,000 Units in 2026",
+"summary": "The China Center for Information Industry Development said humanoid robot production in China is expected to exceed 100,000 units in 2026. According to China Central Television, Chinese-made robots will account for more than 90% of global shipments in 2026.",
+"key_detail": "X-Humanoid unveiled its TianYi 3.0, a wheeled humanoid robot designed for industrial applications.",
+"category": "Robotics",
+"kind": "news",
+"source": "Mint",
+"url": "https://www.livemint.com/technology/tech-news/china-produced-over-40-000-humanoid-robots-in-first-half-of-2026-output-on-track-to-more-than-100-000-this-year-report-11798441681982.html",
+"badge": "📰 Single-outlet report",
+"also": null,
+"tg": "https://t.me/aidrop_daily/73"
 }
 ]
