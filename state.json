@@ -935,62 +935,6 @@
   "https://www.livemint.com/technology/cm-naidu-unveils-ai-living-labs-to-boost-tech-skills-innovation-in-andhra-11798469607731.html"
  ],
  "days": {
-  "2026-12-20": {
-   "done": [
-    0,
-    2,
-    3
-   ],
-   "missed": [
-    1
-   ],
-   "posts": [
-    {
-     "headline": "OpenAI says researchers often cannot tell what AI tools decided",
-     "url": "https://www.thehindu.com/sci-tech/technology/openai-says-its-researchers-often-cant-tell-what-their-ai-tools-decided-even-on-key-choices/article71833971.ece",
-     "source": "The Hindu",
-     "category": "Models",
-     "kind": "news",
-     "message_id": 11,
-     "chat": "@aidrop_daily",
-     "company": "OpenAI"
-    },
-    {
-     "headline": "OpenAI Claims Solution to Birch and Swinnerton-Dyer Conjecture",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-     "source": "The Verge",
-     "category": "Research",
-     "kind": "news",
-     "message_id": 16,
-     "chat": "@aidrop_daily",
-     "company": "OpenAI"
-    },
-    {
-     "headline": "AASIST4 speech deepfake detector studies foundation models and benchmarks",
-     "url": "https://arxiv.org/abs/2612.23279",
-     "source": "arXiv",
-     "category": "Research",
-     "kind": "paper",
-     "message_id": 20,
-     "chat": "@aidrop_daily",
-     "company": null
-    }
-   ],
-   "digest": true,
-   "breaking": 0,
-   "stats": {
-    "tried": 5,
-    "no_cands": 4,
-    "fallback": 8,
-    "rejects": {
-     "name": 2
-    }
-   },
-   "extras": [
-    "number",
-    "spotlight"
-   ]
-  },
   "2026-12-21": {
    "done": [
     0,
@@ -1626,6 +1570,20 @@
     0,
     1
    ]
+  },
+  "2026-12-29": {
+   "done": [],
+   "missed": [],
+   "posts": [],
+   "digest": false,
+   "breaking": 0,
+   "stats": {
+    "tried": 0,
+    "no_cands": 0,
+    "fallback": 1,
+    "rejects": {}
+   },
+   "extras": []
   }
  },
  "page_cache": {
