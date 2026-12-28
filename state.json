@@ -878,7 +878,8 @@
   "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
   "https://economictimes.indiatimes.com/tech/technology/google-rolls-out-gemini-safeguards-to-curb-cryptography-risks/articleshow/137094851.cms",
   "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
-  "https://www.thehindu.com/sci-tech/technology/google-rolls-out-gemini-safeguards-to-curb-cryptography-risks/article71863863.ece"
+  "https://www.thehindu.com/sci-tech/technology/google-rolls-out-gemini-safeguards-to-curb-cryptography-risks/article71863863.ece",
+  "https://www.livemint.com/technology/south-korea-mounts-all-out-efforts-to-fix-errors-in-homegrown-ai-service-11798442205481.html"
  ],
  "days": {
   "2026-12-20": {
@@ -1533,11 +1534,11 @@
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 5,
+    "tried": 6,
     "no_cands": 0,
-    "fallback": 13,
+    "fallback": 15,
     "rejects": {
-     "thin": 2,
+     "thin": 3,
      "unconfirmed": 1
     }
    },
