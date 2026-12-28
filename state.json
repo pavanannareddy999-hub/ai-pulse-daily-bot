@@ -848,7 +848,8 @@
   "https://arxiv.org/abs/2612.41450",
   "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
   "https://economictimes.indiatimes.com/tech/technology/google-rolls-out-gemini-safeguards-to-curb-cryptography-risks/articleshow/137094851.cms",
-  "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography"
+  "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+  "https://www.thehindu.com/sci-tech/technology/google-rolls-out-gemini-safeguards-to-curb-cryptography-risks/article71863863.ece"
  ],
  "days": {
   "2026-12-20": {
@@ -1489,11 +1490,11 @@
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 3,
+    "tried": 4,
     "no_cands": 0,
-    "fallback": 5,
+    "fallback": 7,
     "rejects": {
-     "thin": 1,
+     "thin": 2,
      "unconfirmed": 1
     }
    },
