@@ -847,7 +847,8 @@
   "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
   "https://arxiv.org/abs/2612.41450",
   "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
-  "https://economictimes.indiatimes.com/tech/technology/google-rolls-out-gemini-safeguards-to-curb-cryptography-risks/articleshow/137094851.cms"
+  "https://economictimes.indiatimes.com/tech/technology/google-rolls-out-gemini-safeguards-to-curb-cryptography-risks/articleshow/137094851.cms",
+  "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography"
  ],
  "days": {
   "2026-12-20": {
@@ -1488,11 +1489,12 @@
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 2,
+    "tried": 3,
     "no_cands": 0,
-    "fallback": 4,
+    "fallback": 5,
     "rejects": {
-     "thin": 1
+     "thin": 1,
+     "unconfirmed": 1
     }
    },
    "extras": [],
