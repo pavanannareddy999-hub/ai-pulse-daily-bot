@@ -1612,7 +1612,7 @@
    "stats": {
     "tried": 14,
     "no_cands": 0,
-    "fallback": 38,
+    "fallback": 40,
     "rejects": {
      "thin": 9,
      "unconfirmed": 1
