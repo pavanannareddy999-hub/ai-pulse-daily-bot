@@ -43,7 +43,8 @@
   "https://www.livemint.com/technology/metas-259-25-768-smart-glasses-banned-in-the-netherlands-why-has-a-court-called-them-a-privacy-risk-11798299117746.html",
   "https://www.livemint.com/technology/elon-musk-reveals-grok-4-8-upgrade-and-new-3-6t-ai-model-says-training-will-take-around-20-days-11798381880699.html",
   "https://economictimes.indiatimes.com/tech/technology/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies/articleshow/137095479.cms",
-  "https://www.livemint.com/technology/tech-news/china-produced-over-40-000-humanoid-robots-in-first-half-of-2026-output-on-track-to-more-than-100-000-this-year-report-11798441681982.html"
+  "https://www.livemint.com/technology/tech-news/china-produced-over-40-000-humanoid-robots-in-first-half-of-2026-output-on-track-to-more-than-100-000-this-year-report-11798441681982.html",
+  "https://www.livemint.com/technology/gadgets/nothing-phone-4c-with-google-gemini-50mp-camera-launched-in-india-check-price-and-sale-date-11798443758700.html"
  ],
  "posted_titles": [
   [
@@ -798,6 +799,25 @@
    "production",
    "robot",
    "units"
+  ],
+  [
+   "50mp",
+   "camera",
+   "check",
+   "date",
+   "gemini",
+   "google",
+   "india",
+   "launched",
+   "nothing",
+   "phone",
+   "price",
+   "sale"
+  ],
+  [
+   "india",
+   "nothing",
+   "phone"
   ]
  ],
  "rejected": [
@@ -1502,7 +1522,8 @@
   "2026-12-28": {
    "done": [
     0,
-    2
+    2,
+    3
    ],
    "missed": [
     1
@@ -1529,14 +1550,24 @@
      "chat": "@aidrop_daily",
      "company": null,
      "whatsapp": true
+    },
+    {
+     "headline": "Nothing launches Phone (4c) in India",
+     "url": "https://www.livemint.com/technology/gadgets/nothing-phone-4c-with-google-gemini-50mp-camera-launched-in-india-check-price-and-sale-date-11798443758700.html",
+     "source": "Mint",
+     "category": "India",
+     "kind": "news",
+     "message_id": 74,
+     "chat": "@aidrop_daily",
+     "company": "Google"
     }
    ],
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 6,
+    "tried": 7,
     "no_cands": 0,
-    "fallback": 15,
+    "fallback": 18,
     "rejects": {
      "thin": 3,
      "unconfirmed": 1
@@ -1884,7 +1915,7 @@
    }
   }
  },
- "last_post_ts": 1798445426.9668665,
+ "last_post_ts": 1798449288.9950407,
  "weekly": "2026-W52",
  "report": "2026-W53"
 }
