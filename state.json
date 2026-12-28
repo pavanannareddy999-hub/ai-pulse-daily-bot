@@ -931,7 +931,8 @@
   "https://arxiv.org/abs/2612.40502",
   "https://arxiv.org/abs/2612.41454",
   "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-  "https://www.thehindu.com/news/international/donald-trump-wont-sign-china-ai-chip-bill-but-will-let-it-become-law/article71863136.ece"
+  "https://www.thehindu.com/news/international/donald-trump-wont-sign-china-ai-chip-bill-but-will-let-it-become-law/article71863136.ece",
+  "https://www.livemint.com/technology/cm-naidu-unveils-ai-living-labs-to-boost-tech-skills-innovation-in-andhra-11798469607731.html"
  ],
  "days": {
   "2026-12-20": {
@@ -1609,11 +1610,11 @@
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 13,
+    "tried": 14,
     "no_cands": 0,
-    "fallback": 35,
+    "fallback": 38,
     "rejects": {
-     "thin": 8,
+     "thin": 9,
      "unconfirmed": 1
     }
    },
