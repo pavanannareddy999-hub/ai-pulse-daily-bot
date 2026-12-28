@@ -612,5 +612,21 @@
 "badge": "📰 Single-outlet report",
 "also": null,
 "tg": "https://t.me/aidrop_daily/70"
+},
+{
+"id": "0f0824804c",
+"ts": 1798428944,
+"date": "2026-12-28",
+"time": "09:05",
+"headline": "SK Hynix Starts Mass Production of HBM4E Chips",
+"summary": "South Korea's SK Hynix said on Sunday it had started mass production of its next-generation 8-layer HBM4E chips. The Nvidia supplier seeks to fend off growing competition from rival Samsung Electronics in supplying critical components for AI data centres.",
+"key_detail": "Justin Kim, president and chief marketing officer at SK Hynix, stated that the company can supply production-grade units for qualification to multiple global customers.",
+"category": "Hardware",
+"kind": "news",
+"source": "Economic Times",
+"url": "https://economictimes.indiatimes.com/tech/technology/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies/articleshow/137095479.cms",
+"badge": "📰 Single-outlet report",
+"also": null,
+"tg": "https://t.me/aidrop_daily/72"
 }
 ]

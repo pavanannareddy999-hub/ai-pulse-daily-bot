@@ -41,7 +41,8 @@
   "https://github.com/51bodila/all-uncensored-ai",
   "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use",
   "https://www.livemint.com/technology/metas-259-25-768-smart-glasses-banned-in-the-netherlands-why-has-a-court-called-them-a-privacy-risk-11798299117746.html",
-  "https://www.livemint.com/technology/elon-musk-reveals-grok-4-8-upgrade-and-new-3-6t-ai-model-says-training-will-take-around-20-days-11798381880699.html"
+  "https://www.livemint.com/technology/elon-musk-reveals-grok-4-8-upgrade-and-new-3-6t-ai-model-says-training-will-take-around-20-days-11798381880699.html",
+  "https://economictimes.indiatimes.com/tech/technology/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies/articleshow/137095479.cms"
  ],
  "posted_titles": [
   [
@@ -750,6 +751,24 @@
    "musk",
    "reveals",
    "upgrade"
+  ],
+  [
+   "chip",
+   "hbm4e",
+   "hynix",
+   "intensifies",
+   "production",
+   "rivalry",
+   "samsung",
+   "starts"
+  ],
+  [
+   "chips",
+   "hbm4e",
+   "hynix",
+   "mass",
+   "production",
+   "starts"
   ]
  ],
  "rejected": [
@@ -827,7 +846,8 @@
   "https://en.wikipedia.org/wiki/Reinforcement_learning_from_human_feedback",
   "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
   "https://arxiv.org/abs/2612.41450",
-  "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini"
+  "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+  "https://economictimes.indiatimes.com/tech/technology/google-rolls-out-gemini-safeguards-to-curb-cryptography-risks/articleshow/137094851.cms"
  ],
  "days": {
   "2026-12-20": {
@@ -1448,18 +1468,37 @@
    ]
   },
   "2026-12-28": {
-   "done": [],
+   "done": [
+    0
+   ],
    "missed": [],
-   "posts": [],
+   "posts": [
+    {
+     "headline": "SK Hynix Starts Mass Production of HBM4E Chips",
+     "url": "https://economictimes.indiatimes.com/tech/technology/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies/articleshow/137095479.cms",
+     "source": "Economic Times",
+     "category": "Hardware",
+     "kind": "news",
+     "message_id": 72,
+     "chat": "@aidrop_daily",
+     "company": null,
+     "whatsapp": true
+    }
+   ],
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 0,
+    "tried": 2,
     "no_cands": 0,
-    "fallback": 0,
-    "rejects": {}
+    "fallback": 4,
+    "rejects": {
+     "thin": 1
+    }
    },
-   "extras": []
+   "extras": [],
+   "whatsapp": [
+    0
+   ]
   }
  },
  "page_cache": {
@@ -1797,7 +1836,7 @@
    }
   }
  },
- "last_post_ts": 1798386034.9227815,
+ "last_post_ts": 1798428944.3066773,
  "weekly": "2026-W52",
  "report": "2026-W52"
 }
