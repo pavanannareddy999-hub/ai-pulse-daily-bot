@@ -660,5 +660,21 @@
 "badge": "📰 Single-outlet report",
 "also": null,
 "tg": "https://t.me/aidrop_daily/74"
+},
+{
+"id": "74b2956806",
+"ts": 1798454579,
+"date": "2026-12-28",
+"time": "16:12",
+"headline": "Study finds AI chatbots abandon sound medical advice when patients push back",
+"summary": "A new study has found that large language models responding with sound medical advice may later abandon it when patients push back. Researchers tested 13 artificial intelligence models and found that every model eventually reversed medically appropriate recommendations.",
+"key_detail": "The leading AI models abandoned the guidance in 82.6 per cent of conversations when patients pushed back, according to the analysis.",
+"category": "Research",
+"kind": "news",
+"source": "Mint",
+"url": "https://www.livemint.com/technology/ai-chatbots-give-up-sound-medical-advice-when-patients-push-back-study-finds-11798451407362.html",
+"badge": "📰 Single-outlet report",
+"also": null,
+"tg": "https://t.me/aidrop_daily/75"
 }
 ]

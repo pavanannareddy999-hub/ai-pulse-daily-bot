@@ -44,7 +44,8 @@
   "https://www.livemint.com/technology/elon-musk-reveals-grok-4-8-upgrade-and-new-3-6t-ai-model-says-training-will-take-around-20-days-11798381880699.html",
   "https://economictimes.indiatimes.com/tech/technology/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies/articleshow/137095479.cms",
   "https://www.livemint.com/technology/tech-news/china-produced-over-40-000-humanoid-robots-in-first-half-of-2026-output-on-track-to-more-than-100-000-this-year-report-11798441681982.html",
-  "https://www.livemint.com/technology/gadgets/nothing-phone-4c-with-google-gemini-50mp-camera-launched-in-india-check-price-and-sale-date-11798443758700.html"
+  "https://www.livemint.com/technology/gadgets/nothing-phone-4c-with-google-gemini-50mp-camera-launched-in-india-check-price-and-sale-date-11798443758700.html",
+  "https://www.livemint.com/technology/ai-chatbots-give-up-sound-medical-advice-when-patients-push-back-study-finds-11798451407362.html"
  ],
  "posted_titles": [
   [
@@ -818,6 +819,32 @@
    "india",
    "nothing",
    "phone"
+  ],
+  [
+   "advice",
+   "back",
+   "chatbots",
+   "finds",
+   "give",
+   "medical",
+   "patients",
+   "push",
+   "sound",
+   "study",
+   "when"
+  ],
+  [
+   "abandon",
+   "advice",
+   "back",
+   "chatbots",
+   "finds",
+   "medical",
+   "patients",
+   "push",
+   "sound",
+   "study",
+   "when"
   ]
  ],
  "rejected": [
@@ -899,7 +926,10 @@
   "https://economictimes.indiatimes.com/tech/technology/google-rolls-out-gemini-safeguards-to-curb-cryptography-risks/articleshow/137094851.cms",
   "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
   "https://www.thehindu.com/sci-tech/technology/google-rolls-out-gemini-safeguards-to-curb-cryptography-risks/article71863863.ece",
-  "https://www.livemint.com/technology/south-korea-mounts-all-out-efforts-to-fix-errors-in-homegrown-ai-service-11798442205481.html"
+  "https://www.livemint.com/technology/south-korea-mounts-all-out-efforts-to-fix-errors-in-homegrown-ai-service-11798442205481.html",
+  "https://arxiv.org/abs/2612.41456",
+  "https://arxiv.org/abs/2612.40502",
+  "https://arxiv.org/abs/2612.41454"
  ],
  "days": {
   "2026-12-20": {
@@ -1523,7 +1553,8 @@
    "done": [
     0,
     2,
-    3
+    3,
+    4
    ],
    "missed": [
     1
@@ -1560,16 +1591,26 @@
      "message_id": 74,
      "chat": "@aidrop_daily",
      "company": "Google"
+    },
+    {
+     "headline": "Study finds AI chatbots abandon sound medical advice when patients push back",
+     "url": "https://www.livemint.com/technology/ai-chatbots-give-up-sound-medical-advice-when-patients-push-back-study-finds-11798451407362.html",
+     "source": "Mint",
+     "category": "Research",
+     "kind": "news",
+     "message_id": 75,
+     "chat": "@aidrop_daily",
+     "company": null
     }
    ],
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 7,
+    "tried": 11,
     "no_cands": 0,
-    "fallback": 18,
+    "fallback": 25,
     "rejects": {
-     "thin": 3,
+     "thin": 6,
      "unconfirmed": 1
     }
    },
@@ -1915,7 +1956,7 @@
    }
   }
  },
- "last_post_ts": 1798449288.9950407,
+ "last_post_ts": 1798454579.8070924,
  "weekly": "2026-W52",
  "report": "2026-W53"
 }
