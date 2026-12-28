@@ -1561,7 +1561,8 @@
    ],
    "missed": [
     1,
-    5
+    5,
+    6
    ],
    "posts": [
     {
@@ -1607,12 +1608,12 @@
      "company": null
     }
    ],
-   "digest": false,
+   "digest": true,
    "breaking": 0,
    "stats": {
     "tried": 14,
     "no_cands": 0,
-    "fallback": 40,
+    "fallback": 41,
     "rejects": {
      "thin": 9,
      "unconfirmed": 1
