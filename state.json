@@ -930,7 +930,8 @@
   "https://arxiv.org/abs/2612.41456",
   "https://arxiv.org/abs/2612.40502",
   "https://arxiv.org/abs/2612.41454",
-  "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+  "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+  "https://www.thehindu.com/news/international/donald-trump-wont-sign-china-ai-chip-bill-but-will-let-it-become-law/article71863136.ece"
  ],
  "days": {
   "2026-12-20": {
@@ -1608,11 +1609,11 @@
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 12,
+    "tried": 13,
     "no_cands": 0,
-    "fallback": 33,
+    "fallback": 35,
     "rejects": {
-     "thin": 7,
+     "thin": 8,
      "unconfirmed": 1
     }
    },
