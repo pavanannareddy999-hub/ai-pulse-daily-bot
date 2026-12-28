@@ -1608,7 +1608,7 @@
    "stats": {
     "tried": 11,
     "no_cands": 0,
-    "fallback": 26,
+    "fallback": 27,
     "rejects": {
      "thin": 6,
      "unconfirmed": 1
