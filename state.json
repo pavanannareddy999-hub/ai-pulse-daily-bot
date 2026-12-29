@@ -979,7 +979,9 @@
   "https://www.thehindu.com/news/international/donald-trump-wont-sign-china-ai-chip-bill-but-will-let-it-become-law/article71863136.ece",
   "https://www.livemint.com/technology/cm-naidu-unveils-ai-living-labs-to-boost-tech-skills-innovation-in-andhra-11798469607731.html",
   "https://www.thehindu.com/sci-tech/technology/formeropenai-anthropic-researchers-detail-effort-to-lower-safety-standards-court-documents-show/article71867349.ece",
-  "https://inc42.com/buzz/lt-sets-sights-on-gigawatt-scale-ai-facility-with-nvidia-backing"
+  "https://inc42.com/buzz/lt-sets-sights-on-gigawatt-scale-ai-facility-with-nvidia-backing",
+  "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+  "https://siliconangle.com/2026/12/28/anthropic-removes-claude-desktop-module-that-collected-user-device-data"
  ],
  "days": {
   "2026-12-21": {
@@ -1664,11 +1666,13 @@
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 4,
+    "tried": 6,
     "no_cands": 0,
-    "fallback": 8,
+    "fallback": 10,
     "rejects": {
-     "name": 2
+     "name": 2,
+     "thin": 1,
+     "unconfirmed": 1
     }
    },
    "extras": [],
