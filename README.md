@@ -5,7 +5,7 @@ Public archive site + RSS, trust badges, share buttons, diversity guard, and an 
 6-7 posts a day at random times (IST): verified AI news, a "paper in plain words" and a "tool of the day", plus breaking news, a ~10pm recap and a Sunday weekly roundup with a poll. Gemini writes, GitHub Actions runs it.
 
 ## How accuracy is enforced
-1. Allowlist only: AI labs' own sites (OpenAI, Google, DeepMind, Anthropic, Meta, Microsoft, NVIDIA, AWS, Hugging Face, Mistral, Cohere, Stability) and reputable press (TechCrunch, The Verge, MIT Tech Review, Ars Technica, Wired, VentureBeat, Reuters, Nature, Science, plus Inc42, Mint, Economic Times, The Hindu for India). Reddit/X/random sites are never a source. Hacker News is only a popularity signal and its links must be allowlisted.
+1. Allowlist only: AI labs' own sites (OpenAI, Google, Google Research, DeepMind, Anthropic, Meta, Microsoft, NVIDIA, AWS, Hugging Face, Mistral, Cohere, Stability) and reputable press (TechCrunch, The Verge, MIT Tech Review, Ars Technica, Wired, IEEE Spectrum, SiliconANGLE, Engadget, VentureBeat, Reuters, Nature, Science, plus Inc42, Mint, Economic Times, The Hindu for India). Reddit/X/random sites are never a source. Hacker News is only a popularity signal and its links must be allowlisted.
 2. Press stories need a second independent publisher ("Also reported by"). Lab claims are attributed ("OpenAI says...").
 3. The bot downloads the full article (or paper abstract); Gemini may use ONLY that text.
 4. Hard checks: every cited quote must appear word-for-word in the source; every number and name in the post must appear in it.

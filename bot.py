@@ -48,6 +48,8 @@ QUIET_AFTER, QUIET_BEFORE = 21 * 60, 7 * 60     # scheduled posts in this period
 CATCHUP_MIN = 120               # a late run may still post up to 2h after the planned time
 FILLER_AFTER_MIN = 60           # no good news for this long after the planned time: post a tool / AI term instead
 FRESH_HOURS = 36                # ignore stories older than this
+MIN_POSTS_PER_DAY = 3           # fewer posts than this by LOW_POSTS_MIN: private alert, once a day
+LOW_POSTS_MIN = 22 * 60 + 30
 STALE_HOURS = 26                # alert you if nothing was posted for this long
 BREAKING_HOURS = 3              # a story counts as breaking if published within this many hours
 BREAKING_MAX_PER_DAY = 2
@@ -75,6 +77,7 @@ COMPANY_KEYWORDS = [("OpenAI", r"openai|chatgpt|\bgpt-?\d|\bsora\b|\bcodex\b"),
                     ("Amazon", r"amazon|\baws\b|\balexa\b"), ("Mistral", r"mistral"),
                     ("xAI", r"\bxai\b|\bgrok\b"), ("Apple", r"\bapple\b|\bsiri\b")]
 DOMAIN_COMPANY = {"openai.com": "OpenAI", "blog.google": "Google", "deepmind.google": "Google",
+                  "research.google": "Google",
                   "anthropic.com": "Anthropic", "ai.meta.com": "Meta", "microsoft.com": "Microsoft",
                   "nvidia.com": "NVIDIA", "aws.amazon.com": "Amazon", "mistral.ai": "Mistral"}
 
@@ -952,6 +955,8 @@ def build_digest(posts: list[dict], day_label: str) -> str:
         lines.append(f'{CATEGORIES.get(p.get("category"), "📰")} {html.escape(p["headline"])} - '
                      f'<a href="{html.escape(p["url"], quote=True)}">{html.escape(p["source"])}</a>')
     lines += ["", "Full details and sources are in today's posts above ☝️", "#AI #TodayInAI"]
+    if WHATSAPP_LINE:
+        lines.insert(-1, WHATSAPP_LINE)
     return "\n".join(lines)
 
 
@@ -1453,6 +1458,17 @@ def check_stale(state: dict, now_ts: float, dry: bool):
             state["last_alert_ts"] = now_ts
 
 
+def check_low_posts(ds: dict, now_min: int, dry: bool):
+    """Late evening: tell the owner privately when the channel had a thin day."""
+    n = len([p for p in ds["posts"] if not p.get("retracted")])
+    if dry or now_min < LOW_POSTS_MIN or ds.get("low_alert") or n >= MIN_POSTS_PER_DAY:
+        return
+    why = ", ".join(f"{k}: {v}" for k, v in ds["stats"]["rejects"].items()) or "none"
+    if send_alert(f"Only {n} post(s) went out today (normal: 6-7). Missed slots: {len(ds['missed'])}. "
+                  f"Stories rejected by the checks: {why}."):
+        ds["low_alert"] = True
+
+
 # ---------- failure diagnosis ----------
 ALERT_THROTTLE_H = 6
 CURRENT_STATE = None
@@ -1629,6 +1645,7 @@ def _main():
             pass
         else:
             log("Nothing due.")
+        check_low_posts(ds, now_min, dry)
 
     ds["stats"]["fallback"] += FALLBACKS
     if not dry:

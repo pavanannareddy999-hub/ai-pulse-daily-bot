@@ -13,10 +13,11 @@ HN_QUERIES = ["AI", "LLM", "OpenAI", "Gemini", "Claude", "Anthropic", "robot", "
 # Only these publishers are ever used. PRIMARY = the company/lab itself. PRESS = reputable outlets.
 PRIMARY_DOMAINS = {"openai.com", "blog.google", "deepmind.google", "huggingface.co", "anthropic.com",
                    "ai.meta.com", "microsoft.com", "nvidia.com", "aws.amazon.com", "mistral.ai",
-                   "cohere.com", "stability.ai"}
+                   "cohere.com", "stability.ai", "research.google"}
 PRESS_DOMAINS = {"techcrunch.com", "theverge.com", "technologyreview.com", "arstechnica.com",
                  "wired.com", "venturebeat.com", "reuters.com", "nature.com", "science.org",
-                 "inc42.com", "economictimes.indiatimes.com", "livemint.com", "thehindu.com"}
+                 "inc42.com", "economictimes.indiatimes.com", "livemint.com", "thehindu.com",
+                 "spectrum.ieee.org", "siliconangle.com", "engadget.com"}
 BREAKING_DOMAINS = {"openai.com", "blog.google", "deepmind.google", "anthropic.com", "ai.meta.com", "mistral.ai"}
 
 FEEDS = {
@@ -31,12 +32,16 @@ FEEDS = {
     "MIT Technology Review": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
     "Ars Technica": "https://arstechnica.com/ai/feed/",
     "Wired": "https://www.wired.com/feed/tag/ai/latest/rss",
+    "Google Research": "https://research.google/blog/rss/",
+    "IEEE Spectrum": "https://spectrum.ieee.org/feeds/topic/artificial-intelligence.rss",
+    "SiliconANGLE": "https://siliconangle.com/category/ai/feed/",
+    "Engadget": "https://www.engadget.com/rss.xml",
     "Inc42": "https://inc42.com/feed/",
     "Mint": "https://www.livemint.com/rss/technology",
     "Economic Times": "https://economictimes.indiatimes.com/tech/rssfeeds/13357270.cms",
     "The Hindu": "https://www.thehindu.com/sci-tech/technology/feeder/default.rss",
 }
-GENERAL_FEEDS = {"NVIDIA", "Inc42", "Mint", "Economic Times", "The Hindu"}   # not AI-only: keyword filter applies
+GENERAL_FEEDS = {"NVIDIA", "Engadget", "Inc42", "Mint", "Economic Times", "The Hindu"}   # not AI-only: keyword filter applies
 BREAKING_FEEDS = ["OpenAI", "Google AI", "DeepMind"]
 # Sites without an RSS feed: (listing page, link regex, base url). Best effort; the weekly report flags dead ones.
 PAGE_SOURCES = {

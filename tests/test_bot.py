@@ -581,3 +581,38 @@ def test_daily_quota_is_not_retried_but_minute_quota_is(monkeypatch):
             bot.gemini_json("x")
         assert bot.diagnose(str(ei.value))[0] == "gemini_quota"
     assert len(calls) == 5
+
+
+# ---------- thin day alert, digest link, new sources ----------
+def test_low_posts_alert_once_late_evening(tgm, state):
+    st, ds = state
+    ds["posts"].clear()
+    _posts(ds, 2)
+    tgm.alerts.clear()
+    bot.check_low_posts(ds, 22 * 60, False)
+    assert tgm.alerts == []                                      # too early
+    bot.check_low_posts(ds, 22 * 60 + 30, False)
+    bot.check_low_posts(ds, 23 * 60, False)
+    assert len(tgm.alerts) == 1 and "Only 2 post" in str(tgm.alerts[0])
+
+
+def test_no_low_posts_alert_on_a_normal_day(tgm, state):
+    st, ds = state
+    ds["posts"].clear()
+    _posts(ds, 3)
+    tgm.alerts.clear()
+    bot.check_low_posts(ds, 23 * 60, False)
+    assert tgm.alerts == []
+
+
+def test_digest_has_whatsapp_link(state):
+    st, ds = state
+    _posts(ds, 3)
+    assert bot.WHATSAPP_URL in bot.build_digest(ds["posts"], "29 Dec")
+
+
+def test_new_sources_are_allowlisted():
+    for u in ("https://spectrum.ieee.org/x", "https://siliconangle.com/x", "https://www.engadget.com/x"):
+        assert bot.tier_of(u) == "press"
+    assert bot.tier_of("https://research.google/blog/x") == "primary"
+    assert bot.company_of("A new method", "https://research.google/blog/x") == "Google"
