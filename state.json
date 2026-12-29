@@ -45,7 +45,8 @@
   "https://economictimes.indiatimes.com/tech/technology/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies/articleshow/137095479.cms",
   "https://www.livemint.com/technology/tech-news/china-produced-over-40-000-humanoid-robots-in-first-half-of-2026-output-on-track-to-more-than-100-000-this-year-report-11798441681982.html",
   "https://www.livemint.com/technology/gadgets/nothing-phone-4c-with-google-gemini-50mp-camera-launched-in-india-check-price-and-sale-date-11798443758700.html",
-  "https://www.livemint.com/technology/ai-chatbots-give-up-sound-medical-advice-when-patients-push-back-study-finds-11798451407362.html"
+  "https://www.livemint.com/technology/ai-chatbots-give-up-sound-medical-advice-when-patients-push-back-study-finds-11798451407362.html",
+  "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview"
  ],
  "posted_titles": [
   [
@@ -845,6 +846,24 @@
    "sound",
    "study",
    "when"
+  ],
+  [
+   "agents",
+   "amazon",
+   "bedrock",
+   "introducing",
+   "managed",
+   "openai",
+   "preview"
+  ],
+  [
+   "agents",
+   "amazon",
+   "bedrock",
+   "introducing",
+   "managed",
+   "openai",
+   "preview"
   ]
  ],
  "rejected": [
@@ -1572,18 +1591,35 @@
    ]
   },
   "2026-12-29": {
-   "done": [],
+   "done": [
+    0
+   ],
    "missed": [],
-   "posts": [],
+   "posts": [
+    {
+     "headline": "Introducing Amazon Bedrock Managed Agents for OpenAI in preview",
+     "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+     "source": "AWS ML",
+     "category": "Models",
+     "kind": "news",
+     "message_id": 77,
+     "chat": "@aidrop_daily",
+     "company": "OpenAI",
+     "whatsapp": true
+    }
+   ],
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 0,
+    "tried": 1,
     "no_cands": 0,
-    "fallback": 1,
+    "fallback": 4,
     "rejects": {}
    },
-   "extras": []
+   "extras": [],
+   "whatsapp": [
+    0
+   ]
   }
  },
  "page_cache": {
@@ -1921,7 +1957,7 @@
    }
   }
  },
- "last_post_ts": 1798454579.8070924,
+ "last_post_ts": 1798517125.7036345,
  "weekly": "2026-W52",
  "report": "2026-W53"
 }

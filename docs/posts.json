@@ -676,5 +676,21 @@
 "badge": "📰 Single-outlet report",
 "also": null,
 "tg": "https://t.me/aidrop_daily/75"
+},
+{
+"id": "eb2ba05f71",
+"ts": 1798517125,
+"date": "2026-12-29",
+"time": "09:35",
+"headline": "Introducing Amazon Bedrock Managed Agents for OpenAI in preview",
+"summary": "Amazon Bedrock Managed Agents for OpenAI allows users to build and run stateful, long-running agents with OpenAI models. AWS manages the agent loop while inference and session state stay on Amazon Bedrock.",
+"key_detail": "BMA runs OpenAI’s Codex harness on Amazon Bedrock as a managed capability.",
+"category": "Models",
+"kind": "news",
+"source": "AWS ML",
+"url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+"badge": "🏢 Company announcement · claims are the company's own",
+"also": null,
+"tg": "https://t.me/aidrop_daily/77"
 }
 ]
