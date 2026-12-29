@@ -31,7 +31,6 @@ FEEDS = {
     "MIT Technology Review": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
     "Ars Technica": "https://arstechnica.com/ai/feed/",
     "Wired": "https://www.wired.com/feed/tag/ai/latest/rss",
-    "VentureBeat": "https://venturebeat.com/category/ai/feed/",
     "Inc42": "https://inc42.com/feed/",
     "Mint": "https://www.livemint.com/rss/technology",
     "Economic Times": "https://economictimes.indiatimes.com/tech/rssfeeds/13357270.cms",

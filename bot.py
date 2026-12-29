@@ -46,6 +46,7 @@ WEEKLY_MIN = 20 * 60            # Sunday "Week in AI" + poll due after 20:00
 REPORT_MIN = 9 * 60             # Monday bot report (DM to you) due after 09:00
 QUIET_AFTER, QUIET_BEFORE = 21 * 60, 7 * 60     # scheduled posts in this period are silent
 CATCHUP_MIN = 120               # a late run may still post up to 2h after the planned time
+FILLER_AFTER_MIN = 60           # no good news for this long after the planned time: post a tool / AI term instead
 FRESH_HOURS = 36                # ignore stories older than this
 STALE_HOURS = 26                # alert you if nothing was posted for this long
 BREAKING_HOURS = 3              # a story counts as breaking if published within this many hours
@@ -479,12 +480,18 @@ def reason_key(problem: str) -> str:
 
 
 # ---------- Gemini (with model fallback) ----------
+QUOTA_USED_UP = set()             # models whose daily free quota is finished: not asked again during this run
+
+
 def gemini_json(prompt: str, temperature: float = 0.2) -> dict:
     global FALLBACKS
     body = {"contents": [{"parts": [{"text": prompt}]}],
             "generationConfig": {"responseMimeType": "application/json", "temperature": temperature}}
     last = None
     for mi, model in enumerate(GEMINI_MODELS):
+        if model in QUOTA_USED_UP:
+            last = f"{model}: HTTP 429 daily free quota used up"
+            continue
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
         for attempt in range(4):
             try:
@@ -492,6 +499,9 @@ def gemini_json(prompt: str, temperature: float = 0.2) -> dict:
                                   headers={"x-goog-api-key": os.environ["GEMINI_API_KEY"]})
                 if r.status_code in (429, 500, 502, 503, 504):
                     last = f"{model}: HTTP {r.status_code} {r.text[:200]}"
+                    if r.status_code == 429 and "PerDay" in r.text:      # waiting cannot help before tomorrow
+                        QUOTA_USED_UP.add(model)
+                        break
                     time.sleep(5 * (attempt + 1))
                     continue
                 if r.status_code in (400, 404):          # unknown / retired model or bad request -> next model
@@ -1094,7 +1104,33 @@ def post_one(state, ds, dry, silent) -> bool:
     if not cands:
         ds["stats"]["no_cands"] += 1
         return False
-    return run_pipeline(state, ds, cands, dry, silent, "news")
+    # Gemini already looked at exactly these headlines today and found nothing worth posting: do not ask again
+    key = hashlib.sha1("\n".join(sorted(norm_url(c["url"]) for c in cands)).encode()).hexdigest()[:12]
+    if ds.get("nothing_in") == key:
+        log("Same headlines as the last check, none worth posting.")
+        return False
+    ranked = rank_candidates(cands, "news")
+    if not ranked:
+        ds["nothing_in"] = key
+        log("None of the headlines is worth posting.")
+        return False
+    return run_pipeline(state, ds, cands, dry, silent, "news", ranked=ranked)
+
+
+def post_filler(state, ds, plan, dry, silent) -> bool:
+    """Slow news day (weekends, holidays): a tool of the day or an 'AI explained' post instead of an empty slot.
+    At most one of each per day, and never when that day already has its own tool / term slot."""
+    have = {p.get("kind") for p in ds["posts"]} | {k for _, k in plan}
+    for kind, post in (("tool", post_tool), ("term", post_term)):
+        if kind in have:
+            continue
+        log(f"Slow news: trying a {kind} post for this slot.")
+        try:
+            if post(state, ds, dry, silent):
+                return True
+        except Exception as e:
+            log(f"  {kind} filler failed:", e)
+    return False
 
 
 def post_paper(state, ds, dry, silent) -> bool:
@@ -1569,7 +1605,10 @@ def _main():
                     break
                 ds["missed"].append(i)
         if due is not None:
-            if run_slot(plan[due][1], state, ds, dry, is_quiet(now_min)) and not dry:
+            ok = run_slot(plan[due][1], state, ds, dry, is_quiet(now_min))
+            if not ok and now_min - plan[due][0] >= FILLER_AFTER_MIN:
+                ok = post_filler(state, ds, plan, dry, is_quiet(now_min))
+            if ok and not dry:
                 ds["done"].append(due)
             else:
                 log("No post this run; will retry on the next check.")

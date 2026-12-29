@@ -521,3 +521,63 @@ def test_promo_only_pool_posts_nothing(tgm, pipeline, state):
     st, ds = state
     pipeline([cand(title="Build an agent with Amazon Bedrock", url="https://aws.amazon.com/blogs/machine-learning/x")])
     assert not bot.post_one(st, ds, False, False) and tgm.photos == []
+
+
+# ---------- slow news days ----------
+def test_same_empty_headline_list_is_not_sent_to_gemini_twice(tgm, pipeline, state, monkeypatch):
+    st, ds = state
+    pipeline([cand("Startup unveils model", "https://techcrunch.com/a", "TechCrunch")])
+    asked = []
+    monkeypatch.setattr(bot, "rank_candidates", lambda c, k="news": asked.append(len(c)) or [])
+    assert not bot.post_one(st, ds, False, False) and not bot.post_one(st, ds, False, False)
+    assert asked == [1]
+    monkeypatch.setattr(bot, "gather", lambda s, breaking_only=False: [
+        cand("Startup unveils model", "https://techcrunch.com/a", "TechCrunch"),
+        cand("Lab opens robot school", "https://techcrunch.com/b", "TechCrunch")])
+    bot.post_one(st, ds, False, False)
+    assert asked == [1, 2]                                       # a new headline is looked at
+
+
+def test_filler_posts_tool_then_term_once_a_day(state, monkeypatch):
+    st, ds = state
+    ds["posts"].clear()
+    done = []
+    for k in ("tool", "term"):
+        monkeypatch.setattr(bot, f"post_{k}", lambda s, d, *a, k=k: done.append(k) or d["posts"].append({"kind": k}) or True)
+    plan = [(480, "news"), (600, "paper")]
+    assert bot.post_filler(st, ds, plan, False, False) and bot.post_filler(st, ds, plan, False, False)
+    assert not bot.post_filler(st, ds, plan, False, False) and done == ["tool", "term"]
+    ds["posts"].clear()
+    done.clear()
+    bot.post_filler(st, ds, plan + [(700, "tool")], False, False)
+    assert done == ["term"]                                      # that day has its own tool slot
+
+
+def test_filler_failure_never_stops_the_run(state, monkeypatch):
+    st, ds = state
+    ds["posts"].clear()
+    boom = lambda *a: (_ for _ in ()).throw(RuntimeError("github down"))  # noqa: E731
+    monkeypatch.setattr(bot, "post_tool", boom)
+    monkeypatch.setattr(bot, "post_term", boom)
+    assert bot.post_filler(st, ds, [], False, False) is False
+
+
+def test_daily_quota_is_not_retried_but_minute_quota_is(monkeypatch):
+    calls = []
+
+    class R:
+        status_code = 429
+        def __init__(s, t): s.text = t
+    monkeypatch.setattr(bot.time, "sleep", lambda s: None)
+    monkeypatch.setattr(bot, "QUOTA_USED_UP", set())
+    monkeypatch.setattr(bot, "GEMINI_MODELS", ["m1"])
+    monkeypatch.setattr(bot.requests, "post", lambda u, **k: calls.append(u) or R("GenerateRequestsPerMinute"))
+    with pytest.raises(RuntimeError):
+        bot.gemini_json("x")
+    assert len(calls) == 4
+    monkeypatch.setattr(bot.requests, "post", lambda u, **k: calls.append(u) or R("GenerateRequestsPerDayPerProject"))
+    for _ in range(2):
+        with pytest.raises(RuntimeError) as ei:
+            bot.gemini_json("x")
+        assert bot.diagnose(str(ei.value))[0] == "gemini_quota"
+    assert len(calls) == 5
