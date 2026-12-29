@@ -1017,96 +1017,6 @@
   "https://siliconangle.com/2026/12/28/stalled-growth-and-soaring-costs-reportedly-threaten-openais-1t-ipo-plan"
  ],
  "days": {
-  "2026-12-21": {
-   "done": [
-    0,
-    1,
-    2,
-    3,
-    5,
-    6
-   ],
-   "missed": [
-    4
-   ],
-   "posts": [
-    {
-     "headline": "Anthropic offers grants to help prove biology conjectures",
-     "url": "https://www.thehindu.com/sci-tech/technology/anthropic-offers-100-million-in-grants-to-help-prove-hundreds-of-biology-conjectures/article71834299.ece",
-     "source": "The Hindu",
-     "category": "Research",
-     "kind": "news",
-     "message_id": 22,
-     "chat": "@aidrop_daily",
-     "company": "Anthropic"
-    },
-    {
-     "headline": "Israel's Sheba Medical Center and Nvidia team up",
-     "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/nvidia-to-help-develop-research-centre-with-israels-sheba-medical-center/articleshow/136908401.cms",
-     "source": "Economic Times",
-     "category": "Research",
-     "kind": "news",
-     "message_id": 23,
-     "chat": "@aidrop_daily",
-     "company": "NVIDIA"
-    },
-    {
-     "headline": "US Senate Passes Additional Export Controls on Advanced AI Chips",
-     "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-     "source": "TechCrunch",
-     "category": "Policy",
-     "kind": "news",
-     "message_id": 24,
-     "chat": "@aidrop_daily",
-     "company": null
-    },
-    {
-     "headline": "Lymph Labs Raises \u20b938 Cr From upGrad To Build AI Platform",
-     "url": "https://inc42.com/buzz/lymph-labs-raises-%e2%82%b938-cr-from-upgrad-to-build-ai-platform-for-doctors/",
-     "source": "Inc42",
-     "category": "Funding",
-     "kind": "news",
-     "message_id": 25,
-     "chat": "@aidrop_daily",
-     "company": null
-    },
-    {
-     "headline": "OpenAI announces Voyager program with first model GPT-Ada",
-     "url": "https://openai.com/index/voyager",
-     "source": "OpenAI",
-     "category": "Models",
-     "kind": "news",
-     "message_id": 27,
-     "chat": "@aidrop_daily",
-     "company": "OpenAI"
-    },
-    {
-     "headline": "Study investigates the mechanism of Thinking With Images",
-     "url": "https://arxiv.org/abs/2612.12272",
-     "source": "arXiv",
-     "category": "Research",
-     "kind": "paper",
-     "message_id": 28,
-     "chat": "@aidrop_daily",
-     "company": null
-    }
-   ],
-   "digest": true,
-   "breaking": 0,
-   "stats": {
-    "tried": 18,
-    "no_cands": 0,
-    "fallback": 37,
-    "rejects": {
-     "thin": 7,
-     "name": 4,
-     "unreadable": 1
-    }
-   },
-   "extras": [
-    "number"
-   ]
-  },
   "2026-12-22": {
    "done": [
     0,
@@ -1741,6 +1651,20 @@
     2
    ],
    "nothing_in": "a2cbca268d1e"
+  },
+  "2026-12-30": {
+   "done": [],
+   "missed": [],
+   "posts": [],
+   "digest": false,
+   "breaking": 0,
+   "stats": {
+    "tried": 0,
+    "no_cands": 0,
+    "fallback": 0,
+    "rejects": {}
+   },
+   "extras": []
   }
  },
  "page_cache": {
