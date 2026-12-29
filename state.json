@@ -1668,7 +1668,7 @@
    "stats": {
     "tried": 6,
     "no_cands": 0,
-    "fallback": 11,
+    "fallback": 12,
     "rejects": {
      "name": 2,
      "thin": 1,
@@ -1680,7 +1680,7 @@
     0,
     1
    ],
-   "nothing_in": "89b65ea94fa0"
+   "nothing_in": "9fa9ba6d1b86"
   }
  },
  "page_cache": {
