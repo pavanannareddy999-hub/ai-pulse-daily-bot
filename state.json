@@ -987,7 +987,8 @@
   "https://www.thehindu.com/sci-tech/technology/formeropenai-anthropic-researchers-detail-effort-to-lower-safety-standards-court-documents-show/article71867349.ece",
   "https://inc42.com/buzz/lt-sets-sights-on-gigawatt-scale-ai-facility-with-nvidia-backing",
   "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-  "https://siliconangle.com/2026/12/28/anthropic-removes-claude-desktop-module-that-collected-user-device-data"
+  "https://siliconangle.com/2026/12/28/anthropic-removes-claude-desktop-module-that-collected-user-device-data",
+  "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
  ],
  "days": {
   "2026-12-21": {
@@ -1683,12 +1684,12 @@
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 7,
+    "tried": 8,
     "no_cands": 0,
-    "fallback": 16,
+    "fallback": 18,
     "rejects": {
      "name": 2,
-     "thin": 1,
+     "thin": 2,
      "unconfirmed": 1
     }
    },
