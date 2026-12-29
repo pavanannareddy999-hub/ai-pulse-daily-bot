@@ -708,5 +708,21 @@
 "badge": "📰 Single-outlet report",
 "also": null,
 "tg": "https://t.me/aidrop_daily/78"
+},
+{
+"id": "d8ce408c40",
+"ts": 1798540539,
+"date": "2026-12-29",
+"time": "16:05",
+"headline": "Tool: future-agi/omega",
+"summary": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+"key_detail": "⭐ 7,424 stars · TypeScript · Apache-2.0 · created 10 Dec 2026",
+"category": "Tools",
+"kind": "tool",
+"source": "GitHub",
+"url": "https://github.com/future-agi/omega",
+"badge": "🧰 Open-source project · stats from GitHub",
+"also": null,
+"tg": "https://t.me/aidrop_daily/79"
 }
 ]

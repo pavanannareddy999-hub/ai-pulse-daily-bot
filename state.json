@@ -47,7 +47,8 @@
   "https://www.livemint.com/technology/gadgets/nothing-phone-4c-with-google-gemini-50mp-camera-launched-in-india-check-price-and-sale-date-11798443758700.html",
   "https://www.livemint.com/technology/ai-chatbots-give-up-sound-medical-advice-when-patients-push-back-study-finds-11798451407362.html",
   "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview",
-  "https://www.livemint.com/technology/rbi-flags-accountability-risks-as-autonomous-ai-agents-gain-ground-in-banking-11798530098304.html"
+  "https://www.livemint.com/technology/rbi-flags-accountability-risks-as-autonomous-ai-agents-gain-ground-in-banking-11798530098304.html",
+  "https://github.com/future-agi/omega"
  ],
  "posted_titles": [
   [
@@ -884,6 +885,11 @@
    "flags",
    "rbi",
    "risks"
+  ],
+  [
+   "future-agi",
+   "omega",
+   "tool"
   ]
  ],
  "rejected": [
@@ -1615,7 +1621,8 @@
   "2026-12-29": {
    "done": [
     0,
-    2
+    2,
+    3
    ],
    "missed": [
     1
@@ -1642,6 +1649,16 @@
      "chat": "@aidrop_daily",
      "company": null,
      "whatsapp": true
+    },
+    {
+     "headline": "Tool: future-agi/omega",
+     "url": "https://github.com/future-agi/omega",
+     "source": "GitHub",
+     "category": "Tools",
+     "kind": "tool",
+     "message_id": 79,
+     "chat": "@aidrop_daily",
+     "company": null
     }
    ],
    "digest": false,
@@ -1996,7 +2013,7 @@
    }
   }
  },
- "last_post_ts": 1798534551.2405336,
+ "last_post_ts": 1798540539.9943714,
  "weekly": "2026-W52",
  "report": "2026-W53"
 }
