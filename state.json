@@ -48,7 +48,8 @@
   "https://www.livemint.com/technology/ai-chatbots-give-up-sound-medical-advice-when-patients-push-back-study-finds-11798451407362.html",
   "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview",
   "https://www.livemint.com/technology/rbi-flags-accountability-risks-as-autonomous-ai-agents-gain-ground-in-banking-11798530098304.html",
-  "https://github.com/future-agi/omega"
+  "https://github.com/future-agi/omega",
+  "https://en.wikipedia.org/wiki/Prompt_engineering"
  ],
  "posted_titles": [
   [
@@ -890,6 +891,11 @@
    "future-agi",
    "omega",
    "tool"
+  ],
+  [
+   "engineering",
+   "explained",
+   "prompt"
   ]
  ],
  "rejected": [
@@ -1624,7 +1630,8 @@
    "done": [
     0,
     2,
-    3
+    3,
+    4
    ],
    "missed": [
     1
@@ -1661,14 +1668,24 @@
      "message_id": 79,
      "chat": "@aidrop_daily",
      "company": null
+    },
+    {
+     "headline": "AI explained: Prompt engineering",
+     "url": "https://en.wikipedia.org/wiki/Prompt_engineering",
+     "source": "Wikipedia",
+     "category": "Explainer",
+     "kind": "term",
+     "message_id": 80,
+     "chat": "@aidrop_daily",
+     "company": null
     }
    ],
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 6,
+    "tried": 7,
     "no_cands": 0,
-    "fallback": 12,
+    "fallback": 14,
     "rejects": {
      "name": 2,
      "thin": 1,
@@ -2018,7 +2035,7 @@
    }
   }
  },
- "last_post_ts": 1798540539.9943714,
+ "last_post_ts": 1798549449.066081,
  "weekly": "2026-W52",
  "report": "2026-W53"
 }

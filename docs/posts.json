@@ -724,5 +724,21 @@
 "badge": "🧰 Open-source project · stats from GitHub",
 "also": null,
 "tg": "https://t.me/aidrop_daily/79"
+},
+{
+"id": "b5286f45a3",
+"ts": 1798549449,
+"date": "2026-12-29",
+"time": "18:34",
+"headline": "AI explained: Prompt engineering",
+"summary": "Prompt engineering is the process of structuring natural language inputs to produce specified outputs from a generative AI model. It can also be defined as the practice of designing and refining input instructions given to a generative AI model to produce more accurate, relevant, or useful outputs.",
+"key_detail": "Effective prompt engineering involves understanding how a model interprets language, and may include techniques such as few-shot prompting, chain-of-thought prompting, and role assignment.",
+"category": "Explainer",
+"kind": "term",
+"source": "Wikipedia",
+"url": "https://en.wikipedia.org/wiki/Prompt_engineering",
+"badge": "📖 Explainer · summarised from the Wikipedia article",
+"also": null,
+"tg": "https://t.me/aidrop_daily/80"
 }
 ]
