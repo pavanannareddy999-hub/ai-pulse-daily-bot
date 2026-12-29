@@ -990,7 +990,9 @@
   "https://siliconangle.com/2026/12/28/anthropic-removes-claude-desktop-module-that-collected-user-device-data",
   "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
   "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
-  "https://www.engadget.com/2358596/google-finally-pledges-to-stop-gemini-breaking-widely-used-cryptography"
+  "https://www.engadget.com/2358596/google-finally-pledges-to-stop-gemini-breaking-widely-used-cryptography",
+  "https://www.engadget.com/2358887/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models",
+  "https://siliconangle.com/2026/12/28/stalled-growth-and-soaring-costs-reportedly-threaten-openais-1t-ipo-plan"
  ],
  "days": {
   "2026-12-21": {
@@ -1687,13 +1689,13 @@
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 10,
+    "tried": 12,
     "no_cands": 0,
-    "fallback": 24,
+    "fallback": 26,
     "rejects": {
      "name": 2,
-     "thin": 4,
-     "unconfirmed": 1
+     "thin": 5,
+     "unconfirmed": 2
     }
    },
    "extras": [
