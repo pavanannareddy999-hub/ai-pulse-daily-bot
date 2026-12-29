@@ -988,7 +988,9 @@
   "https://inc42.com/buzz/lt-sets-sights-on-gigawatt-scale-ai-facility-with-nvidia-backing",
   "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
   "https://siliconangle.com/2026/12/28/anthropic-removes-claude-desktop-module-that-collected-user-device-data",
-  "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
+  "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+  "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
+  "https://www.engadget.com/2358596/google-finally-pledges-to-stop-gemini-breaking-widely-used-cryptography"
  ],
  "days": {
   "2026-12-21": {
@@ -1685,12 +1687,12 @@
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 8,
+    "tried": 10,
     "no_cands": 0,
-    "fallback": 20,
+    "fallback": 23,
     "rejects": {
      "name": 2,
-     "thin": 2,
+     "thin": 4,
      "unconfirmed": 1
     }
    },
