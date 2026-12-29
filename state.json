@@ -46,7 +46,8 @@
   "https://www.livemint.com/technology/tech-news/china-produced-over-40-000-humanoid-robots-in-first-half-of-2026-output-on-track-to-more-than-100-000-this-year-report-11798441681982.html",
   "https://www.livemint.com/technology/gadgets/nothing-phone-4c-with-google-gemini-50mp-camera-launched-in-india-check-price-and-sale-date-11798443758700.html",
   "https://www.livemint.com/technology/ai-chatbots-give-up-sound-medical-advice-when-patients-push-back-study-finds-11798451407362.html",
-  "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview"
+  "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview",
+  "https://www.livemint.com/technology/rbi-flags-accountability-risks-as-autonomous-ai-agents-gain-ground-in-banking-11798530098304.html"
  ],
  "posted_titles": [
   [
@@ -864,6 +865,25 @@
    "managed",
    "openai",
    "preview"
+  ],
+  [
+   "accountability",
+   "agents",
+   "autonomous",
+   "banking",
+   "flags",
+   "gain",
+   "ground",
+   "rbi",
+   "risks"
+  ],
+  [
+   "agents",
+   "autonomous",
+   "banking",
+   "flags",
+   "rbi",
+   "risks"
   ]
  ],
  "rejected": [
@@ -951,7 +971,9 @@
   "https://arxiv.org/abs/2612.41454",
   "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
   "https://www.thehindu.com/news/international/donald-trump-wont-sign-china-ai-chip-bill-but-will-let-it-become-law/article71863136.ece",
-  "https://www.livemint.com/technology/cm-naidu-unveils-ai-living-labs-to-boost-tech-skills-innovation-in-andhra-11798469607731.html"
+  "https://www.livemint.com/technology/cm-naidu-unveils-ai-living-labs-to-boost-tech-skills-innovation-in-andhra-11798469607731.html",
+  "https://www.thehindu.com/sci-tech/technology/formeropenai-anthropic-researchers-detail-effort-to-lower-safety-standards-court-documents-show/article71867349.ece",
+  "https://inc42.com/buzz/lt-sets-sights-on-gigawatt-scale-ai-facility-with-nvidia-backing"
  ],
  "days": {
   "2026-12-21": {
@@ -1592,7 +1614,8 @@
   },
   "2026-12-29": {
    "done": [
-    0
+    0,
+    2
    ],
    "missed": [
     1
@@ -1608,19 +1631,33 @@
      "chat": "@aidrop_daily",
      "company": "OpenAI",
      "whatsapp": true
+    },
+    {
+     "headline": "RBI Flags Risks Over Autonomous AI Agents in Banking",
+     "url": "https://www.livemint.com/technology/rbi-flags-accountability-risks-as-autonomous-ai-agents-gain-ground-in-banking-11798530098304.html",
+     "source": "Mint",
+     "category": "India",
+     "kind": "news",
+     "message_id": 78,
+     "chat": "@aidrop_daily",
+     "company": null,
+     "whatsapp": true
     }
    ],
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 1,
+    "tried": 4,
     "no_cands": 0,
     "fallback": 8,
-    "rejects": {}
+    "rejects": {
+     "name": 2
+    }
    },
    "extras": [],
    "whatsapp": [
-    0
+    0,
+    1
    ]
   }
  },
@@ -1959,7 +1996,7 @@
    }
   }
  },
- "last_post_ts": 1798517125.7036345,
+ "last_post_ts": 1798534551.2405336,
  "weekly": "2026-W52",
  "report": "2026-W53"
 }

@@ -692,5 +692,21 @@
 "badge": "🏢 Company announcement · claims are the company's own",
 "also": null,
 "tg": "https://t.me/aidrop_daily/77"
+},
+{
+"id": "1ae6902bd9",
+"ts": 1798534551,
+"date": "2026-12-29",
+"time": "14:25",
+"headline": "RBI Flags Risks Over Autonomous AI Agents in Banking",
+"summary": "The Reserve Bank of India stated that the increasing use of artificial intelligence agents capable of making decisions with limited human intervention raises concerns over accountability, customer protection, and supervising automated systems. The central bank noted that AI could improve areas such as credit assessment, customer support, and cybersecurity. However, it cautioned that wider adoption brings risks regarding explainability, fairness, and model reliability.",
+"key_detail": "The RBI's guidance calls for banks to evaluate whether tasks are suitable for autonomous operation and set clear limits on an AI agent's independence.",
+"category": "India",
+"kind": "news",
+"source": "Mint",
+"url": "https://www.livemint.com/technology/rbi-flags-accountability-risks-as-autonomous-ai-agents-gain-ground-in-banking-11798530098304.html",
+"badge": "📰 Single-outlet report",
+"also": null,
+"tg": "https://t.me/aidrop_daily/78"
 }
 ]
