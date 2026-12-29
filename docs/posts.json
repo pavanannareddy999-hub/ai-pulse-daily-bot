@@ -740,5 +740,21 @@
 "badge": "📖 Explainer · summarised from the Wikipedia article",
 "also": null,
 "tg": "https://t.me/aidrop_daily/80"
+},
+{
+"id": "d4646ed965",
+"ts": 1798563754,
+"date": "2026-12-29",
+"time": "22:32",
+"headline": "Anthropic removes device fingerprinting code from Claude apps",
+"summary": "Anthropic has disabled a previously undisclosed device fingerprinting test in Claude's desktop app. According to the company, the module was part of a fraud prevention test. Anthropic says it's removing the module from its desktop and mobile apps.",
+"key_detail": "Anthropic claims it designed the test after observing an increase in account abuse.",
+"category": "Tools",
+"kind": "news",
+"source": "Engadget",
+"url": "https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps/",
+"badge": "📰 Single-outlet report",
+"also": null,
+"tg": "https://t.me/aidrop_daily/81"
 }
 ]

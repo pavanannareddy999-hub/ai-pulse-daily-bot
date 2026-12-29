@@ -49,7 +49,8 @@
   "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview",
   "https://www.livemint.com/technology/rbi-flags-accountability-risks-as-autonomous-ai-agents-gain-ground-in-banking-11798530098304.html",
   "https://github.com/future-agi/omega",
-  "https://en.wikipedia.org/wiki/Prompt_engineering"
+  "https://en.wikipedia.org/wiki/Prompt_engineering",
+  "https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps"
  ],
  "posted_titles": [
   [
@@ -896,6 +897,27 @@
    "engineering",
    "explained",
    "prompt"
+  ],
+  [
+   "anthropic",
+   "apps",
+   "backlash",
+   "claude",
+   "code",
+   "device",
+   "fingerprinting",
+   "following",
+   "public",
+   "removes"
+  ],
+  [
+   "anthropic",
+   "apps",
+   "claude",
+   "code",
+   "device",
+   "fingerprinting",
+   "removes"
   ]
  ],
  "rejected": [
@@ -1636,7 +1658,8 @@
     0,
     2,
     3,
-    4
+    4,
+    6
    ],
    "missed": [
     1,
@@ -1684,14 +1707,25 @@
      "message_id": 80,
      "chat": "@aidrop_daily",
      "company": null
+    },
+    {
+     "headline": "Anthropic removes device fingerprinting code from Claude apps",
+     "url": "https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps/",
+     "source": "Engadget",
+     "category": "Tools",
+     "kind": "news",
+     "message_id": 81,
+     "chat": "@aidrop_daily",
+     "company": "Anthropic",
+     "whatsapp": true
     }
    ],
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 12,
+    "tried": 13,
     "no_cands": 0,
-    "fallback": 26,
+    "fallback": 29,
     "rejects": {
      "name": 2,
      "thin": 5,
@@ -1703,7 +1737,8 @@
    ],
    "whatsapp": [
     0,
-    1
+    1,
+    2
    ],
    "nothing_in": "a2cbca268d1e"
   }
@@ -2043,7 +2078,7 @@
    }
   }
  },
- "last_post_ts": 1798549449.066081,
+ "last_post_ts": 1798563754.8396392,
  "weekly": "2026-W52",
  "report": "2026-W53"
 }
