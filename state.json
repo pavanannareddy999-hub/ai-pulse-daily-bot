@@ -51,7 +51,8 @@
   "https://github.com/future-agi/omega",
   "https://en.wikipedia.org/wiki/Prompt_engineering",
   "https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps",
-  "https://siliconangle.com/2026/12/29/robbyant-raises-890m-to-build-a-general-purpose-robot-brain"
+  "https://siliconangle.com/2026/12/29/robbyant-raises-890m-to-build-a-general-purpose-robot-brain",
+  "https://github.com/erfanzar/inferrax"
  ],
  "posted_titles": [
   [
@@ -937,6 +938,11 @@
    "raises",
    "robbyant",
    "robot"
+  ],
+  [
+   "erfanzar",
+   "inferrax",
+   "tool"
   ]
  ],
  "rejected": [
@@ -1036,7 +1042,8 @@
   "https://siliconangle.com/2026/12/28/stalled-growth-and-soaring-costs-reportedly-threaten-openais-1t-ipo-plan",
   "https://siliconangle.com/2026/12/29/ai-assisted-proof-claims-to-settle-part-of-maths-grand-unified-theory-the-langlands-program",
   "https://economictimes.indiatimes.com/tech/artificial-intelligence/oracle-borrowing-up-to-16-billion-to-buy-openais-jalapeno-chips-report/articleshow/137157195.cms",
-  "https://www.thehindu.com/sci-tech/technology/google-reports-cyber-intrusion-says-attacker-copied-code-from-two-gemini-ai-models/article71870178.ece"
+  "https://www.thehindu.com/sci-tech/technology/google-reports-cyber-intrusion-says-attacker-copied-code-from-two-gemini-ai-models/article71870178.ece",
+  "https://www.thehindu.com/sci-tech/technology/google-says-hacker-accessed-code-from-two-ai-models/article71871462.ece"
  ],
  "days": {
   "2026-12-22": {
@@ -1676,7 +1683,8 @@
   },
   "2026-12-30": {
    "done": [
-    0
+    0,
+    1
    ],
    "missed": [],
    "posts": [
@@ -1690,18 +1698,29 @@
      "chat": "@aidrop_daily",
      "company": null,
      "whatsapp": true
+    },
+    {
+     "headline": "Tool: erfanzar/inferrax",
+     "url": "https://github.com/erfanzar/inferrax",
+     "source": "GitHub",
+     "category": "Tools",
+     "kind": "tool",
+     "message_id": 84,
+     "chat": "@aidrop_daily",
+     "company": null
     }
    ],
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 4,
+    "tried": 5,
     "no_cands": 0,
-    "fallback": 6,
+    "fallback": 9,
     "rejects": {
      "unconfirmed": 1,
      "unreadable": 1,
-     "name": 1
+     "name": 1,
+     "thin": 1
     }
    },
    "extras": [],
@@ -2046,7 +2065,7 @@
    }
   }
  },
- "last_post_ts": 1798597897.7125034,
+ "last_post_ts": 1798610619.2376108,
  "weekly": "2026-W52",
  "report": "2026-W53"
 }

@@ -772,5 +772,21 @@
 "badge": "📰 Single-outlet report",
 "also": null,
 "tg": "https://t.me/aidrop_daily/83"
+},
+{
+"id": "2b56bbb76b",
+"ts": 1798610619,
+"date": "2026-12-30",
+"time": "11:33",
+"headline": "Tool: erfanzar/inferrax",
+"summary": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
+"key_detail": "⭐ 1,111 stars · Rust · MIT · created 22 Dec 2026",
+"category": "Tools",
+"kind": "tool",
+"source": "GitHub",
+"url": "https://github.com/erfanzar/inferrax",
+"badge": "🧰 Open-source project · stats from GitHub",
+"also": null,
+"tg": "https://t.me/aidrop_daily/84"
 }
 ]
