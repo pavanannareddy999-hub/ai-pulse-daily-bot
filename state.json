@@ -1068,7 +1068,8 @@
   "https://www.livemint.com/technology/govt-bars-sensitive-data-uploads-to-unapproved-ai-platforms-permits-indigenous-models-on-secure-networks-meity-11798623855278.html",
   "https://en.wikipedia.org/wiki/Hallucination_(artificial_intelligence)",
   "https://en.wikipedia.org/wiki/Diffusion_model",
-  "https://en.wikipedia.org/wiki/Neural_network_(machine_learning)"
+  "https://en.wikipedia.org/wiki/Neural_network_(machine_learning)",
+  "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
  ],
  "days": {
   "2026-12-22": {
@@ -1753,11 +1754,11 @@
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 12,
+    "tried": 13,
     "no_cands": 0,
-    "fallback": 28,
+    "fallback": 29,
     "rejects": {
-     "unconfirmed": 1,
+     "unconfirmed": 2,
      "unreadable": 1,
      "name": 1,
      "thin": 7
