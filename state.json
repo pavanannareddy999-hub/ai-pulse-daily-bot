@@ -1065,7 +1065,8 @@
   "https://www.thehindu.com/sci-tech/technology/google-says-hacker-accessed-code-from-two-ai-models/article71871462.ece",
   "https://arxiv.org/abs/2612.44721",
   "https://www.engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety",
-  "https://www.livemint.com/technology/govt-bars-sensitive-data-uploads-to-unapproved-ai-platforms-permits-indigenous-models-on-secure-networks-meity-11798623855278.html"
+  "https://www.livemint.com/technology/govt-bars-sensitive-data-uploads-to-unapproved-ai-platforms-permits-indigenous-models-on-secure-networks-meity-11798623855278.html",
+  "https://en.wikipedia.org/wiki/Hallucination_(artificial_intelligence)"
  ],
  "days": {
   "2026-12-22": {
@@ -1710,7 +1711,8 @@
     3
    ],
    "missed": [
-    2
+    2,
+    4
    ],
    "posts": [
     {
@@ -1748,21 +1750,21 @@
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 9,
+    "tried": 10,
     "no_cands": 0,
-    "fallback": 19,
+    "fallback": 21,
     "rejects": {
      "unconfirmed": 1,
      "unreadable": 1,
      "name": 1,
-     "thin": 4
+     "thin": 5
     }
    },
    "extras": [],
    "whatsapp": [
     0
    ],
-   "nothing_in": "fd3584518155"
+   "nothing_in": "b75eb990175d"
   }
  },
  "page_cache": {
