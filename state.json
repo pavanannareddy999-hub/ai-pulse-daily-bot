@@ -1715,7 +1715,7 @@
    "stats": {
     "tried": 5,
     "no_cands": 0,
-    "fallback": 9,
+    "fallback": 10,
     "rejects": {
      "unconfirmed": 1,
      "unreadable": 1,
@@ -1727,7 +1727,7 @@
    "whatsapp": [
     0
    ],
-   "nothing_in": "7181831c966b"
+   "nothing_in": "2a757e3e3a40"
   }
  },
  "page_cache": {
