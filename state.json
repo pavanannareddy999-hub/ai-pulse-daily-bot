@@ -1064,7 +1064,8 @@
   "https://www.thehindu.com/sci-tech/technology/google-reports-cyber-intrusion-says-attacker-copied-code-from-two-gemini-ai-models/article71870178.ece",
   "https://www.thehindu.com/sci-tech/technology/google-says-hacker-accessed-code-from-two-ai-models/article71871462.ece",
   "https://arxiv.org/abs/2612.44721",
-  "https://www.engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety"
+  "https://www.engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety",
+  "https://www.livemint.com/technology/govt-bars-sensitive-data-uploads-to-unapproved-ai-platforms-permits-indigenous-models-on-secure-networks-meity-11798623855278.html"
  ],
  "days": {
   "2026-12-22": {
@@ -1747,14 +1748,14 @@
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 8,
+    "tried": 9,
     "no_cands": 0,
-    "fallback": 16,
+    "fallback": 18,
     "rejects": {
      "unconfirmed": 1,
      "unreadable": 1,
      "name": 1,
-     "thin": 3
+     "thin": 4
     }
    },
    "extras": [],
