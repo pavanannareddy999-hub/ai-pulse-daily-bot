@@ -1033,7 +1033,10 @@
   "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
   "https://www.engadget.com/2358596/google-finally-pledges-to-stop-gemini-breaking-widely-used-cryptography",
   "https://www.engadget.com/2358887/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models",
-  "https://siliconangle.com/2026/12/28/stalled-growth-and-soaring-costs-reportedly-threaten-openais-1t-ipo-plan"
+  "https://siliconangle.com/2026/12/28/stalled-growth-and-soaring-costs-reportedly-threaten-openais-1t-ipo-plan",
+  "https://siliconangle.com/2026/12/29/ai-assisted-proof-claims-to-settle-part-of-maths-grand-unified-theory-the-langlands-program",
+  "https://economictimes.indiatimes.com/tech/artificial-intelligence/oracle-borrowing-up-to-16-billion-to-buy-openais-jalapeno-chips-report/articleshow/137157195.cms",
+  "https://www.thehindu.com/sci-tech/technology/google-reports-cyber-intrusion-says-attacker-copied-code-from-two-gemini-ai-models/article71870178.ece"
  ],
  "days": {
   "2026-12-22": {
@@ -1692,10 +1695,14 @@
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 1,
+    "tried": 4,
     "no_cands": 0,
-    "fallback": 3,
-    "rejects": {}
+    "fallback": 5,
+    "rejects": {
+     "unconfirmed": 1,
+     "unreadable": 1,
+     "name": 1
+    }
    },
    "extras": [],
    "whatsapp": [
