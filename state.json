@@ -50,7 +50,8 @@
   "https://www.livemint.com/technology/rbi-flags-accountability-risks-as-autonomous-ai-agents-gain-ground-in-banking-11798530098304.html",
   "https://github.com/future-agi/omega",
   "https://en.wikipedia.org/wiki/Prompt_engineering",
-  "https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps"
+  "https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps",
+  "https://siliconangle.com/2026/12/29/robbyant-raises-890m-to-build-a-general-purpose-robot-brain"
  ],
  "posted_titles": [
   [
@@ -918,6 +919,24 @@
    "device",
    "fingerprinting",
    "removes"
+  ],
+  [
+   "890m",
+   "brain",
+   "build",
+   "general-purpose",
+   "raises",
+   "robbyant",
+   "robot"
+  ],
+  [
+   "890m",
+   "brain",
+   "build",
+   "general-purpose",
+   "raises",
+   "robbyant",
+   "robot"
   ]
  ],
  "rejected": [
@@ -1653,18 +1672,35 @@
    "nothing_in": "a2cbca268d1e"
   },
   "2026-12-30": {
-   "done": [],
+   "done": [
+    0
+   ],
    "missed": [],
-   "posts": [],
+   "posts": [
+    {
+     "headline": "Robbyant raises $890M to build a general-purpose robot brain",
+     "url": "https://siliconangle.com/2026/12/29/robbyant-raises-890m-to-build-a-general-purpose-robot-brain/",
+     "source": "SiliconANGLE",
+     "category": "Funding",
+     "kind": "news",
+     "message_id": 83,
+     "chat": "@aidrop_daily",
+     "company": null,
+     "whatsapp": true
+    }
+   ],
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 0,
+    "tried": 1,
     "no_cands": 0,
-    "fallback": 0,
+    "fallback": 3,
     "rejects": {}
    },
-   "extras": []
+   "extras": [],
+   "whatsapp": [
+    0
+   ]
   }
  },
  "page_cache": {
@@ -2002,7 +2038,7 @@
    }
   }
  },
- "last_post_ts": 1798563754.8396392,
+ "last_post_ts": 1798597897.7125034,
  "weekly": "2026-W52",
  "report": "2026-W53"
 }

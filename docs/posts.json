@@ -756,5 +756,21 @@
 "badge": "📰 Single-outlet report",
 "also": null,
 "tg": "https://t.me/aidrop_daily/81"
+},
+{
+"id": "88ec38f2cd",
+"ts": 1798597897,
+"date": "2026-12-30",
+"time": "08:01",
+"headline": "Robbyant raises $890M to build a general-purpose robot brain",
+"summary": "Chinese embodied robotics artificial intelligence company Shanghai Ant Robby Technology Co. Ltd., best known as Robbyant, announced it has raised about $890 million to develop more intelligent robot brains. According to the announcement, the Series A funding round attracted more than 20 strategic and financial investors.",
+"key_detail": "The company said it would allocate the newly raised capital to develop additional foundation models for embodied AI and accelerate the commercialization of its robotic intelligence software.",
+"category": "Funding",
+"kind": "news",
+"source": "SiliconANGLE",
+"url": "https://siliconangle.com/2026/12/29/robbyant-raises-890m-to-build-a-general-purpose-robot-brain/",
+"badge": "📰 Single-outlet report",
+"also": null,
+"tg": "https://t.me/aidrop_daily/83"
 }
 ]
