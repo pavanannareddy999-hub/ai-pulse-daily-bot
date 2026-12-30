@@ -1067,7 +1067,8 @@
   "https://www.engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety",
   "https://www.livemint.com/technology/govt-bars-sensitive-data-uploads-to-unapproved-ai-platforms-permits-indigenous-models-on-secure-networks-meity-11798623855278.html",
   "https://en.wikipedia.org/wiki/Hallucination_(artificial_intelligence)",
-  "https://en.wikipedia.org/wiki/Diffusion_model"
+  "https://en.wikipedia.org/wiki/Diffusion_model",
+  "https://en.wikipedia.org/wiki/Neural_network_(machine_learning)"
  ],
  "days": {
   "2026-12-22": {
@@ -1751,21 +1752,21 @@
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 11,
+    "tried": 12,
     "no_cands": 0,
-    "fallback": 23,
+    "fallback": 25,
     "rejects": {
      "unconfirmed": 1,
      "unreadable": 1,
      "name": 1,
-     "thin": 6
+     "thin": 7
     }
    },
    "extras": [],
    "whatsapp": [
     0
    ],
-   "nothing_in": "64e30c89b727"
+   "nothing_in": "6590d7d17b27"
   }
  },
  "page_cache": {
