@@ -788,5 +788,21 @@
 "badge": "🧰 Open-source project · stats from GitHub",
 "also": null,
 "tg": "https://t.me/aidrop_daily/84"
+},
+{
+"id": "65cfe18d15",
+"ts": 1798620088,
+"date": "2026-12-30",
+"time": "14:11",
+"headline": "Researchers Introduce GWM-Elysium-v1 World Model",
+"summary": "The paper proposes GWM-Elysium-v1, an agent-driven real-time omni streaming interactive world model that unifies agent-based planning with real-time audiovisual generation. The authors report that they co-design the Omni Planner and Omni Streaming Renderer around a stateful multimodal reference sequence.",
+"key_detail": "The authors report that they reduce the seam break rate from 17.5% to 0.6% across 238 multi-turn sessions.",
+"category": "Research",
+"kind": "paper",
+"source": "arXiv",
+"url": "https://arxiv.org/abs/2612.45408",
+"badge": "📄 arXiv preprint · authors' own claims, peer review not confirmed",
+"also": null,
+"tg": "https://t.me/aidrop_daily/85"
 }
 ]
