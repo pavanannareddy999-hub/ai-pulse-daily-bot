@@ -804,5 +804,21 @@
 "badge": "📄 arXiv preprint · authors' own claims, peer review not confirmed",
 "also": null,
 "tg": "https://t.me/aidrop_daily/85"
+},
+{
+"id": "d775942587",
+"ts": 1798687904,
+"date": "2026-12-31",
+"time": "09:01",
+"headline": "Amazon SageMaker inference recommendations available on HyperPod clusters",
+"summary": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on Amazon SageMaker HyperPod clusters orchestrated by Amazon Elastic Kubernetes Service. The feature runs recommendation jobs to test configurations, benchmark candidates, and return ranked recommendations.",
+"key_detail": "Amazon SageMaker AI states that a recommendation job on a cluster has three parts: a one-time setup, a benchmark node, and a load generator.",
+"category": "Tools",
+"kind": "news",
+"source": "AWS ML",
+"url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/",
+"badge": "🏢 Company announcement · claims are the company's own",
+"also": null,
+"tg": "https://t.me/aidrop_daily/87"
 }
 ]

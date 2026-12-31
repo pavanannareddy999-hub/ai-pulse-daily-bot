@@ -53,7 +53,8 @@
   "https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps",
   "https://siliconangle.com/2026/12/29/robbyant-raises-890m-to-build-a-general-purpose-robot-brain",
   "https://github.com/erfanzar/inferrax",
-  "https://arxiv.org/abs/2612.45408"
+  "https://arxiv.org/abs/2612.45408",
+  "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters"
  ],
  "posted_titles": [
   [
@@ -962,6 +963,28 @@
    "model",
    "researchers",
    "world"
+  ],
+  [
+   "amazon",
+   "available",
+   "clusters",
+   "generative",
+   "hyperpod",
+   "inference",
+   "now",
+   "optimized",
+   "recommendations",
+   "sagemaker",
+   "your"
+  ],
+  [
+   "amazon",
+   "available",
+   "clusters",
+   "hyperpod",
+   "inference",
+   "recommendations",
+   "sagemaker"
   ]
  ],
  "rejected": [
@@ -1673,18 +1696,35 @@
    "nothing_in": "a3b19b0a8cb5"
   },
   "2026-12-31": {
-   "done": [],
+   "done": [
+    0
+   ],
    "missed": [],
-   "posts": [],
+   "posts": [
+    {
+     "headline": "Amazon SageMaker inference recommendations available on HyperPod clusters",
+     "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/",
+     "source": "AWS ML",
+     "category": "Tools",
+     "kind": "news",
+     "message_id": 87,
+     "chat": "@aidrop_daily",
+     "company": "Amazon",
+     "whatsapp": true
+    }
+   ],
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 0,
+    "tried": 1,
     "no_cands": 0,
-    "fallback": 0,
+    "fallback": 3,
     "rejects": {}
    },
-   "extras": []
+   "extras": [],
+   "whatsapp": [
+    0
+   ]
   }
  },
  "page_cache": {
@@ -2022,7 +2062,7 @@
    }
   }
  },
- "last_post_ts": 1798620088.7022412,
+ "last_post_ts": 1798687904.5888016,
  "weekly": "2026-W52",
  "report": "2026-W53"
 }
