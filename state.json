@@ -1092,7 +1092,9 @@
   "https://en.wikipedia.org/wiki/Hallucination_(artificial_intelligence)",
   "https://en.wikipedia.org/wiki/Diffusion_model",
   "https://en.wikipedia.org/wiki/Neural_network_(machine_learning)",
-  "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+  "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+  "https://www.livemint.com/technology/google-cyberattack-gemini-4-hydrogen-gemini-4-carbon-ai-code-stolen-in-hack-why-are-experts-alarmed-11798636429212.html",
+  "https://en.wikipedia.org/wiki/Generative_adversarial_network"
  ],
  "days": {
   "2026-12-23": {
@@ -1716,10 +1718,13 @@
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 1,
+    "tried": 3,
     "no_cands": 0,
-    "fallback": 5,
-    "rejects": {}
+    "fallback": 7,
+    "rejects": {
+     "unconfirmed": 1,
+     "thin": 1
+    }
    },
    "extras": [],
    "whatsapp": [
