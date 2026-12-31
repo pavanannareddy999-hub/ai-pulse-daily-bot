@@ -1116,7 +1116,8 @@
   "https://en.wikipedia.org/wiki/Neural_network_(machine_learning)",
   "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
   "https://www.livemint.com/technology/google-cyberattack-gemini-4-hydrogen-gemini-4-carbon-ai-code-stolen-in-hack-why-are-experts-alarmed-11798636429212.html",
-  "https://en.wikipedia.org/wiki/Generative_adversarial_network"
+  "https://en.wikipedia.org/wiki/Generative_adversarial_network",
+  "https://en.wikipedia.org/wiki/Word_embedding"
  ],
  "days": {
   "2026-12-23": {
@@ -1754,12 +1755,12 @@
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 4,
+    "tried": 5,
     "no_cands": 0,
-    "fallback": 11,
+    "fallback": 13,
     "rejects": {
      "unconfirmed": 1,
-     "thin": 1
+     "thin": 2
     }
    },
    "extras": [],
@@ -1767,7 +1768,7 @@
     0,
     1
    ],
-   "nothing_in": "5062aa9d05f4"
+   "nothing_in": "c81f85e0b038"
   }
  },
  "page_cache": {
