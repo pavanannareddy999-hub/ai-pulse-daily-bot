@@ -1117,7 +1117,11 @@
   "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
   "https://www.livemint.com/technology/google-cyberattack-gemini-4-hydrogen-gemini-4-carbon-ai-code-stolen-in-hack-why-are-experts-alarmed-11798636429212.html",
   "https://en.wikipedia.org/wiki/Generative_adversarial_network",
-  "https://en.wikipedia.org/wiki/Word_embedding"
+  "https://en.wikipedia.org/wiki/Word_embedding",
+  "https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-source-says/articleshow/137185901.cms",
+  "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok",
+  "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+  "https://en.wikipedia.org/wiki/Overfitting"
  ],
  "days": {
   "2026-12-23": {
@@ -1756,12 +1760,13 @@
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 5,
+    "tried": 9,
     "no_cands": 0,
-    "fallback": 13,
+    "fallback": 16,
     "rejects": {
-     "unconfirmed": 1,
-     "thin": 2
+     "unconfirmed": 2,
+     "thin": 4,
+     "name": 1
     }
    },
    "extras": [],
