@@ -1132,106 +1132,6 @@
   "https://www.livemint.com/technology/us-urges-faster-shift-to-quantum-safe-encryption-after-ai-advances-raise-security-concerns-11798685314298.html"
  ],
  "days": {
-  "2026-12-23": {
-   "done": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "missed": [],
-   "posts": [
-    {
-     "headline": "Mistral AI announces Mistral Discovery research team",
-     "url": "https://mistral.ai/news/mistral-discovery/",
-     "source": "mistral.ai",
-     "category": "Models",
-     "kind": "news",
-     "message_id": 39,
-     "chat": "@aidrop_daily",
-     "company": "Mistral"
-    },
-    {
-     "headline": "Zuora uses Amazon Bedrock AgentCore and Amazon SageMaker AI for agent RL",
-     "url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
-     "source": "AWS ML",
-     "category": "Models",
-     "kind": "news",
-     "message_id": 40,
-     "chat": "@aidrop_daily",
-     "company": "Amazon"
-    },
-    {
-     "headline": "OpenAI shares updates on safety cases for research workloads",
-     "url": "https://openai.com/index/openai-safety-cases-update",
-     "source": "OpenAI",
-     "category": "Policy",
-     "kind": "news",
-     "message_id": 41,
-     "chat": "@aidrop_daily",
-     "company": "OpenAI"
-    },
-    {
-     "headline": "Nice One built AI-powered Arabic product search on Amazon Bedrock",
-     "url": "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock/",
-     "source": "AWS ML",
-     "category": "Tools",
-     "kind": "news",
-     "message_id": 45,
-     "chat": "@aidrop_daily",
-     "company": "Amazon"
-    },
-    {
-     "headline": "Cohere and Aleph Alpha complete business combination",
-     "url": "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination",
-     "source": "Cohere",
-     "category": "Models",
-     "kind": "news",
-     "message_id": 46,
-     "chat": "@aidrop_daily",
-     "company": null
-    },
-    {
-     "headline": "Build a self-correcting Text-to-SQL agent with Amazon Bedrock",
-     "url": "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/",
-     "source": "AWS ML",
-     "category": "Tools",
-     "kind": "news",
-     "message_id": 47,
-     "chat": "@aidrop_daily",
-     "company": "Amazon"
-    },
-    {
-     "headline": "Nested-MoE Framework Adapts Pretrained MoE Models",
-     "url": "https://arxiv.org/abs/2612.37744",
-     "source": "arXiv",
-     "category": "Research",
-     "kind": "paper",
-     "message_id": 50,
-     "chat": "@aidrop_daily",
-     "company": null
-    }
-   ],
-   "digest": true,
-   "breaking": 0,
-   "stats": {
-    "tried": 28,
-    "no_cands": 0,
-    "fallback": 55,
-    "rejects": {
-     "name": 5,
-     "quote": 1,
-     "thin": 13,
-     "judge": 2
-    }
-   },
-   "extras": [
-    "number"
-   ]
-  },
   "2026-12-24": {
    "done": [
     0,
@@ -1798,6 +1698,20 @@
     1
    ],
    "nothing_in": "0327897e147c"
+  },
+  "2027-01-01": {
+   "done": [],
+   "missed": [],
+   "posts": [],
+   "digest": false,
+   "breaking": 0,
+   "stats": {
+    "tried": 0,
+    "no_cands": 0,
+    "fallback": 0,
+    "rejects": {}
+   },
+   "extras": []
   }
  },
  "page_cache": {
