@@ -820,5 +820,21 @@
 "badge": "🏢 Company announcement · claims are the company's own",
 "also": null,
 "tg": "https://t.me/aidrop_daily/87"
+},
+{
+"id": "40f7258afc",
+"ts": 1798706371,
+"date": "2026-12-31",
+"time": "14:09",
+"headline": "Anthropic Blocked Attempted Hack Days After Google Model Code Stolen",
+"summary": "Anthropic CEO Dario Amodei said the company blocked an attempted hack of its systems. This came one day after Google disclosed that code from two of its AI models was stolen in a recent incident.",
+"key_detail": "Google disclosed that hackers copied code on December 24 and 25 from two models that were being tested.",
+"category": "Other",
+"kind": "news",
+"source": "The Hindu",
+"url": "https://www.thehindu.com/sci-tech/technology/anthropic-ceo-says-hack-prevented-days-after-google-code-stolen/article71875152.ece",
+"badge": "📰 Single-outlet report",
+"also": null,
+"tg": "https://t.me/aidrop_daily/88"
 }
 ]

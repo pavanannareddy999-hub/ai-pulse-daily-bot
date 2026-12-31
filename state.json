@@ -54,7 +54,8 @@
   "https://siliconangle.com/2026/12/29/robbyant-raises-890m-to-build-a-general-purpose-robot-brain",
   "https://github.com/erfanzar/inferrax",
   "https://arxiv.org/abs/2612.45408",
-  "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters"
+  "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters",
+  "https://www.thehindu.com/sci-tech/technology/anthropic-ceo-says-hack-prevented-days-after-google-code-stolen/article71875152.ece"
  ],
  "posted_titles": [
   [
@@ -985,6 +986,27 @@
    "inference",
    "recommendations",
    "sagemaker"
+  ],
+  [
+   "anthropic",
+   "ceo",
+   "code",
+   "days",
+   "google",
+   "hack",
+   "prevented",
+   "stolen"
+  ],
+  [
+   "anthropic",
+   "attempted",
+   "blocked",
+   "code",
+   "days",
+   "google",
+   "hack",
+   "model",
+   "stolen"
   ]
  ],
  "rejected": [
@@ -1699,7 +1721,8 @@
   },
   "2026-12-31": {
    "done": [
-    0
+    0,
+    2
    ],
    "missed": [
     1
@@ -1715,14 +1738,25 @@
      "chat": "@aidrop_daily",
      "company": "Amazon",
      "whatsapp": true
+    },
+    {
+     "headline": "Anthropic Blocked Attempted Hack Days After Google Model Code Stolen",
+     "url": "https://www.thehindu.com/sci-tech/technology/anthropic-ceo-says-hack-prevented-days-after-google-code-stolen/article71875152.ece",
+     "source": "The Hindu",
+     "category": "Other",
+     "kind": "news",
+     "message_id": 88,
+     "chat": "@aidrop_daily",
+     "company": "Google",
+     "whatsapp": true
     }
    ],
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 3,
+    "tried": 4,
     "no_cands": 0,
-    "fallback": 9,
+    "fallback": 10,
     "rejects": {
      "unconfirmed": 1,
      "thin": 1
@@ -1730,7 +1764,8 @@
    },
    "extras": [],
    "whatsapp": [
-    0
+    0,
+    1
    ],
    "nothing_in": "2c0bef6aff4e"
   }
@@ -2070,7 +2105,7 @@
    }
   }
  },
- "last_post_ts": 1798687904.5888016,
+ "last_post_ts": 1798706371.6912222,
  "weekly": "2026-W52",
  "report": "2026-W53"
 }
