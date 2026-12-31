@@ -836,5 +836,21 @@
 "badge": "📰 Single-outlet report",
 "also": null,
 "tg": "https://t.me/aidrop_daily/88"
+},
+{
+"id": "1ba1a77f15",
+"ts": 1798733001,
+"date": "2026-12-31",
+"time": "21:33",
+"headline": "Tool: oy-ai/konyok",
+"summary": "Local LLM inference engine in Rust for Macs with Apple silicon. More than 2x llama.cpp at 64 parallel requests. OpenAI-compatible server, GGUF, continuous batching, MTP.",
+"key_detail": "⭐ 817 stars · Rust · Apache-2.0 · created 22 Dec 2026",
+"category": "Tools",
+"kind": "tool",
+"source": "GitHub",
+"url": "https://github.com/oy-ai/konyok",
+"badge": "🧰 Open-source project · stats from GitHub",
+"also": null,
+"tg": "https://t.me/aidrop_daily/89"
 }
 ]

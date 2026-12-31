@@ -55,7 +55,8 @@
   "https://github.com/erfanzar/inferrax",
   "https://arxiv.org/abs/2612.45408",
   "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters",
-  "https://www.thehindu.com/sci-tech/technology/anthropic-ceo-says-hack-prevented-days-after-google-code-stolen/article71875152.ece"
+  "https://www.thehindu.com/sci-tech/technology/anthropic-ceo-says-hack-prevented-days-after-google-code-stolen/article71875152.ece",
+  "https://github.com/oy-ai/konyok"
  ],
  "posted_titles": [
   [
@@ -1007,6 +1008,11 @@
    "hack",
    "model",
    "stolen"
+  ],
+  [
+   "konyok",
+   "oy-ai",
+   "tool"
   ]
  ],
  "rejected": [
@@ -1729,7 +1735,8 @@
   "2026-12-31": {
    "done": [
     0,
-    2
+    2,
+    6
    ],
    "missed": [
     1,
@@ -1759,6 +1766,16 @@
      "chat": "@aidrop_daily",
      "company": "Google",
      "whatsapp": true
+    },
+    {
+     "headline": "Tool: oy-ai/konyok",
+     "url": "https://github.com/oy-ai/konyok",
+     "source": "GitHub",
+     "category": "Tools",
+     "kind": "tool",
+     "message_id": 89,
+     "chat": "@aidrop_daily",
+     "company": null
     }
    ],
    "digest": false,
@@ -1766,7 +1783,7 @@
    "stats": {
     "tried": 11,
     "no_cands": 0,
-    "fallback": 22,
+    "fallback": 23,
     "rejects": {
      "unconfirmed": 2,
      "thin": 6,
@@ -2118,7 +2135,7 @@
    }
   }
  },
- "last_post_ts": 1798706371.6912222,
+ "last_post_ts": 1798733001.7118459,
  "weekly": "2026-W52",
  "report": "2026-W53"
 }
