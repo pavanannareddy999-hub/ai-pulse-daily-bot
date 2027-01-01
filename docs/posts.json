@@ -868,5 +868,21 @@
 "badge": "📰 Single-outlet report",
 "also": null,
 "tg": "https://t.me/aidrop_daily/91"
+},
+{
+"id": "667b41448b",
+"ts": 1798779764,
+"date": "2027-01-01",
+"time": "10:32",
+"headline": "SpaceXSI launches Grok 5 beta",
+"summary": "Elon Musk’s artificial intelligence company SpaceXSI launched a beta of Grok 5. The company says no publicly available model matches Grok 5 on real-world engineering benchmarks built from work at Space Exploration Technologies Corp. and Tesla Inc.",
+"key_detail": "At 1.8 trillion parameters, Grok 5 is a looped transformer model trained on 100 trillion tokens.",
+"category": "Models",
+"kind": "news",
+"source": "SiliconANGLE",
+"url": "https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests/",
+"badge": "📰 Single-outlet report",
+"also": null,
+"tg": "https://t.me/aidrop_daily/92"
 }
 ]

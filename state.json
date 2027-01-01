@@ -57,7 +57,8 @@
   "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters",
   "https://www.thehindu.com/sci-tech/technology/anthropic-ceo-says-hack-prevented-days-after-google-code-stolen/article71875152.ece",
   "https://github.com/oy-ai/konyok",
-  "https://siliconangle.com/2026/12/31/river-ai-releases-cutting-edge-river-1-base-model-developed-in-60-days"
+  "https://siliconangle.com/2026/12/31/river-ai-releases-cutting-edge-river-1-base-model-developed-in-60-days",
+  "https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests"
  ],
  "posted_titles": [
   [
@@ -1030,6 +1031,24 @@
    "river",
    "river-1-base",
    "trillion"
+  ],
+  [
+   "beta",
+   "claiming",
+   "engineering",
+   "grok",
+   "opens",
+   "results",
+   "spacex",
+   "spacexsi",
+   "tesla",
+   "tests",
+   "top"
+  ],
+  [
+   "beta",
+   "grok",
+   "spacexsi"
   ]
  ],
  "rejected": [
@@ -1718,7 +1737,8 @@
   },
   "2027-01-01": {
    "done": [
-    0
+    0,
+    1
    ],
    "missed": [],
    "posts": [
@@ -1732,14 +1752,24 @@
      "chat": "@aidrop_daily",
      "company": null,
      "whatsapp": true
+    },
+    {
+     "headline": "SpaceXSI launches Grok 5 beta",
+     "url": "https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests/",
+     "source": "SiliconANGLE",
+     "category": "Models",
+     "kind": "news",
+     "message_id": 92,
+     "chat": "@aidrop_daily",
+     "company": "xAI"
     }
    ],
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 1,
+    "tried": 2,
     "no_cands": 0,
-    "fallback": 3,
+    "fallback": 6,
     "rejects": {}
    },
    "extras": [],
@@ -2083,7 +2113,7 @@
    }
   }
  },
- "last_post_ts": 1798770703.3787405,
+ "last_post_ts": 1798779764.5453036,
  "weekly": "2026-W52",
  "report": "2026-W53"
 }
