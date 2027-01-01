@@ -948,5 +948,21 @@
 "badge": "📰 Single-outlet report",
 "also": null,
 "tg": "https://t.me/aidrop_daily/100"
+},
+{
+"id": "409a095bc8",
+"ts": 1798819380,
+"date": "2027-01-01",
+"time": "21:33",
+"headline": "AWS Introduces Amazon EBS Adaptive Volumes",
+"summary": "AWS introduced Amazon EBS Adaptive Volumes, gp3a and io2a, which bill storage on the data you store rather than the full provisioned volume size. AWS Transform recommends the right EBS volume type for each workload during a migration assessment.",
+"key_detail": "For storage, gp3a uses tiered pricing where the first 500 GiB of used capacity per volume is billed at $0.08 per GiB-month and capacity above 500 GiB is billed at $0.06 per GiB-month.",
+"category": "Other",
+"kind": "news",
+"source": "AWS ML",
+"url": "https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/",
+"badge": "🏢 Company announcement · claims are the company's own",
+"also": null,
+"tg": "https://t.me/aidrop_daily/101"
 }
 ]

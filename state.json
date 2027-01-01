@@ -62,7 +62,8 @@
   "https://siliconangle.com/2026/12/31/the-faa-secures-the-option-to-buy-potential-10-stake-in-ai-startup-air-space-intelligence",
   "https://arxiv.org/abs/2612.47164",
   "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center",
-  "https://www.thehindu.com/sci-tech/technology/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents/article71879385.ece"
+  "https://www.thehindu.com/sci-tech/technology/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents/article71879385.ece",
+  "https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform"
  ],
  "posted_titles": [
   [
@@ -1132,6 +1133,25 @@
    "incidents",
    "practices",
    "privacy"
+  ],
+  [
+   "adaptive",
+   "amazon",
+   "aws",
+   "block",
+   "costs",
+   "ebs",
+   "reduce",
+   "storage",
+   "transform",
+   "volumes"
+  ],
+  [
+   "adaptive",
+   "amazon",
+   "aws",
+   "ebs",
+   "volumes"
   ]
  ],
  "rejected": [
@@ -1826,7 +1846,8 @@
     2,
     3,
     4,
-    5
+    5,
+    6
    ],
    "missed": [],
    "posts": [
@@ -1892,14 +1913,24 @@
      "chat": "@aidrop_daily",
      "company": "Anthropic",
      "whatsapp": true
+    },
+    {
+     "headline": "AWS Introduces Amazon EBS Adaptive Volumes",
+     "url": "https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/",
+     "source": "AWS ML",
+     "category": "Other",
+     "kind": "news",
+     "message_id": 101,
+     "chat": "@aidrop_daily",
+     "company": "Amazon"
     }
    ],
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 7,
+    "tried": 8,
     "no_cands": 0,
-    "fallback": 17,
+    "fallback": 20,
     "rejects": {
      "thin": 1
     }
@@ -2250,7 +2281,7 @@
    }
   }
  },
- "last_post_ts": 1798808673.293245,
+ "last_post_ts": 1798819380.4110177,
  "weekly": "2026-W52",
  "report": "2026-W53"
 }
