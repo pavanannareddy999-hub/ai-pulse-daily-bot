@@ -61,7 +61,8 @@
   "https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests",
   "https://siliconangle.com/2026/12/31/the-faa-secures-the-option-to-buy-potential-10-stake-in-ai-startup-air-space-intelligence",
   "https://arxiv.org/abs/2612.47164",
-  "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center"
+  "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center",
+  "https://www.thehindu.com/sci-tech/technology/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents/article71879385.ece"
  ],
  "posted_titles": [
   [
@@ -1113,6 +1114,24 @@
    "orbital",
    "satellites",
    "starcloud"
+  ],
+  [
+   "anthropic",
+   "audit",
+   "data",
+   "incidents",
+   "practices",
+   "privacy",
+   "ties",
+   "vendor"
+  ],
+  [
+   "anthropic",
+   "audit",
+   "data",
+   "incidents",
+   "practices",
+   "privacy"
   ]
  ],
  "rejected": [
@@ -1229,7 +1248,8 @@
   "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
   "https://en.wikipedia.org/wiki/Overfitting",
   "https://www.engadget.com/2360813/us-lists-cybersecurity-standards-ai-risk",
-  "https://www.livemint.com/technology/us-urges-faster-shift-to-quantum-safe-encryption-after-ai-advances-raise-security-concerns-11798685314298.html"
+  "https://www.livemint.com/technology/us-urges-faster-shift-to-quantum-safe-encryption-after-ai-advances-raise-security-concerns-11798685314298.html",
+  "https://www.livemint.com/technology/new-york-s-ai-safety-law-takes-effect-requiring-developers-to-report-critical-incidents-within-72-hours-11798801320823.html"
  ],
  "days": {
   "2026-12-24": {
@@ -1805,7 +1825,8 @@
     1,
     2,
     3,
-    4
+    4,
+    5
    ],
    "missed": [],
    "posts": [
@@ -1860,22 +1881,36 @@
      "chat": "@aidrop_daily",
      "company": null,
      "whatsapp": true
+    },
+    {
+     "headline": "Anthropic to audit data practices after privacy incidents",
+     "url": "https://www.thehindu.com/sci-tech/technology/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents/article71879385.ece",
+     "source": "The Hindu",
+     "category": "Policy",
+     "kind": "news",
+     "message_id": 100,
+     "chat": "@aidrop_daily",
+     "company": "Anthropic",
+     "whatsapp": true
     }
    ],
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 5,
+    "tried": 7,
     "no_cands": 0,
-    "fallback": 11,
-    "rejects": {}
+    "fallback": 15,
+    "rejects": {
+     "thin": 1
+    }
    },
    "extras": [
     "quiz"
    ],
    "whatsapp": [
     0,
-    1
+    1,
+    2
    ]
   }
  },
@@ -2214,7 +2249,7 @@
    }
   }
  },
- "last_post_ts": 1798801841.4502654,
+ "last_post_ts": 1798808673.293245,
  "weekly": "2026-W52",
  "report": "2026-W53"
 }

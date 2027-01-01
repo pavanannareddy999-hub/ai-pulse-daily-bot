@@ -932,5 +932,21 @@
 "badge": "📰 Single-outlet report",
 "also": null,
 "tg": "https://t.me/aidrop_daily/97"
+},
+{
+"id": "7b827edb3d",
+"ts": 1798808673,
+"date": "2027-01-01",
+"time": "18:34",
+"headline": "Anthropic to audit data practices after privacy incidents",
+"summary": "Anthropic will audit its data collection practices and vendor relationships after disclosing two privacy incidents. Rahul Patil said the company found mistakes while reviewing its user privacy practices and anti-fraud systems.",
+"key_detail": "Anthropic will also publish a set of privacy principles and report findings from its review of vendors, according to Rahul Patil.",
+"category": "Policy",
+"kind": "news",
+"source": "The Hindu",
+"url": "https://www.thehindu.com/sci-tech/technology/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents/article71879385.ece",
+"badge": "📰 Single-outlet report",
+"also": null,
+"tg": "https://t.me/aidrop_daily/100"
 }
 ]
