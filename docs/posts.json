@@ -900,5 +900,21 @@
 "badge": "📰 Single-outlet report",
 "also": null,
 "tg": "https://t.me/aidrop_daily/95"
+},
+{
+"id": "0e020039e2",
+"ts": 1798792480,
+"date": "2027-01-01",
+"time": "14:04",
+"headline": "Researchers introduce WoRV-0 for robot control with memory and reasoning",
+"summary": "The researchers introduce WoRV-0, a compact 9B vision-language model trained in simulation to remember, reason, and act. The authors state that the model remembers evidence that is no longer visible, infers rules from action outcomes, and controls robots using Adaptive Keypose.",
+"key_detail": "According to the researchers, a single checkpoint achieves 93.1% success on RoboMME after 401 H200 GPU-hours of supervised robot training on 26K simulated demonstrations.",
+"category": "Research",
+"kind": "paper",
+"source": "arXiv",
+"url": "https://arxiv.org/abs/2612.47164",
+"badge": "📄 arXiv preprint · authors' own claims, peer review not confirmed",
+"also": null,
+"tg": "https://t.me/aidrop_daily/96"
 }
 ]

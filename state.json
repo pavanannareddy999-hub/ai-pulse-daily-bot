@@ -59,7 +59,8 @@
   "https://github.com/oy-ai/konyok",
   "https://siliconangle.com/2026/12/31/river-ai-releases-cutting-edge-river-1-base-model-developed-in-60-days",
   "https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests",
-  "https://siliconangle.com/2026/12/31/the-faa-secures-the-option-to-buy-potential-10-stake-in-ai-startup-air-space-intelligence"
+  "https://siliconangle.com/2026/12/31/the-faa-secures-the-option-to-buy-potential-10-stake-in-ai-startup-air-space-intelligence",
+  "https://arxiv.org/abs/2612.47164"
  ],
  "posted_titles": [
   [
@@ -1072,6 +1073,25 @@
    "space",
    "stake",
    "startup"
+  ],
+  [
+   "control",
+   "demonstrations",
+   "memory",
+   "native",
+   "reasoning",
+   "robot",
+   "simulated",
+   "worv-0"
+  ],
+  [
+   "control",
+   "introduce",
+   "memory",
+   "reasoning",
+   "researchers",
+   "robot",
+   "worv-0"
   ]
  ],
  "rejected": [
@@ -1762,7 +1782,8 @@
    "done": [
     0,
     1,
-    2
+    2,
+    3
    ],
    "missed": [],
    "posts": [
@@ -1796,12 +1817,22 @@
      "message_id": 95,
      "chat": "@aidrop_daily",
      "company": null
+    },
+    {
+     "headline": "Researchers introduce WoRV-0 for robot control with memory and reasoning",
+     "url": "https://arxiv.org/abs/2612.47164",
+     "source": "arXiv",
+     "category": "Research",
+     "kind": "paper",
+     "message_id": 96,
+     "chat": "@aidrop_daily",
+     "company": null
     }
    ],
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 3,
+    "tried": 4,
     "no_cands": 0,
     "fallback": 9,
     "rejects": {}
@@ -2147,7 +2178,7 @@
    }
   }
  },
- "last_post_ts": 1798785092.864828,
+ "last_post_ts": 1798792480.1356738,
  "weekly": "2026-W52",
  "report": "2026-W53"
 }
