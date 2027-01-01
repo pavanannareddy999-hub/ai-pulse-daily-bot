@@ -1867,10 +1867,12 @@
    "stats": {
     "tried": 5,
     "no_cands": 0,
-    "fallback": 10,
+    "fallback": 11,
     "rejects": {}
    },
-   "extras": [],
+   "extras": [
+    "quiz"
+   ],
    "whatsapp": [
     0,
     1
