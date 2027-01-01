@@ -916,5 +916,21 @@
 "badge": "📄 arXiv preprint · authors' own claims, peer review not confirmed",
 "also": null,
 "tg": "https://t.me/aidrop_daily/96"
+},
+{
+"id": "f86dac23fa",
+"ts": 1798801841,
+"date": "2027-01-01",
+"time": "16:40",
+"headline": "FCC approves Starcloud to deploy 88,000 satellites for orbital AI data center",
+"summary": "The Federal Communications Commission has granted its second approval for an orbital AI data center, approving an application by Starcloud. The agency stated that Starcloud is permitted to deploy up to 88,000 satellites in low Earth orbit. SpaceX's Starmind was the first orbital AI data center deployment authorized by the commission.",
+"key_detail": "Starcloud can start deploying satellites by December 30, 2033, and must complete deployment by December 30, 2040.",
+"category": "Policy",
+"kind": "news",
+"source": "Engadget",
+"url": "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/",
+"badge": "📰 Single-outlet report",
+"also": null,
+"tg": "https://t.me/aidrop_daily/97"
 }
 ]
