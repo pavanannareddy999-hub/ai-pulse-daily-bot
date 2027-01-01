@@ -58,7 +58,8 @@
   "https://www.thehindu.com/sci-tech/technology/anthropic-ceo-says-hack-prevented-days-after-google-code-stolen/article71875152.ece",
   "https://github.com/oy-ai/konyok",
   "https://siliconangle.com/2026/12/31/river-ai-releases-cutting-edge-river-1-base-model-developed-in-60-days",
-  "https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests"
+  "https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests",
+  "https://siliconangle.com/2026/12/31/the-faa-secures-the-option-to-buy-potential-10-stake-in-ai-startup-air-space-intelligence"
  ],
  "posted_titles": [
   [
@@ -1049,6 +1050,28 @@
    "beta",
    "grok",
    "spacexsi"
+  ],
+  [
+   "air",
+   "buy",
+   "faa",
+   "intelligence",
+   "option",
+   "potential",
+   "secures",
+   "space",
+   "stake",
+   "startup"
+  ],
+  [
+   "air",
+   "faa",
+   "intelligence",
+   "option",
+   "secures",
+   "space",
+   "stake",
+   "startup"
   ]
  ],
  "rejected": [
@@ -1738,7 +1761,8 @@
   "2027-01-01": {
    "done": [
     0,
-    1
+    1,
+    2
    ],
    "missed": [],
    "posts": [
@@ -1762,14 +1786,24 @@
      "message_id": 92,
      "chat": "@aidrop_daily",
      "company": "xAI"
+    },
+    {
+     "headline": "FAA Secures Option For 10% Stake In AI Startup Air Space Intelligence",
+     "url": "https://siliconangle.com/2026/12/31/the-faa-secures-the-option-to-buy-potential-10-stake-in-ai-startup-air-space-intelligence/",
+     "source": "SiliconANGLE",
+     "category": "Policy",
+     "kind": "news",
+     "message_id": 95,
+     "chat": "@aidrop_daily",
+     "company": null
     }
    ],
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 2,
+    "tried": 3,
     "no_cands": 0,
-    "fallback": 6,
+    "fallback": 9,
     "rejects": {}
    },
    "extras": [],
@@ -2113,7 +2147,7 @@
    }
   }
  },
- "last_post_ts": 1798779764.5453036,
+ "last_post_ts": 1798785092.864828,
  "weekly": "2026-W52",
  "report": "2026-W53"
 }

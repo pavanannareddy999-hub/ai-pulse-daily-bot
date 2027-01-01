@@ -884,5 +884,21 @@
 "badge": "📰 Single-outlet report",
 "also": null,
 "tg": "https://t.me/aidrop_daily/92"
+},
+{
+"id": "a7399a219f",
+"ts": 1798785092,
+"date": "2027-01-01",
+"time": "12:01",
+"headline": "FAA Secures Option For 10% Stake In AI Startup Air Space Intelligence",
+"summary": "According to the Federal Aviation Administration, the agency has acquired a warrant that gives it the option to acquire stock in Air Space Intelligence Inc. The deal gives the FAA the option to buy a 10% stake in ASI during a specified buying window.",
+"key_detail": "According to the startup, FMDS is an AI-native flight and traffic management system intended to replace legacy tools, set to launch later this year.",
+"category": "Policy",
+"kind": "news",
+"source": "SiliconANGLE",
+"url": "https://siliconangle.com/2026/12/31/the-faa-secures-the-option-to-buy-potential-10-stake-in-ai-startup-air-space-intelligence/",
+"badge": "📰 Single-outlet report",
+"also": null,
+"tg": "https://t.me/aidrop_daily/95"
 }
 ]
