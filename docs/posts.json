@@ -852,5 +852,21 @@
 "badge": "🧰 Open-source project · stats from GitHub",
 "also": null,
 "tg": "https://t.me/aidrop_daily/89"
+},
+{
+"id": "060f93bc6b",
+"ts": 1798770703,
+"date": "2027-01-01",
+"time": "08:01",
+"headline": "River AI Releases River-1-Base Model With 2.66 Trillion Parameters",
+"summary": "River AI Inc. has open-sourced River-1-Base, a large language model developed in 60 days. According to the company, the model achieved higher scores across 18 benchmarks compared to DeepSeek-V4-Pro-Base.",
+"key_detail": "River AI Inc. states that the model consumed 1.38 million graphics card hours worth about $7.5 million during its training.",
+"category": "Models",
+"kind": "news",
+"source": "SiliconANGLE",
+"url": "https://siliconangle.com/2026/12/31/river-ai-releases-cutting-edge-river-1-base-model-developed-in-60-days/",
+"badge": "📰 Single-outlet report",
+"also": null,
+"tg": "https://t.me/aidrop_daily/91"
 }
 ]

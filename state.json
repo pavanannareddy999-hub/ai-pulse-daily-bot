@@ -56,7 +56,8 @@
   "https://arxiv.org/abs/2612.45408",
   "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters",
   "https://www.thehindu.com/sci-tech/technology/anthropic-ceo-says-hack-prevented-days-after-google-code-stolen/article71875152.ece",
-  "https://github.com/oy-ai/konyok"
+  "https://github.com/oy-ai/konyok",
+  "https://siliconangle.com/2026/12/31/river-ai-releases-cutting-edge-river-1-base-model-developed-in-60-days"
  ],
  "posted_titles": [
   [
@@ -1013,6 +1014,22 @@
    "konyok",
    "oy-ai",
    "tool"
+  ],
+  [
+   "cutting-edge",
+   "days",
+   "developed",
+   "model",
+   "river",
+   "river-1-base"
+  ],
+  [
+   "2.66",
+   "model",
+   "parameters",
+   "river",
+   "river-1-base",
+   "trillion"
   ]
  ],
  "rejected": [
@@ -1700,18 +1717,35 @@
    "nothing_in": "0327897e147c"
   },
   "2027-01-01": {
-   "done": [],
+   "done": [
+    0
+   ],
    "missed": [],
-   "posts": [],
+   "posts": [
+    {
+     "headline": "River AI Releases River-1-Base Model With 2.66 Trillion Parameters",
+     "url": "https://siliconangle.com/2026/12/31/river-ai-releases-cutting-edge-river-1-base-model-developed-in-60-days/",
+     "source": "SiliconANGLE",
+     "category": "Models",
+     "kind": "news",
+     "message_id": 91,
+     "chat": "@aidrop_daily",
+     "company": null,
+     "whatsapp": true
+    }
+   ],
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 0,
+    "tried": 1,
     "no_cands": 0,
-    "fallback": 0,
+    "fallback": 3,
     "rejects": {}
    },
-   "extras": []
+   "extras": [],
+   "whatsapp": [
+    0
+   ]
   }
  },
  "page_cache": {
@@ -2049,7 +2083,7 @@
    }
   }
  },
- "last_post_ts": 1798733001.7118459,
+ "last_post_ts": 1798770703.3787405,
  "weekly": "2026-W52",
  "report": "2026-W53"
 }
