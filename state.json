@@ -64,7 +64,9 @@
   "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center",
   "https://www.thehindu.com/sci-tech/technology/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents/article71879385.ece",
   "https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform",
-  "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+  "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+  "https://www.thehindu.com/sci-tech/technology/new-yorks-ai-safety-law-takes-effect-requiring-developers-to-report-critical-incidents-within-72-hours/article71882555.ece",
+  "https://www.livemint.com/technology/new-york-s-ai-safety-law-takes-effect-requiring-developers-to-report-critical-incidents-within-72-hours-11798801320823.html"
  ],
  "posted_titles": [
   [
@@ -1173,6 +1175,43 @@
    "sift",
    "titles",
    "unintentionally"
+  ],
+  [
+   "critical",
+   "developers",
+   "effect",
+   "hours",
+   "incidents",
+   "law",
+   "report",
+   "requiring",
+   "safety",
+   "takes",
+   "within",
+   "york"
+  ],
+  [
+   "critical",
+   "incidents",
+   "law",
+   "reporting",
+   "requires",
+   "safety",
+   "york"
+  ],
+  [
+   "critical",
+   "developers",
+   "effect",
+   "hours",
+   "incidents",
+   "law",
+   "report",
+   "requiring",
+   "safety",
+   "takes",
+   "within",
+   "york"
   ]
  ],
  "rejected": [
@@ -1871,7 +1910,8 @@
   },
   "2027-01-02": {
    "done": [
-    0
+    0,
+    1
    ],
    "missed": [],
    "posts": [
@@ -1885,14 +1925,24 @@
      "chat": "@aidrop_daily",
      "company": "Anthropic",
      "whatsapp": true
+    },
+    {
+     "headline": "New York AI safety law requires reporting critical incidents",
+     "url": "https://www.thehindu.com/sci-tech/technology/new-yorks-ai-safety-law-takes-effect-requiring-developers-to-report-critical-incidents-within-72-hours/article71882555.ece",
+     "source": "The Hindu",
+     "category": "Policy",
+     "kind": "news",
+     "message_id": 104,
+     "chat": "@aidrop_daily",
+     "company": null
     }
    ],
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 1,
+    "tried": 2,
     "no_cands": 0,
-    "fallback": 0,
+    "fallback": 3,
     "rejects": {}
    },
    "extras": [],
@@ -2236,7 +2286,7 @@
    }
   }
  },
- "last_post_ts": 1798857257.8112502,
+ "last_post_ts": 1798862530.7935824,
  "weekly": "2026-W52",
  "report": "2026-W53"
 }

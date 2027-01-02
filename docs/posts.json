@@ -980,5 +980,24 @@
 "badge": "📰 Single-outlet report",
 "also": null,
 "tg": "https://t.me/aidrop_daily/103"
+},
+{
+"id": "00b2b59fd7",
+"ts": 1798862530,
+"date": "2027-01-02",
+"time": "09:32",
+"headline": "New York AI safety law requires reporting critical incidents",
+"summary": "Governor Kathy Hochul said that frontier artificial intelligence developers operating in New York must report critical safety incidents within 72 hours. The requirements took effect as the state’s Responsible AI Safety and Education Act went into force.",
+"key_detail": "First-violation penalties are up to $1 million and up to $3 million for subsequent violations.",
+"category": "Policy",
+"kind": "news",
+"source": "The Hindu",
+"url": "https://www.thehindu.com/sci-tech/technology/new-yorks-ai-safety-law-takes-effect-requiring-developers-to-report-critical-incidents-within-72-hours/article71882555.ece",
+"badge": "📰 Reported by 2 independent outlets",
+"also": {
+"source": "Mint",
+"url": "https://www.livemint.com/technology/new-york-s-ai-safety-law-takes-effect-requiring-developers-to-report-critical-incidents-within-72-hours-11798801320823.html"
+},
+"tg": "https://t.me/aidrop_daily/104"
 }
 ]
