@@ -68,7 +68,8 @@
   "https://www.thehindu.com/sci-tech/technology/new-yorks-ai-safety-law-takes-effect-requiring-developers-to-report-critical-incidents-within-72-hours/article71882555.ece",
   "https://www.livemint.com/technology/new-york-s-ai-safety-law-takes-effect-requiring-developers-to-report-critical-incidents-within-72-hours-11798801320823.html",
   "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor",
-  "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident"
+  "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident",
+  "https://github.com/context-dot-dev/blood-browser"
  ],
  "posted_titles": [
   [
@@ -1257,6 +1258,11 @@
    "recordings",
    "reports",
    "summaries"
+  ],
+  [
+   "blood-browser",
+   "context-dot-dev",
+   "tool"
   ]
  ],
  "rejected": [
@@ -1959,9 +1965,12 @@
     0,
     1,
     2,
-    3
+    3,
+    5
    ],
-   "missed": [],
+   "missed": [
+    4
+   ],
    "posts": [
     {
      "headline": "Anthropic Unintentionally Sent Chat Titles and Location Data to Sift",
@@ -2004,6 +2013,16 @@
      "chat": "@aidrop_daily",
      "company": null,
      "whatsapp": true
+    },
+    {
+     "headline": "Tool: context-dot-dev/blood-browser",
+     "url": "https://github.com/context-dot-dev/blood-browser",
+     "source": "GitHub",
+     "category": "Tools",
+     "kind": "tool",
+     "message_id": 107,
+     "chat": "@aidrop_daily",
+     "company": null
     }
    ],
    "digest": false,
@@ -2011,7 +2030,7 @@
    "stats": {
     "tried": 5,
     "no_cands": 0,
-    "fallback": 12,
+    "fallback": 13,
     "rejects": {
      "unconfirmed": 1
     }
@@ -2359,7 +2378,7 @@
    }
   }
  },
- "last_post_ts": 1798885086.4643412,
+ "last_post_ts": 1798896742.1151862,
  "weekly": "2026-W52",
  "report": "2026-W53"
 }

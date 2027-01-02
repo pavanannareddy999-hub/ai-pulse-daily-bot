@@ -1031,5 +1031,21 @@
 "badge": "📰 Single-outlet report",
 "also": null,
 "tg": "https://t.me/aidrop_daily/106"
+},
+{
+"id": "4d00409c33",
+"ts": 1798896742,
+"date": "2027-01-02",
+"time": "19:02",
+"headline": "Tool: context-dot-dev/blood-browser",
+"summary": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+"key_detail": "⭐ 6,554 stars · JavaScript · MIT · created 25 Dec 2026",
+"category": "Tools",
+"kind": "tool",
+"source": "GitHub",
+"url": "https://github.com/context-dot-dev/blood-browser",
+"badge": "🧰 Open-source project · stats from GitHub",
+"also": null,
+"tg": "https://t.me/aidrop_daily/107"
 }
 ]
