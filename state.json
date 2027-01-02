@@ -66,7 +66,8 @@
   "https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform",
   "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
   "https://www.thehindu.com/sci-tech/technology/new-yorks-ai-safety-law-takes-effect-requiring-developers-to-report-critical-incidents-within-72-hours/article71882555.ece",
-  "https://www.livemint.com/technology/new-york-s-ai-safety-law-takes-effect-requiring-developers-to-report-critical-incidents-within-72-hours-11798801320823.html"
+  "https://www.livemint.com/technology/new-york-s-ai-safety-law-takes-effect-requiring-developers-to-report-critical-incidents-within-72-hours-11798801320823.html",
+  "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor"
  ],
  "posted_titles": [
   [
@@ -1212,6 +1213,29 @@
    "takes",
    "within",
    "york"
+  ],
+  [
+   "anthropic",
+   "claude",
+   "data",
+   "detection",
+   "fraud",
+   "sent",
+   "some",
+   "unintentionally",
+   "user",
+   "vendor",
+   "was"
+  ],
+  [
+   "anthropic",
+   "claude",
+   "data",
+   "sent",
+   "some",
+   "user",
+   "vendor",
+   "was"
   ]
  ],
  "rejected": [
@@ -1911,7 +1935,8 @@
   "2027-01-02": {
    "done": [
     0,
-    1
+    1,
+    2
    ],
    "missed": [],
    "posts": [
@@ -1935,14 +1960,24 @@
      "message_id": 104,
      "chat": "@aidrop_daily",
      "company": null
+    },
+    {
+     "headline": "Anthropic says some Claude user data was sent to a vendor",
+     "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/",
+     "source": "Engadget",
+     "category": "Policy",
+     "kind": "news",
+     "message_id": 105,
+     "chat": "@aidrop_daily",
+     "company": "Anthropic"
     }
    ],
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 2,
+    "tried": 3,
     "no_cands": 0,
-    "fallback": 5,
+    "fallback": 8,
     "rejects": {}
    },
    "extras": [],
@@ -2287,7 +2322,7 @@
    }
   }
  },
- "last_post_ts": 1798862530.7935824,
+ "last_post_ts": 1798873344.5533223,
  "weekly": "2026-W52",
  "report": "2026-W53"
 }

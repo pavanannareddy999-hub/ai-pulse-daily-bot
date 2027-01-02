@@ -999,5 +999,21 @@
 "url": "https://www.livemint.com/technology/new-york-s-ai-safety-law-takes-effect-requiring-developers-to-report-critical-incidents-within-72-hours-11798801320823.html"
 },
 "tg": "https://t.me/aidrop_daily/104"
+},
+{
+"id": "7a16c875a3",
+"ts": 1798873344,
+"date": "2027-01-02",
+"time": "12:32",
+"headline": "Anthropic says some Claude user data was sent to a vendor",
+"summary": "Anthropic said it recently discovered that chat, project and artifact titles were unintentionally sent to Sift, a vendor that it uses for fraud detection. The company also explained that mobile location data was also shared in some limited cases.",
+"key_detail": "Anthropic said that Sift assured it that chat titles were not used to train its own models.",
+"category": "Policy",
+"kind": "news",
+"source": "Engadget",
+"url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/",
+"badge": "📰 Single-outlet report",
+"also": null,
+"tg": "https://t.me/aidrop_daily/105"
 }
 ]
