@@ -63,7 +63,8 @@
   "https://arxiv.org/abs/2612.47164",
   "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center",
   "https://www.thehindu.com/sci-tech/technology/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents/article71879385.ece",
-  "https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform"
+  "https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform",
+  "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
  ],
  "posted_titles": [
   [
@@ -1152,6 +1153,26 @@
    "aws",
    "ebs",
    "volumes"
+  ],
+  [
+   "anthropic",
+   "chat",
+   "data",
+   "location",
+   "party",
+   "sent",
+   "third",
+   "unintentionally"
+  ],
+  [
+   "anthropic",
+   "chat",
+   "data",
+   "location",
+   "sent",
+   "sift",
+   "titles",
+   "unintentionally"
   ]
  ],
  "rejected": [
@@ -1849,18 +1870,35 @@
    ]
   },
   "2027-01-02": {
-   "done": [],
+   "done": [
+    0
+   ],
    "missed": [],
-   "posts": [],
+   "posts": [
+    {
+     "headline": "Anthropic Unintentionally Sent Chat Titles and Location Data to Sift",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+     "source": "The Verge",
+     "category": "Policy",
+     "kind": "news",
+     "message_id": 103,
+     "chat": "@aidrop_daily",
+     "company": "Anthropic",
+     "whatsapp": true
+    }
+   ],
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 0,
+    "tried": 1,
     "no_cands": 0,
     "fallback": 0,
     "rejects": {}
    },
-   "extras": []
+   "extras": [],
+   "whatsapp": [
+    0
+   ]
   }
  },
  "page_cache": {
@@ -2198,7 +2236,7 @@
    }
   }
  },
- "last_post_ts": 1798819380.4110177,
+ "last_post_ts": 1798857257.8112502,
  "weekly": "2026-W52",
  "report": "2026-W53"
 }

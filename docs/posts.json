@@ -964,5 +964,21 @@
 "badge": "🏢 Company announcement · claims are the company's own",
 "also": null,
 "tg": "https://t.me/aidrop_daily/101"
+},
+{
+"id": "953292800c",
+"ts": 1798857257,
+"date": "2027-01-02",
+"time": "08:04",
+"headline": "Anthropic Unintentionally Sent Chat Titles and Location Data to Sift",
+"summary": "Anthropic said it unintentionally sent Claude chat titles and location data to fraud prevention platform Sift for more than two years. Anthropic wrote that Sift does not need all the data and that the company should not have sent it. The company stated that it is working with Sift to delete all this information.",
+"key_detail": "Claude’s mobile app may have shared location information with Sift between September 2025 and July 2026 if given location access.",
+"category": "Policy",
+"kind": "news",
+"source": "The Verge",
+"url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+"badge": "📰 Single-outlet report",
+"also": null,
+"tg": "https://t.me/aidrop_daily/103"
 }
 ]
