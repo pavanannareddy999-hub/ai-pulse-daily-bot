@@ -2030,12 +2030,14 @@
    "stats": {
     "tried": 5,
     "no_cands": 0,
-    "fallback": 13,
+    "fallback": 14,
     "rejects": {
      "unconfirmed": 1
     }
    },
-   "extras": [],
+   "extras": [
+    "number"
+   ],
    "whatsapp": [
     0,
     1
