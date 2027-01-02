@@ -1015,5 +1015,21 @@
 "badge": "📰 Single-outlet report",
 "also": null,
 "tg": "https://t.me/aidrop_daily/105"
+},
+{
+"id": "0ac328b341",
+"ts": 1798885086,
+"date": "2027-01-02",
+"time": "15:48",
+"headline": "Plaud reports breach affecting customer recordings and AI summaries",
+"summary": "AI notetaking company Plaud disclosed that an unauthorized actor accessed customer recordings, transcriptions, and AI summaries. According to a company security notice, the incident was discovered on December 15 and affected a limited portion of its AWS cloud storage. Plaud stated that affected users were notified by email and that it has no evidence the data has been misused.",
+"key_detail": "Plaud said it is giving affected personal and team workspace users 90 days of free membership.",
+"category": "Tools",
+"kind": "news",
+"source": "Engadget",
+"url": "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/",
+"badge": "📰 Single-outlet report",
+"also": null,
+"tg": "https://t.me/aidrop_daily/106"
 }
 ]

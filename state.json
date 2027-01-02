@@ -67,7 +67,8 @@
   "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
   "https://www.thehindu.com/sci-tech/technology/new-yorks-ai-safety-law-takes-effect-requiring-developers-to-report-critical-incidents-within-72-hours/article71882555.ece",
   "https://www.livemint.com/technology/new-york-s-ai-safety-law-takes-effect-requiring-developers-to-report-critical-incidents-within-72-hours-11798801320823.html",
-  "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor"
+  "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor",
+  "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident"
  ],
  "posted_titles": [
   [
@@ -1236,6 +1237,26 @@
    "user",
    "vendor",
    "was"
+  ],
+  [
+   "accessed",
+   "breach",
+   "plaud",
+   "recent",
+   "recordings",
+   "summaries",
+   "transcriptions",
+   "users",
+   "were"
+  ],
+  [
+   "affecting",
+   "breach",
+   "customer",
+   "plaud",
+   "recordings",
+   "reports",
+   "summaries"
   ]
  ],
  "rejected": [
@@ -1937,7 +1958,8 @@
    "done": [
     0,
     1,
-    2
+    2,
+    3
    ],
    "missed": [],
    "posts": [
@@ -1971,21 +1993,33 @@
      "message_id": 105,
      "chat": "@aidrop_daily",
      "company": "Anthropic"
+    },
+    {
+     "headline": "Plaud reports breach affecting customer recordings and AI summaries",
+     "url": "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/",
+     "source": "Engadget",
+     "category": "Tools",
+     "kind": "news",
+     "message_id": 106,
+     "chat": "@aidrop_daily",
+     "company": null,
+     "whatsapp": true
     }
    ],
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 4,
+    "tried": 5,
     "no_cands": 0,
-    "fallback": 10,
+    "fallback": 11,
     "rejects": {
      "unconfirmed": 1
     }
    },
    "extras": [],
    "whatsapp": [
-    0
+    0,
+    1
    ],
    "nothing_in": "fc6f60f2f778"
   }
@@ -2325,7 +2359,7 @@
    }
   }
  },
- "last_post_ts": 1798873344.5533223,
+ "last_post_ts": 1798885086.4643412,
  "weekly": "2026-W52",
  "report": "2026-W53"
 }
