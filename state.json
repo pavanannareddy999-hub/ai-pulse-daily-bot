@@ -1353,7 +1353,8 @@
   "https://en.wikipedia.org/wiki/Overfitting",
   "https://www.engadget.com/2360813/us-lists-cybersecurity-standards-ai-risk",
   "https://www.livemint.com/technology/us-urges-faster-shift-to-quantum-safe-encryption-after-ai-advances-raise-security-concerns-11798685314298.html",
-  "https://www.livemint.com/technology/new-york-s-ai-safety-law-takes-effect-requiring-developers-to-report-critical-incidents-within-72-hours-11798801320823.html"
+  "https://www.livemint.com/technology/new-york-s-ai-safety-law-takes-effect-requiring-developers-to-report-critical-incidents-within-72-hours-11798801320823.html",
+  "https://www.livemint.com/technology/tech-news/anthropic-sued-over-umber-finch-hidden-tracking-tool-in-claude-desktop-that-could-log-keypresses-and-mouse-moves-11798797271637.html"
  ],
  "days": {
   "2026-12-25": {
@@ -1975,10 +1976,12 @@
    "digest": false,
    "breaking": 0,
    "stats": {
-    "tried": 3,
+    "tried": 4,
     "no_cands": 0,
-    "fallback": 8,
-    "rejects": {}
+    "fallback": 9,
+    "rejects": {
+     "unconfirmed": 1
+    }
    },
    "extras": [],
    "whatsapp": [
